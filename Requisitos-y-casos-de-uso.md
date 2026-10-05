@@ -1,1 +1,1 @@
-*   🔍 **[Descripción de los casos de uso y documentos de análisis]**
+*   🔍 **Descripción de los casos de uso y documentos de análisis**
