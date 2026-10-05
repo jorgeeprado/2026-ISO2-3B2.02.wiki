@@ -4,11 +4,14 @@
 Bienvenidos a la Wiki oficial del proyecto. Esta wiki centraliza toda la documentación generada durante las iteraciones de desarrollo, sirviendo como guía principal de lectura.
 
 ## 🗂️ Índice de Documentación Obligatoria
-
+*   👥 **[Equipo y roles]**
+    *   *Jorge Prado Novillo - Coordinador*
 *   📅 **[Planificación y ejecución del proyecto]**
     *   *Incluye el coste final, agenda, calendario de liberaciones (releases) y estimación de esfuerzos comparando el uso de IA.*
 *   📝 **[Actas de las reuniones de coordinación]**
     *   *Registro de todas las decisiones y compromisos adoptados por el equipo.*
+*   ⚖️ **[Decisiones]**
+    *   *DECISIONS.md*
 *   🔍 **[Descripción de los casos de uso y documentos de análisis]**[cite: 2]
 *   📂 **[Ficheros MD y ficheros de Visual Paradigm]**[cite: 2]
 *   ⏱️ **[Ficheros de imputación de horas]**[cite: 2]
