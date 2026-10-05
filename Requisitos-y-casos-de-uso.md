@@ -1,0 +1,1 @@
+*   🔍 **[Descripción de los casos de uso y documentos de análisis]**
