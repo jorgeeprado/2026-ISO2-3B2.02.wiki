@@ -1,2 +1,2 @@
 👥 **Equipo y roles**
-     *Jorge Prado Novillo - Coordinador*
+*     *Jorge Prado Novillo - Coordinador*
