@@ -11,11 +11,11 @@ Bienvenidos a la Wiki oficial del proyecto. Esta wiki centraliza toda la documen
     *   *Registro de todas las decisiones y compromisos adoptados por el equipo.*
 *   ⚖️ **[Decisiones](DECISIONS.md)**
     *   *DECISIONS.md*
-*   🔍 **[Descripción de los casos de uso y documentos de análisis](Requisitos-y-casos-de-usos)**[cite: 2]
-*   📂 **[Ficheros MD y ficheros de Visual Paradigm]**[cite: 2]
-*   ⏱️ **[Ficheros de imputación de horas]**[cite: 2]
-*   🧠 **[Autoevaluación y experiencia](Autoevaluación-y-experiencia)**[cite: 2]
-    *   *Autoevaluación y autocrítica individual de cada miembro sobre su experiencia en el proyecto.*[cite: 2]
+*   🔍 **[Descripción de los casos de uso y documentos de análisis](Requisitos-y-casos-de-usos)**
+*   📂 **[Ficheros MD y ficheros de Visual Paradigm]**
+*   ⏱️ **[Ficheros de imputación de horas]**
+*   🧠 **[Autoevaluación y experiencia](Autoevaluación-y-experiencia)**
+    *   *Autoevaluación y autocrítica individual de cada miembro sobre su experiencia en el proyecto.*
 
 ## 🏗️ Arquitectura y Tecnologías
 *   El desarrollo se gestiona como un proyecto multimódulo de Maven[cite: 2].
