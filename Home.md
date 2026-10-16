@@ -9,7 +9,7 @@ Bienvenidos a la Wiki oficial del proyecto. Esta wiki centraliza toda la documen
     *   *Incluye el coste final, agenda, calendario de liberaciones (releases) y estimación de esfuerzos comparando el uso de IA.*
 *   📝 **[Actas de las reuniones de coordinación](Actas-de-reuniones)**
     *   *Registro de todas las decisiones y compromisos adoptados por el equipo.*
-*   ⚖️ **[Decisiones](DECISIONS.md)**
+*   ⚖️ **[Decisiones](https://github.com/jorgeeprado/2026-ISO2-3B1.01/blob/main/.github/ISSUE_TEMPLATE/DECISIONS.md)**
     *   *DECISIONS.md*
 *   🔍 **[Descripción de los casos de uso y documentos de análisis](Requisitos-y-casos-de-usos)**
 *   📂 **[Ficheros MD y ficheros de Visual Paradigm]**
