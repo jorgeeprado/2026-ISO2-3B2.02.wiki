@@ -7,7 +7,7 @@
 
 **Fecha:** 04/11/2026
 
-**Faltas de asistencia:** Pedro de la Fuente Pintado, Pablo Sánchez Orozco (ausencias deducidas por el reparto de tareas).
+**Faltas de asistencia:** Pedro de la Fuente Pintado, Pablo Sánchez Orozco.
 
 ## Detalles sobre la reunión
 
@@ -15,7 +15,7 @@ Comenzamos la reunión aclarando el flujo de trabajo en el repositorio de GitHub
 
 Posteriormente, organizamos el Bloque 1 del trabajo teórico (Planificación del proyecto, Plan de Gestión de Calidad y Plan de Gestión de Configuración), cuya fecha de entrega es el 13 de noviembre. Para agilizar el trabajo, acordamos el siguiente reparto:
 
-* **Punto 1 (incluyendo las tablas de estimaciones de horas):** Jorge Prado, Carlos de la Dueña e Inés Ballesteros.
+* **Punto 1:** Jorge Prado, Carlos de la Dueña e Inés Ballesteros.
 
 
 * **Punto 2:** Marcos Díaz-Pavón y Javier Gómez-Lobo.
