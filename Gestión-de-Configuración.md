@@ -1,8 +1,8 @@
 <html>
 <body>
-<!--StartFragment--><h1 dir="ltr">6. Gestión de Configuración</h1>
+<!--StartFragment--><h1 dir="ltr">Gestión de Configuración</h1>
 
-<h2 dir="ltr">6.1. Introducción</h2>
+<h2 dir="ltr">Introducción</h2>
 
 <h3 dir="ltr">Propósito</h3>
 
@@ -31,7 +31,7 @@
 </ul>
 
 <hr style="">
-<h2 dir="ltr" style="">6.2. Criterios para la Identificación de los Elementos de Configuración</h2>
+<h2 dir="ltr" style="">Criterios para la Identificación de los Elementos de Configuración</h2>
 
 <p dir="ltr" style="">Se aplicará control de configuración a todos los artefactos que evolucionan durante el proyecto:</p>
 
@@ -63,7 +63,7 @@
 <p dir="ltr" style="">Todo elemento se identificará por su versión y quedará vinculado a su Issue en GitHub.</p>
 
 <hr style="">
-<h2 dir="ltr" style="">6.3. Limitaciones y Suposiciones</h2>
+<h2 dir="ltr" style="">Limitaciones y Suposiciones</h2>
 
 <h3 dir="ltr" style="">Limitaciones</h3>
 
@@ -89,7 +89,7 @@
 </ul>
 
 <hr style="">
-<h2 dir="ltr" style="">6.4. Responsabilidades y Autoridades del Plan</h2>
+<h2 dir="ltr" style="">Responsabilidades y Autoridades del Plan</h2>
 
 <p dir="ltr" style="">Para asegurar que los ingenieros humanos mantengamos siempre el control (<em>man in the loop</em>), definimos quién responde por cada activo y quién lo aprueba.</p>
 
@@ -122,7 +122,7 @@ Construcciones y Releases | Equipo completo | Coordinador/a (CM Authority) | Mer
 </div>
 
 <hr style="">
-<h2 dir="ltr" style="">6.5. Organización del Proyecto</h2>
+<h2 dir="ltr" style="">Organización del Proyecto</h2>
 
 <p dir="ltr" style="">El equipo trabaja según las disciplinas del PUD (Requisitos, Análisis, Diseño, Implementación y Pruebas, <strong>RADIT</strong>), repartiendo horas y costes en las tablas de planificación.</p>
 
@@ -131,7 +131,7 @@ Construcciones y Releases | Equipo completo | Coordinador/a (CM Authority) | Mer
 <p dir="ltr" style="">El avance se monitoriza en el tablero Kanban de GitHub Projects y en Insights, incorporando al profesor como <em>contributor</em>.</p>
 
 <hr style="">
-<h2 dir="ltr" style="">6.6. Responsabilidades de CM</h2>
+<h2 dir="ltr" style="">Responsabilidades de CM</h2>
 
 <h3 dir="ltr" style="">Control de Versiones</h3>
 
@@ -148,7 +148,7 @@ Construcciones y Releases | Equipo completo | Coordinador/a (CM Authority) | Mer
 </ul>
 
 <hr style="">
-<h2 dir="ltr" style="">6.7. Políticas Aplicables, Directivas y Procedimientos</h2>
+<h2 dir="ltr" style="">Políticas Aplicables, Directivas y Procedimientos</h2>
 
 <p dir="ltr" style="">Aplicamos el estándar <strong>IEEE 828-2012</strong> junto con <strong>Semantic Versioning</strong> (<code dir="ltr">MAJOR.MINOR.PATCH</code>) tanto para cada componente como para las construcciones globales, articulado mediante cinco tipos de ramas en Git Flow.</p>
 
@@ -171,7 +171,7 @@ Construcciones y Releases | Equipo completo | Coordinador/a (CM Authority) | Mer
 </ul>
 
 <hr style="">
-<h2 dir="ltr" style="">6.8. Actividades Planificadas, Agenda y Recursos</h2>
+<h2 dir="ltr" style="">Actividades Planificadas, Agenda y Recursos</h2>
 
 <h3 dir="ltr" style="">Agenda</h3>
 
@@ -191,7 +191,7 @@ Construcciones y Releases | Equipo completo | Coordinador/a (CM Authority) | Mer
 </ul>
 
 <hr style="">
-<h2 dir="ltr" style="">6.9. Mantenimiento del Plan de CM</h2>
+<h2 dir="ltr" style="">Mantenimiento del Plan de CM</h2>
 
 <p dir="ltr" style="">Este plan se revisará al inicio de cada fase del PUD y al cierre de las iteraciones.</p>
 
