@@ -1,139 +1,200 @@
-## Introducción
+<html>
+<body>
+<!--StartFragment--><h1 dir="ltr">6. Gestión de Configuración</h1>
 
-El propósito de este plan consiste en establecer una guía clara para gestionar la configuración del **Sistema Integral de Gestión de Radiodiagnóstico e Imagen Médica del Servicio de Salud de Castilla-La Mancha (SESCAM)**, asegurando la integridad del producto, facilitando el control de los cambios —tanto los realizados manualmente como los asistidos por agentes de IA— y optimizando el control del sistema a lo largo de todo su ciclo de vida.
+<h2 dir="ltr">6.1. Introducción</h2>
 
----
+<h3 dir="ltr">Propósito</h3>
 
-## Alcance del Plan
+<p dir="ltr">El propósito de este plan es establecer la guía para gestionar la configuración del <strong>Sistema Integral de Gestión de Radiodiagnóstico e Imagen Médica del SESCAM</strong>, garantizando la integridad del producto, facilitando el control de cambios y supervisando su evolución durante todo su ciclo de vida.</p>
 
-Este plan abarca desde la identificación inicial de los artefactos y el control de versiones hasta la auditoría de los elementos de configuración del sistema del SESCAM, acompañando al proyecto desde su fase de Inicio (Iteración 0) y su desarrollo incremental por iteraciones, hasta su integración final en la fase de Transición (Iteración N), su despliegue y su futuro mantenimiento.
+<h3 dir="ltr">Alcance del Plan</h3>
 
----
+<p dir="ltr">El alcance abarca desde la identificación inicial de los artefactos y el control de versiones hasta las auditorías finales, cubriendo desde la fase de Inicio (<strong>Iteración 0</strong>) hasta la entrega en la fase de Transición (<strong>Iteración N</strong>) y su mantenimiento.</p>
 
-## Relación con la Organización y Otros Proyectos
+<h3 dir="ltr">Relación con la Organización y Otros Proyectos</h3>
 
-El plan de CM está alineado con el estándar **IEEE 828**, con el **Proceso Unificado de Desarrollo (PUD)** (dirigido por casos de uso, iterativo e incremental, y centrado en la arquitectura) y con los objetivos académicos de Ingeniería del Software II. Asimismo, tiene en cuenta la necesidad de diseñar un sistema preparado para integrarse de forma progresiva con otros servicios hospitalarios como el SSO corporativo, la HCE, el sistema de admisión y la plataforma RIS/PACS mediante los estándares DICOM, HL7 y FHIR.
+<p dir="ltr">El documento se alinea con el estándar <strong>IEEE 828</strong> y con el <strong>Proceso Unificado de Desarrollo (PUD)</strong>, manteniendo un enfoque iterativo, incremental, dirigido por casos de uso y centrado en la arquitectura.</p>
 
----
+<p dir="ltr" style="">Asimismo, contempla la integración progresiva con servicios hospitalarios centrales (SSO, HCE, admisión y RIS/PACS bajo estándares DICOM, HL7 y FHIR).</p>
 
-## Términos Claves y Referencias
+<h3 dir="ltr" style="">Términos Clave y Referencias</h3>
 
-A lo largo del proyecto aplicamos los siguientes conceptos fundamentales:
+<p dir="ltr" style="">Se aplican conceptos clave como:</p>
 
-* **Baseline (Línea base):** Punto de referencia aprobado para la arquitectura, los requisitos y la configuración del sistema en cada fase.
-* **Branching (Git Flow):** Estrategia de ramificación utilizada para aislar el desarrollo de cada funcionalidad e integrar los cambios de forma ordenada.
-* **Pull Request (PR):** Mecanismo de revisión y aprobación previo a cualquier fusión de código en las ramas principales.
-* **Release y Semantic Versioning:** Liberación controlada de versiones de componentes y construcciones siguiendo el formato `MAJOR.MINOR.PATCH`.
-* **Módulo Maven:** Componente independiente desarrollado en una iteración que implementa un caso de uso con bajo acoplamiento.
-* **SDD (Spec-Driven Development):** Desarrollo guiado por especificaciones persistentes (`PLAN.md`, `CONTEXT.md`, `DECISIONS.md`) bajo supervisión humana (*man in the loop*).
-* **Auditoría de Configuración:** Revisión periódica para validar que el producto construido cumple los requisitos y guarda coherencia con la documentación.
+<ul dir="ltr" style="">
+<li><strong>Baseline</strong>: Línea base de configuración.</li>
+<li><strong>Branching</strong>: Estrategia de ramas.</li>
+<li><strong>Pull Request</strong>: Solicitud de integración revisada.</li>
+<li><strong>Release</strong>: Gestión de versiones y liberaciones.</li>
+<li><strong>Auditorías de Configuración</strong>: Proceso de revisión y validación.</li>
+</ul>
 
----
+<hr style="">
+<h2 dir="ltr" style="">6.2. Criterios para la Identificación de los Elementos de Configuración</h2>
 
-## Criterios para la Identificación de los Elementos de Configuración
+<p dir="ltr" style="">Se aplicará control de configuración a todos los artefactos que evolucionan durante el proyecto:</p>
 
-Aplicaremos control de configuración a todos los artefactos que evolucionan durante el proyecto:
+<ul dir="ltr" style="">
+<li>Documentos de requisitos y casos de uso.</li>
+<li>Actas de reuniones.</li>
+<li>Hojas de imputación de horas.</li>
+<li>Modelos de análisis y diseño creados en Visual Paradigm o exportados en XML/PlantUML.</li>
+</ul>
 
-* **Documentación de requisitos y seguimiento:** Catálogo de requisitos funcionales y de calidad (ISO 25010), casos de uso, tablas de planificación, actas de reuniones y registros de imputación de horas.
-* **Ficheros de contexto y gobierno de IA:** Archivos `PLAN.md`, `CONTEXT.md` y `DECISIONS.md` alojados en el repositorio.
-* **Modelos arquitectónicos y de diseño:** Proyectos de Visual Paradigm (`.vpp`) y diagramas generados en XML / PlantUML.
-* **Código fuente y construcción:** Proyecto **Maven multimódulo** en Java (`pom.xml` padre, submódulos por componente, interfaces y clases organizadas bajo el patrón MVC).
-* **Activos de prueba y despliegue:** Pruebas unitarias y de integración, scripts de compilación y manuales de usuario.
+<p dir="ltr" style="">Al emplear agentes de IA bajo un enfoque Spec-Driven Development (SDD), también se controlan los ficheros Markdown que restringen su comportamiento:</p>
 
-Cada elemento quedará identificado mediante su versión semántica y vinculado directamente al *Issue* correspondiente de GitHub para mantener una trazabilidad completa.
+<ul dir="ltr" style="">
+<li><code dir="ltr">PLAN.md</code> (planificación)</li>
+<li><code dir="ltr">CONTEXT.md</code> (contexto e interfaces)</li>
+<li><code dir="ltr">DECISIONS.md</code> (suposiciones y decisiones arquitectónicas)</li>
+</ul>
 
----
+<p dir="ltr" style="">A nivel técnico, se gestionan:</p>
 
-## Limitaciones y Suposiciones
+<ul dir="ltr" style="">
+<li>El <code dir="ltr">pom.xml</code> raíz y cada submódulo Maven generado por iteración.</li>
+<li>Interfaces y clases Java.</li>
+<li>Pruebas unitarias y de integración.</li>
+<li>Scripts.</li>
+<li>Manuales de usuario.</li>
+</ul>
 
-### Limitaciones
+<p dir="ltr" style="">Todo elemento se identificará por su versión y quedará vinculado a su Issue en GitHub.</p>
 
-* Presupuesto acotado para la ejecución del proyecto, partiendo de unos costes estimados en recursos humanos de 1.000 € para la Iteración 0 y de 2.000 € para la Iteración N, junto con la gestión de licencias y tokens de los modelos LLM empleados.
-* Uso del stack tecnológico definido para la asignatura: lenguaje **Java**, gestión multimódulo con **Apache Maven**, modelado en **Visual Paradigm** y control del proyecto en **GitHub**.
+<hr style="">
+<h2 dir="ltr" style="">6.3. Limitaciones y Suposiciones</h2>
 
-### Suposiciones
+<h3 dir="ltr" style="">Limitaciones</h3>
 
-* El equipo humano está formado por 6 integrantes organizados por perfiles: 2 especialistas en requisitos y análisis, 2 diseñadores e implementadores, y 2 testers, apoyados por agentes de IA bajo supervisión humana.
-* Se adopta una correspondencia inicial **1 Requisito Funcional : 1 Caso de Uso : 1 Iteración**, donde cada iteración da lugar a un componente gestionado como un módulo Maven.
-* Se aplica una programación orientada a interfaces (*"El Ingeniero diseña las Interfaces; la IA Implementa los Contratos"*) sobre una arquitectura cliente-servidor multidispositivo (escritorio, móvil y web con soporte DICOM).
+<ul dir="ltr" style="">
+<li>Presupuesto ajustado, con costes base en recursos humanos de <strong>1.000 €</strong> para la Iteración 0 y de <strong>2.000 €</strong> para la Iteración N.</li>
+<li>A ello se suma el coste de licencias o consumo de tokens de los modelos de IA.</li>
+</ul>
 
----
+<h3 dir="ltr" style="">Suposiciones</h3>
 
-## Responsabilidades y Autoridades del Plan
+<ul dir="ltr" style="">
+<li>Tecnología: desarrollo en Java mediante un proyecto multimódulo en Maven, Visual Paradigm para modelado, GitHub (cuenta UCLM) para gestión colaborativa y VS Code con GitHub Copilot Chat como entorno asistido.</li>
+<li>El equipo estará compuesto por <strong>6 personas</strong>:
+<ul dir="ltr">
+<li>2 especialistas en requisitos y análisis.</li>
+<li>2 diseñadores e implementadores.</li>
+<li>2 testers.</li>
+</ul>
 
-### Autoridades y Criterios de Aprobación
+</li>
+<li>Relación 1:1: cada requisito funcional equivale a un caso de uso y se aborda en una única iteración que produce un módulo Maven independiente.</li>
+<li>Arquitectura cliente-servidor multicapa (MVC) orientada a interfaces para clientes de escritorio (Windows, Linux, Mac), móviles (Android, iOS, iPadOS) y web con visor DICOM.</li>
+</ul>
 
-* **Autoridad de CM (Coordinador/a del Proyecto):** Es la persona encargada de administrar el repositorio, velar por el cumplimiento del plan de configuración y autorizar las fusiones finales y liberaciones en la rama principal.
-* **¿Quién aprueba los requisitos?:** Los **especialistas en requisitos y análisis**, junto con el Coordinador/a tras las reuniones de equipo, validan y aprueban los requisitos y casos de uso antes de iniciar su desarrollo, registrándolo en las actas y en `DECISIONS.md`.
-* **¿Quién se responsabiliza de cada componente?:** Cada módulo Maven tiene asignado un **diseñador/implementador responsable**, cuya asignación se acuerda en reunión y queda reflejada nominalmente en el *Issue* de GitHub de esa iteración.
-* **¿Quién aprueba los componentes?:** Para aprobar un componente e integrarlo mediante *Pull Request*, debe superar la validación de los **testers** (ejecución exitosa de pruebas y cumplimiento de los criterios de aceptación) y la revisión de diseño de otro compañero, antes de recibir el visto bueno final del **Coordinador/a**.
+<hr style="">
+<h2 dir="ltr" style="">6.4. Responsabilidades y Autoridades del Plan</h2>
 
-| Activo / Entregable | Responsable de Elaboración | Autoridad de Aprobación | Evidencia en el Repositorio |
-| :--- | :--- | :--- | :--- |
-| **Requisitos y Casos de Uso** | Especialistas en Requisitos y Análisis | Equipo de Requisitos y Coordinador/a | Actas de reunión, Wiki y `CONTEXT.md` |
-| **Interfaces y Arquitectura** | Diseñadores del Sistema | Equipo de Diseño y Coordinador/a | Diagramas VP, `DECISIONS.md` e interfaces Java |
-| **Componente (Módulo Maven)** | Diseñador asignado + Agente IA | Testers + Diseñador revisor | *Pull Request* revisado y cierre del *Issue* |
-| **Construcciones y Releases** | Equipo completo | Coordinador/a del Proyecto | Merge a `main` y etiqueta SemVer |
+<p dir="ltr" style="">Para asegurar que los ingenieros humanos mantengamos siempre el control (<em>man in the loop</em>), definimos quién responde por cada activo y quién lo aprueba.</p>
 
-### Compromisos del Equipo
+<h3 dir="ltr" style="">Autoridades</h3>
 
-Todo el equipo de trabajo es responsable de seguir este plan, respetar la prohibición de hacer commits directos en `main`, auditar el código sugerido por los agentes de IA y mantener al día la trazabilidad entre reuniones, *Issues* y el tablero Kanban.
+<p dir="ltr" style="">El/La <strong>Coordinador/a</strong> actúa como autoridad de configuración (<strong>CM Authority</strong>), supervisando el repositorio y las liberaciones.</p>
 
----
+<p dir="ltr" style="">Los especialistas en requisitos y análisis, junto con el coordinador en las reuniones, aprueban el catálogo de requisitos y casos de uso antes de cada iteración, registrándolo en actas y en <code dir="ltr">DECISIONS.md</code>.</p>
 
-## Organización del Proyecto
+<h3 dir="ltr" style="">Responsables</h3>
 
-El equipo se organiza siguiendo los roles y disciplinas del PUD reflejados en el documento de planificación, donde se detallan las horas y costes por iteración. El progreso real del trabajo se coordina y monitoriza de forma continua a través del tablero **Kanban** de GitHub Projects y la sección de **Insights** del repositorio.
+<p dir="ltr" style="">Cada módulo Maven se asigna a un diseñador/implementador en la reunión de iteración mediante un Issue en GitHub, siendo responsable de diseñar sus interfaces y guiar al agente de IA.</p>
 
----
+<p dir="ltr" style="">Ningún componente se integra sin superar un doble filtro en su Pull Request:</p>
 
-## Responsabilidades de CM
+<ul dir="ltr" style="">
+<li>La validación de los testers (pruebas y criterios <em>Definition of Done</em>).</li>
+<li>La revisión de otro diseñador (interfaces y SOLID).</li>
+<li>La aprobación final de fusión del Coordinador/a.</li>
+</ul>
 
-### Control de Versiones con Git Flow
+<div dir="ltr" style="">
+Activo del Proyecto | Responsable de Elaboración | Encargado de Aprobación | Registro y Evidencia
+-- | -- | -- | --
+Requisitos y Casos de Uso | Especialistas en Requisitos y Análisis | Equipo de Requisitos y Coordinador/a | Actas, Wiki y CONTEXT.md
+Arquitectura e Interfaces | Diseñadores del Sistema | Equipo de Diseño y Coordinador/a | Visual Paradigm y DECISIONS.md
+Módulo Maven (Componente) | Diseñador asignado + Agente IA | Testers y Diseñador revisor | Pull Request aprobado e Issue
+Construcciones y Releases | Equipo completo | Coordinador/a (CM Authority) | Merge en main y tag SemVer
 
-Utilizamos la estrategia **Git Flow** para organizar las ramas del repositorio, gestionando todas las integraciones mediante **Pull Requests** y evitando cualquier commit directo sobre `main`:
+</div>
 
-* **`main`:** Contiene exclusivamente las versiones estables y auditadas del sistema.
-* **`develop`:** Rama central de integración donde confluyen los módulos Maven completados en cada iteración.
-* **`feature/ItX-CDUY-<modulo>`:** Ramas creadas desde `develop` para desarrollar el componente asignado en cada iteración.
-* **`release/vX.Y.Z`:** Ramas destinadas a preparar las entregas, realizar las pruebas de integración y empaquetar el sistema antes de fusionarlo en `main`.
-* **`hotfix/vX.Y.Z-<fix>`:** Ramas nacidas desde `main` para resolver incidencias críticas detectadas en versiones ya liberadas.
+<hr style="">
+<h2 dir="ltr" style="">6.5. Organización del Proyecto</h2>
 
-### Auditoría
+<p dir="ltr" style="">El equipo trabaja según las disciplinas del PUD (Requisitos, Análisis, Diseño, Implementación y Pruebas, <strong>RADIT</strong>), repartiendo horas y costes en las tablas de planificación.</p>
 
-Antes de cada liberación realizaremos reuniones de auditoría para comprobar que los componentes cumplen los requisitos establecidos, que superan las pruebas definidas y que la Wiki y los ficheros de contexto (`PLAN.md`, `CONTEXT.md`, `DECISIONS.md`) reflejan fielmente el estado del software.
+<p dir="ltr" style="">El análisis del dominio, la priorización, el diseño de interfaces con bajo acoplamiento y el diseño de pruebas recaen en los estudiantes, mientras que los agentes de IA aceleran la implementación de contratos y la ejecución de tests.</p>
 
----
+<p dir="ltr" style="">El avance se monitoriza en el tablero Kanban de GitHub Projects y en Insights, incorporando al profesor como <em>contributor</em>.</p>
 
-## Políticas Aplicables, Directivas y Procedimientos
+<hr style="">
+<h2 dir="ltr" style="">6.6. Responsabilidades de CM</h2>
 
-Nuestros procedimientos toman como referencia el estándar **IEEE 828-2012** para la gestión de cambios, las auditorías y la liberación de versiones. Cada tarea se registra en un **Issue de GitHub** con una plantilla que detalla sus objetivos, las disciplinas RADIT implicadas, las interfaces afectadas, los criterios de aceptación (*Definition of Done*) y la estimación de esfuerzo humano frente al asistido por IA.
+<h3 dir="ltr" style="">Control de Versiones</h3>
 
-### Plan de Versiones de Componentes y Construcciones (Semantic Versioning)
+<p dir="ltr" style="">Se utilizará la estrategia <strong>Git Flow</strong> para el control de ramas y versiones del código, prohibiendo terminantemente los commits directos en la rama <code dir="ltr">main</code> y gestionando toda integración mediante Pull Requests revisados.</p>
 
-Tanto los módulos Maven individuales como las construcciones integradas del sistema se etiquetan siguiendo **Semantic Versioning (`MAJOR.MINOR.PATCH`)**:
+<h3 dir="ltr" style="">Auditoría</h3>
 
-* **Iteración 0 (Fase de Inicio — `v0.1.0`):** Línea base con la planificación, el proyecto Maven padre y los documentos iniciales de especificación.
-* **Evolución de cada Componente (Módulo Maven):** Cada componente comienza en su rama `feature/*` como `0.1.0-SNAPSHOT` y pasa a `1.0.0` al aprobarse su *Pull Request* e integrarse en `develop`. Las ampliaciones posteriores compatibles aumentan la versión menor (`1.1.0`, `1.2.0`) y las correcciones de errores incrementan el parche (`1.0.1`).
-* **Evolución de las Construcciones Globales (*Builds*):** Con cada iteración superada e integrada en `develop`, la construcción general del sistema incrementa su versión menor (`v1.1.0`, `v1.2.0`, `v1.3.0`, etc.) reflejando la incorporación progresiva de los módulos de pacientes, médicos, admisión y administración.
-* **Iteración N (Fase de Transición — Release Final):** Integración de todos los componentes, ejecución de las pruebas de integración globales, empaquetado final y entrega del manual de usuario en la rama `main`.
+<p dir="ltr" style="">Antes de cada liberación se realizarán auditorías de configuración para verificar que:</p>
 
----
+<ul dir="ltr" style="">
+<li>Los módulos Maven coinciden con el diseño.</li>
+<li>La Wiki y los ficheros de contexto de la IA están actualizados.</li>
+<li>Existe trazabilidad completa entre actas de reunión, Issues, ramas, commits, Pull Requests y tablero Kanban.</li>
+</ul>
 
-## Actividades Planificadas, Agenda y Recursos
+<hr style="">
+<h2 dir="ltr" style="">6.7. Políticas Aplicables, Directivas y Procedimientos</h2>
 
-### Agenda
+<p dir="ltr" style="">Aplicamos el estándar <strong>IEEE 828-2012</strong> junto con <strong>Semantic Versioning</strong> (<code dir="ltr">MAJOR.MINOR.PATCH</code>) tanto para cada componente como para las construcciones globales, articulado mediante cinco tipos de ramas en Git Flow.</p>
 
-* **Iteración 0:** Planificación inicial, definición y aprobación de requisitos base, y configuración del repositorio multimódulo en GitHub.
-* **Iteraciones de Elaboración y Construcción:** Desarrollo incremental de cada módulo Maven en su rama correspondiente, revisión de *Pull Requests* y control de versiones por componente.
-* **Iteración N (Transición):** Integración final de los módulos, pruebas de integración, despliegue y redacción del manual de usuario.
+<h3 dir="ltr" style="">Estrategia de ramas</h3>
 
-### Recursos de CM
+<ul dir="ltr" style="">
+<li><code dir="ltr">main</code> aloja solo versiones estables.</li>
+<li><code dir="ltr">develop</code> centraliza la integración de las iteraciones.</li>
+<li><code dir="ltr">feature/</code>: para cada caso de uso se crea una rama desde <code dir="ltr">develop</code> hasta abrir su Pull Request.</li>
+<li><code dir="ltr">release/</code> prepara la entrega e integración final hacia <code dir="ltr">main</code>.</li>
+<li><code dir="ltr">hotfix/</code> corrige fallos críticos en producción.</li>
+</ul>
 
-Nuestra herramienta principal es **Git junto con GitHub**, que utilizamos para el control de versiones, la organización del flujo de trabajo en el tablero Kanban y la documentación centralizada en esta Wiki. Esto se complementa con **Apache Maven** para la gestión multimódulo, **Visual Paradigm / PlantUML** para el diseño arquitectónico y **VS Code con GitHub Copilot Chat** para el desarrollo asistido.
+<h3 dir="ltr" style="">Plan de versiones</h3>
 
----
+<ul dir="ltr" style="">
+<li>En la <strong>Iteración 0</strong> se fija la línea base y el proyecto Maven padre como <code dir="ltr">v0.1.0</code>.</li>
+<li>En cada iteración, el módulo Maven nace en su rama como <code dir="ltr">0.1.0-SNAPSHOT</code> y pasa a <code dir="ltr">1.0.0</code> al aprobarse su Pull Request (subiendo a <code dir="ltr">1.1.0</code> si amplía funciones o a <code dir="ltr">1.0.1</code> por correcciones).</li>
+<li>A la vez, la construcción global en <code dir="ltr">develop</code> suma versiones menores por iteración (<code dir="ltr">v1.1.0</code>, <code dir="ltr">v1.2.0</code>, <code dir="ltr">v1.3.0</code>...) hasta la <strong>Iteración N</strong> de transición, donde se empaqueta la release final en <code dir="ltr">main</code>.</li>
+</ul>
 
-## Mantenimiento del Plan de CM
+<hr style="">
+<h2 dir="ltr" style="">6.8. Actividades Planificadas, Agenda y Recursos</h2>
 
-Este plan se actualizará de forma continua a lo largo de las iteraciones para adaptarse a posibles cambios en los requisitos o ajustes en la planificación del equipo. Al comienzo de cada nueva fase del PUD revisaremos el documento y dejaremos constancia de cualquier cambio relevante en las actas de reunión y en el fichero `DECISIONS.md` para asegurar la viabilidad e integridad del proyecto.
+<h3 dir="ltr" style="">Agenda</h3>
+
+<ul dir="ltr" style="">
+<li><strong>Iteración 0</strong>: se configura el repositorio, el proyecto Maven multimódulo, la Wiki y las plantillas de Issues (con objetivos, disciplinas RADIT, interfaces, criterios de aceptación y horas estimadas con y sin IA).</li>
+<li><strong>Iteraciones intermedias</strong>: se desarrollan y auditan las ramas por componente.</li>
+<li><strong>Iteración N</strong>: se integran todos los módulos, se ejecutan las pruebas globales y se entrega el manual de usuario.</li>
+</ul>
+
+<h3 dir="ltr" style="">Recursos de CM</h3>
+
+<ul dir="ltr" style="">
+<li>Git y GitHub (Wiki, Issues, Kanban, Insights).</li>
+<li>Apache Maven.</li>
+<li>Visual Paradigm con PlantUML.</li>
+<li>VS Code con GitHub Copilot Chat.</li>
+</ul>
+
+<hr style="">
+<h2 dir="ltr" style="">6.9. Mantenimiento del Plan de CM</h2>
+
+<p dir="ltr" style="">Este plan se revisará al inicio de cada fase del PUD y al cierre de las iteraciones.</p>
+
+<p dir="ltr" style="">Cualquier desviación en fechas, ajuste en los requisitos o cambio en el uso de los agentes de IA se analizará en reunión y se actualizará tanto en este documento como en <code dir="ltr">DECISIONS.md</code> y en la Wiki del repositorio.</p><!--EndFragment-->
+</body>
+</html>
