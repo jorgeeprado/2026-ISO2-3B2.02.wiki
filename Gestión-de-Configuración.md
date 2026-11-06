@@ -111,13 +111,6 @@
 <li>La aprobación final de fusión del Coordinador/a.</li>
 </ul>
 
-<div dir="ltr" style="">
-Activo del Proyecto | Responsable de Elaboración | Encargado de Aprobación | Registro y Evidencia
--- | -- | -- | --
-Requisitos y Casos de Uso | Especialistas en Requisitos y Análisis | Equipo de Requisitos y Coordinador/a | Actas, Wiki y CONTEXT.md
-Arquitectura e Interfaces | Diseñadores del Sistema | Equipo de Diseño y Coordinador/a | Visual Paradigm y DECISIONS.md
-Módulo Maven (Componente) | Diseñador asignado + Agente IA | Testers y Diseñador revisor | Pull Request aprobado e Issue
-Construcciones y Releases | Equipo completo | Coordinador/a (CM Authority) | Merge en main y tag SemVer
 
 </div>
 
