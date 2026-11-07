@@ -16,7 +16,7 @@ Bienvenidos a la Wiki oficial del proyecto. Esta wiki centraliza toda la documen
 *   ⏱️ **[Ficheros de imputación de horas]**
 *   🧠 **[Autoevaluación y experiencia](Autoevaluación-y-experiencia)**
     *   *Autoevaluación y autocrítica individual de cada miembro sobre su experiencia en el proyecto.*
-*   🌐 **[Cómo llevar el proyecto "A Gran Escala" sin agobiarse] (Las 5 Reglas de Oro)**
+*   🌐 **[Cómo llevar el proyecto "A Gran Escala" sin agobiarse](https://github.com/jorgeeprado/2026-ISO2-3B1.01/wiki/%F0%9F%8C%90-C%C3%B3mo-llevar-el-proyecto-%22A-Gran-Escala%22-sin-agobiarse-(Las-5-Reglas-de-Oro))**
 
 ## 🏗️ Arquitectura y Tecnologías
 *   El desarrollo se gestiona como un proyecto multimódulo de Maven[cite: 2].
