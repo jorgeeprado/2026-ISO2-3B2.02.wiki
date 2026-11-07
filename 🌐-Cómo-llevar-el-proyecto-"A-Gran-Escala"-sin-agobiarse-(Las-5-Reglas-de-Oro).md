@@ -1,6 +1,3 @@
-# 🌐 Cómo llevar el proyecto "A Gran Escala" sin agobiarse (Las 5 Reglas de Oro)
-
-
 
 Si todos tenemos en cuenta estas 5 reglas a gran escala, sacamos la práctica con nota alta y sin trasnochar:
 
