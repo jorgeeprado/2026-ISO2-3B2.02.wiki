@@ -20,11 +20,13 @@ Bienvenidos a la Wiki oficial del proyecto. Esta página actúa como **guía de 
 5. ⚖️ **[Decisiones de Arquitectura y Diseño (ADR)](Decisiones)**  
    Resumen e índice de las decisiones arquitectónicas `D-001` a `D-033` y enlace al registro completo en el repositorio.
 6. 📝 **[Actas de las reuniones de coordinación](Actas-de-reuniones)**  
-   Índice histórico de todas las reuniones, decisiones, incidencias detectadas y compromisos trazables (`Acta nº 1` a `Acta nº 6`).
+   Índice histórico de todas las reuniones, decisiones, incidencias detectadas y compromisos trazables (`Acta nº 1` a `Acta nº 7`).
 7. 📘 **[Guía de Buenas Prácticas y Flujo Git](Guia-Buenas-Practicas-y-Flujo-Git)**  
    Directrices técnicas del equipo: aislamiento de contratos (`modulo-common-interfaces`), persistencia, trazabilidad en GitHub, modelado en Visual Paradigm y calendario hacia la entrega final del 15/12/2026.
 8. 🧠 **[Autoevaluación y experiencia](Autoevaluación-y-experiencia)**  
    Valoración individual y autocrítica de cada uno de los 7 miembros sobre su aprendizaje, el trabajo en equipo y la experiencia crítica con agentes de IA (AI4SE).
+9. 🧪 **[Parte Testing (Entrega 2 — 15/12/2026)](Parte-Testing)**  
+   Reparto por parejas/equipos, matriz rotativa de pasos (Maven, casos de prueba PDF y JUnit/JaCoCo ≥ 80% en `hotfix`) y enlaces a los repositorios `ISO2-2026-Grupo3B2.02-Testing-P1..P3`.
 
 ---
 
