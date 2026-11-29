@@ -1,1 +1,76 @@
-*   🔍 **Descripción de los casos de uso y documentos de análisis**
+# 🔍 Requisitos, Reglas de Negocio y Trazabilidad de los 24 Casos de Uso
+
+> **Documento fuente:** [`CONTEXT.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/CONTEXT.md) · **Planificación:** [Planificación](Planificación)
+
+---
+
+## 1. Catálogo de Actores
+
+### Actores Principales (Humanos)
+1. **Paciente (`PACIENTE`):** Autogestión de citas (`CU-01`), firma de consentimiento y checklist (`CU-22`), recepción de avisos (`CU-02`), consulta de historial (`CU-03`) e incidencias/encuestas (`CU-04`).
+2. **Médico (`MEDICO`, hereda de `PACIENTE` según RN-05):** Prescripción puntual y periódica (`CU-06`, `CU-07`), consulta de seguimiento/agendas (`CU-05`, `CU-08`), realización técnica (`CU-10`), visor DICOM e informes (`CU-09`), alertas críticas (`CU-24`) y estadísticas clínicas (`CU-11`).
+3. **Personal Administrativo / Admisión (`ADMINISTRATIVO_ADMISION`):** Citación formal (`CU-13`), agendas diarias (`CU-14`), listas de espera (`CU-15`), reasignación <48h (`CU-23`), censo de pacientes (`CU-12`) e informes operativos (`CU-16`).
+4. **Administrador del Sistema (`ADMIN_SISTEMA`):** Catálogo de pruebas (`CU-17`), RBAC (`CU-18`), auditoría médico-legal (`CU-19`), integraciones externas (`CU-20`) y cuadro de mando global (`CU-21`).
+
+### Actores Secundarios (Sistemas Externos)
+5. **SSO Corporativo (`ISsoClient`):** OIDC / SAML 2.0 / JWT.
+6. **Historia Clínica Electrónica (`IHceClient`):** HL7 v2/v3 y FHIR R4.
+7. **SisAdmision (`ISisAdmisionClient`):** Censo maestro de pacientes (HL7 ADT / FHIR).
+8. **Plataforma RIS/PACS (`IPacsClient`):** DICOM 3.0 (WADO-RS / QIDO-RS) y HL7 ORM/ORU.
+
+---
+
+## 2. Reglas de Negocio (`RN-01` a `RN-08`) y RNF (`ISO/IEC 25010`)
+
+- **RN-01:** Orden estricto de lista de espera (`URGENTE` > `PREFERENTE` > `ORDINARIO`, desempate FIFO por fecha de prescripción).
+- **RN-02:** Potestad administrativa exclusiva para asignar, reprogramar o cancelar citas definitivamente.
+- **RN-03:** Autogeneración de la siguiente solicitud en seguimientos periódicos al completar un ciclo.
+- **RN-04:** Bloqueo preventivo de realización de pruebas con contraste o RM si no consta consentimiento firmado y checklist de seguridad apto.
+- **RN-05:** Herencia funcional del rol `MEDICO` sobre las capacidades del rol `PACIENTE`.
+- **RN-06:** Alerta prioritaria síncrona multicanal al prescriptor ante hallazgos radiológicos críticos.
+- **RN-07:** Auditoría síncrona e inmutable (*append-only*, prohibidos `UPDATE` y `DELETE`) de todo acceso clínico/DICOM.
+- **RN-08:** Baja lógica obligatoria de pacientes (`activo = false`), prohibido el borrado físico.
+
+Resumen de Requisitos No Funcionales clave: **RNF-01/02** (desempeño transaccional ≤1.5s y visor DICOM ≤3s), **RNF-03** (HL7/FHIR/DICOM), **RNF-04/05/06** (SSO ≤300ms, TLS 1.3/AES-256, RBAC y no repudio), **RNF-07** (disponibilidad ≥99.9%), **RNF-08** (WCAG 2.1 AA), **RNF-09** (0 dependencias entre módulos backend; 100% contratos en `modulo-common-interfaces`), **RNF-10** (cobertura ≥80%, Mockito, Git Flow) y **RNF-11** (arquitectura Cliente-Servidor).
+
+---
+
+## 3. Matriz Completa de Trazabilidad (24 Casos de Uso + It. 0 / It. N)
+
+| CU | Iteración | Caso de Uso | Módulo Maven | Responsable | Milestone | Issue | PR | Estado Actual (29/11/2026) |
+| :-: | :-: | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
+| **It. 0** | It. 0 | Arquitectura Multimódulo y Cliente-Servidor | `common`, `backend`, `frontend` | `@jorgeeprado` | `v0.1.0` | [#67](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/67) | #19, #58 | ✅ Cerrada / Integrada en `develop` |
+| **CU-01** | It. 9 | Consultar y autogestionar citas por paciente | `modulo-citas-agendas` | `@PabloSanchezOr` / `@pedrodlafuente` | `v0.3.0` | [#50](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/50) | #44 | ✅ Cerrada / Integrada en `develop` |
+| **CU-02** | It. 14 | Emitir y consultar notificaciones (`02.1` y `02.2`) | `modulo-notificaciones-calidad` | `@marcoss66` | `v0.4.0` | [#26](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/26), [#27](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/27) | #28, #29 | ✅ Cerradas / Integradas en `develop` |
+| **CU-03** | It. 16 | Consultar historial de pruebas realizadas | `modulo-realizacion-informes-dicom` | `@jorgeeprado` | `v0.4.0` | [#63](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/63) | — | ⏳ Pendiente de implementar |
+| **CU-04** | It. 20 | Comunicar incidencias y encuestas satisfacción | `modulo-notificaciones-calidad` | `@marcoss66` | `v1.0.0` | [#64](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/64) | — | ⏳ Pendiente de implementar |
+| **CU-05** | It. 19 | Consultar información de seguimiento periódico | `modulo-prescripcion-seguimiento` | `@Neesii` | `v1.0.0` | [#21](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/21) | #60 | ✅ Cerrada / Integrada en `develop` |
+| **CU-06** | It. 5 | Prescribir prueba diagnóstica puntual | `modulo-prescripcion-seguimiento` | `@Neesii` | `v0.3.0` | [#10](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/10) | #53 | ✅ Cerrada / Integrada en `develop` |
+| **CU-07** | It. 6 | Prescribir seguimiento periódico automatizado | `modulo-prescripcion-seguimiento` | `@Neesii` | `v0.3.0` | [#20](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/20) | [#59](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/59) | 🔀 PR abierta con conflictos |
+| **CU-08** | It. 10 | Consultar solicitudes y agendas disponibles | `modulo-citas-agendas` | `@PabloSanchezOr` / `@pedrodlafuente` | `v0.3.0` | [#49](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/49) | #46 | ✅ Cerrada / Integrada en `develop` |
+| **CU-09** | It. 15 | Crear/consultar informes clínicos y visor DICOM | `modulo-realizacion-informes-dicom` | `@jorgeeprado` | `v0.4.0` | [#62](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/62) | — | ⏳ Pendiente de implementar |
+| **CU-10** | It. 12 | Registrar realización de prueba e incidencias | `modulo-realizacion-informes-dicom` | `@jorgeeprado` | `v0.4.0` | [#25](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/25) | #24 | ✅ Cerrada / Integrada en `develop` |
+| **CU-11** | It. 22 | Consultar estadísticas de prescripción médica | `modulo-analitica-estadisticas` | `@javiglr` | `v1.0.0` | [#15](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/15) | #36 | ✅ Cerrada / Integrada en `develop` |
+| **CU-12** | It. 3 | Alta, modificación y baja lógica de pacientes | `modulo-usuarios-seguridad` | `@carldm011` | `v0.2.0` | [#9](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/9) | #45 | ✅ Cerrada / Integrada en `develop` |
+| **CU-13** | It. 8 | Asignar, reprogramar y cancelar citas | `modulo-citas-agendas` | `@pedrodlafuente` / `@PabloSanchezOr` | `v0.3.0` | [#42](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/42) | #43 | ✅ Cerrada / Integrada en `develop` |
+| **CU-14** | It. 4 | Administrar agendas diarias de médicos y salas | `modulo-citas-agendas` | `@PabloSanchezOr` / `@pedrodlafuente` | `v0.2.0` | [#8](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/8) | #39 | ✅ Cerrada / Integrada en `develop` |
+| **CU-15** | It. 7 | Gestionar listas de espera, prioridades y huecos | `modulo-citas-agendas` | `@pedrodlafuente` / `@PabloSanchezOr` | `v0.3.0` | [#40](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/40) | #41 | ✅ Cerrada / Integrada en `develop` |
+| **CU-16** | It. 23 | Generar informes operativos ocupación/demoras | `modulo-analitica-estadisticas` | `@javiglr` | `v1.0.0` | [#14](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/14) | #37 | ✅ Cerrada / Integrada en `develop` |
+| **CU-17** | It. 1 | Configurar catálogo de pruebas y parámetros | `modulo-catalogo-configuracion` | `@pedrodlafuente` / `@PabloSanchezOr` | `v0.2.0` | [#6](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/6) | #30 | ⚠️ Abierta: alinear `ICatalogoConfiguracionService` y JaCoCo |
+| **CU-18** | It. 2 | Gestionar roles y permisos de usuarios (RBAC) | `modulo-usuarios-seguridad` | `@carldm011` | `v0.2.0` | [#7](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/7) | #54 | ✅ Cerrada / Integrada en `develop` |
+| **CU-19** | It. 13 | Auditar actividades y accesos a datos clínicos | `modulo-usuarios-seguridad` | `@carldm011` | `v0.4.0` | [#56](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/56) | #55 | ✅ Cerrada / Integrada en `develop` |
+| **CU-20** | It. 21 | Gestionar integración externa (SSO/HCE/PACS) | `modulo-usuarios-seguridad` | `@carldm011` | `v1.0.0` | [#65](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/65) | — | ⚠️ Parcial: falta supervisión conectores e `IHceClient` |
+| **CU-21** | It. 24 | Generar estadísticas globales y cuadro de mando | `modulo-analitica-estadisticas` | `@javiglr` | `v1.0.0` | [#66](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/66) | #36 | ⚠️ Código en `develop` (PR #36); pendiente JaCoCo/VP |
+| **CU-22** | It. 11 | Firmar consentimiento y checklist seguridad | `modulo-realizacion-informes-dicom` | `@jorgeeprado` | `v0.4.0` | [#11](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/11) | #23 | ✅ Cerrada / Integrada en `develop` |
+| **CU-23** | It. 17 | Reasignación inteligente de huecos (<48h) | `modulo-citas-agendas` | `@PabloSanchezOr` / `@pedrodlafuente` | `v1.0.0` | [#48](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/48) | #47 | ✅ Cerrada / Integrada en `develop` |
+| **CU-24** | It. 18 | Emitir alerta por hallazgo radiológico crítico | `modulo-notificaciones-calidad` | `@marcoss66` | `v1.0.0` | [#13](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/13) | #61 | ✅ Cerrada / Integrada en `develop` (hook CU-09 pendiente) |
+| **It. N** | It. N | E2E, Testing/JaCoCo, CI, VP, Manual, Releases | Transversal | Todo el equipo (`@jorgeeprado`) | `v1.0.0` | [#68](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/68)–[#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72) | — | ⏳ En planificación / ejecución final |
+
+---
+
+## 4. Documentos de Análisis y Modelado Visual Paradigm
+- Los diagramas UML y las especificaciones textuales RADIT en Visual Paradigm 18.0 (`.vpp` y exportaciones) se encuentran planificados y trazados en la Issue [#70](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/70) para su publicación definitiva antes del cierre del 15/12/2026.
+
+---
+
+[⬅️ Volver al Índice Principal (Home)](Home)

@@ -1,2 +1,37 @@
-*   ⚖️ **Decisiones**
-    *   *DECISIONS.md*
+# ⚖️ Decisiones de Arquitectura y Diseño (ADR)
+
+> **Registro completo en el repositorio (`develop`):** [`DECISIONS.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DECISIONS.md)  
+> **Enfoque:** Spec-Driven Development (SDD) & Architecture-Centric Unified Process
+
+---
+
+## Resumen de Decisiones Registradas (`D-001` a `D-033`)
+
+### Bloque Fundacional (Iteración 0 — `Acta nº 1`)
+- **D-001 · Herramientas y Agentes IA:** VS Code + GitHub Copilot Chat + Gemini/Antigravity bajo enfoque *man-in-the-loop* y guardarraíles Markdown.
+- **D-002 · Arquitectura Multimódulo (8+2 módulos):** 1 módulo transversal de contratos (`modulo-common-interfaces`), 7 módulos de negocio aislados en `backend/` y 0 dependencias cruzadas entre módulos de negocio (RNF-09).
+- **D-003 · Stack Tecnológico Base:** Java 17 LTS, Apache Maven 3.8+, JUnit Jupiter 5.10.2, Mockito 5.11.0 y cobertura mínima ≥ 80% (RNF-10).
+- **D-004 · Granularidad PUD:** Correspondencia estricta `1 RF = 1 Caso de Uso = 1 Iteración`.
+- **D-005 · Separación Autogestión vs Citación (RN-02):** Separación estricta entre `CU-01` (solicitudes de paciente) y `CU-13` (consolidación administrativa exclusiva).
+- **D-006 · Herencia Funcional Médico/Paciente (RN-05):** El rol `MEDICO` hereda los permisos del rol `PACIENTE` en `IUsuariosSeguridadService`.
+- **D-007 · Auditoría Síncrona e Inmutable (RN-07 / RNF-06):** Registro síncrono *append-only* en `IAuditoriaService` sin operaciones `UPDATE` ni `DELETE`.
+- **D-008 · Bloqueo Preventivo por Consentimiento (RN-04 / CU-22):** Bloqueo en `IRealizacionInformesService` (`CU-10`) si falta consentimiento firmado o existen contraindicaciones en el checklist.
+
+### Bloque Notificaciones y Calidad (`Módulo 4` — Marcos Díaz-Pavón)
+- **D-009 · Despacho desacoplado (`CU-02.1`):** `NotificacionesCalidadService` despacha mediante `ICanalNotificacion` con estados `PENDIENTE`, `ENVIADA`, `PARCIAL` o `FALLIDA`.
+- **D-010 · Consulta y persistencia JPA (`CU-02.2`):** API REST con Spring Web y Spring Data JPA (H2 en tests), conservando `INotificacionRepository` y adaptador en memoria.
+- **D-033 · Alerta por Hallazgo Crítico (`CU-24` / RN-06):** Envío síncrono multicanal (`POST /api/notificaciones/alertas-hallazgo-critico`) y contrato de extensión `<<extend>>` desde `CU-09`.
+
+### Bloque Citas y Agendas (`Módulo 1` — Pedro de la Fuente y Pablo Sánchez)
+- **D-011 a D-016 · Agendas diarias y turnos (`CU-14`):** Reutilización segura de `AgendaMedicaDTO` con `TipoRecurso { MEDICO, SALA }`, contratos ISP (`GestionAgendaService`, `DisponibilidadAgendaService`), intervalos semiabiertos sin solapes, integridad frente a turnos ocupados, motivos obligatorios de bloqueo, DAO en memoria y JaCoCo 0.8.12 ≥ 80%.
+- **D-017 a D-021 · Listas de espera (`CU-15`):** Copia inmutable en `EntradaListaEsperaDTO`, comparador determinista `OrdenListaEspera` (RN-01), separación ISP (`GestionListaEsperaService` / `CandidatosListaEsperaService`), reutilización de huecos de CU-14 y persistencia en memoria con `Clock`.
+- **D-022 a D-026 · Citación administrativa (`CU-13`):** Contratos segregados (`CitacionAdministrativaService`, `ConsultaCitasService`) frente a heredados, `CitaRegistro`, orquestación con compensación inversa, ciclo de estados y registro de saltos de orden.
+- **D-027 · Consulta de solicitudes y agendas (`CU-08`):** `ConsultaSolicitudesAgendasServiceImpl` delega en `IPrescripcionService` y `DisponibilidadAgendaService`.
+- **D-031 · Reasignación de huecos <48h (`CU-23`):** Ventana temporal estricta `(ahora, ahora + 48h)` con `Clock` inyectado, exclusión de solicitud cancelada y delegación obligatoria en `CitacionAdministrativaService`. *(Nota: numeración salta de D-027 a D-031 en `DECISIONS.md` histórico).*
+
+### Bloque Arquitectura Global (`Iteración 18` — Jorge Prado)
+- **D-032 · Reestructuración Física Cliente-Servidor (`RNF-11` / `RNF-09`):** Organización en `modulo-common-interfaces/` (raíz), `backend/` (7 módulos servidor) y `frontend/` (`SescamBackendGateway`, `SescamClientView`) con 0 dependencias entre Cliente y las implementaciones de Backend.
+
+---
+
+[⬅️ Volver al Índice Principal (Home)](Home)

@@ -1,2 +1,81 @@
-*   📅 **Planificación y ejecución del proyecto**
-    *   *Incluye el coste final, agenda, calendario de liberaciones (releases) y estimación de esfuerzos comparando el uso de IA.*
+# 📅 Planificación y Ejecución del Proyecto (PUD)
+
+> **Documento fuente:** [`PLAN.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/PLAN.md) · **Grupo:** `3B2.02`  
+> **Directriz Metodológica:** `1 Requisito Funcional = 1 Caso de Uso = 1 Iteración`  
+> **Entrega Bloque 1:** 13 de Noviembre de 2026 · **Entrega Bloque 2 (Final):** 15 de Diciembre de 2026
+
+---
+
+## 1. Parámetros Económicos y Comparativa IA vs. Desarrollo Tradicional
+
+- **Jornada laboral humana:** 40 horas/semana por consultor junior (`25 €/hora`).
+- **Coste fijo Iteración 0 (Inicio):** 1.000,00 €.
+- **Coste fijo Iteración N (Transición / Cierre):** 2.000,00 €.
+- **Coste de Licencias IA:** 0,00 € adicionales (licencias académicas UCLM para GitHub Copilot y Gemini / Antigravity).
+- **Reducción de esfuerzo estimada con IA:** ~60%–70% en generación repetitiva (esqueletos MVC, DTOs, repositorios en memoria y plantillas de test), manteniendo el 30%–40% de esfuerzo humano en diseño de contratos, auditoría *man-in-the-loop*, reglas de negocio, pruebas Mockito y revisión de PRs.
+
+### Presupuesto Global por Fases PUD
+
+| Fase PUD | Iteraciones | Horas (con IA) | Horas (sin IA) | Coste Económico (RR. HH.) |
+| :--- | :--- | :---: | :---: | :---: |
+| **Fase 1: Inicio** | Iteración 0 | 40 h | 80 h | 1.000,00 € (Fijo) |
+| **Fase 2: Elaboración** | Iteraciones 1 a 6 (Oleada 1) | 120 h | 280 h | 3.000,00 € |
+| **Fase 3: Construcción** | Iteraciones 7 a 20 (Oleadas 2 y 3) | 280 h | 700 h | 7.000,00 € |
+| **Fase 3: Construcción** | Iteraciones 21 a 24 (Oleada 4) | 80 h | 200 h | 2.000,00 € |
+| **Fase 4: Transición** | Iteración N (Integración y Cierre) | 80 h | 160 h | 2.000,00 € (Fijo) |
+| **TOTALES** | **26 Iteraciones** | **600 h** | **1.420 h** | **15.000,00 €** |
+
+---
+
+## 2. Calendario de Liberaciones (Releases SemVer y Milestones GitHub)
+
+| Milestone / Release | Fecha Objetivo | Alcance Funcional | Estado a 29/11/2026 |
+| :--- | :---: | :--- | :--- |
+| **[v0.1.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/1) · Hito 0 (Inicio)** | 28/10/2026 | Esqueleto multimódulo Maven, contratos compartidos, DTOs y guardarraíles SDD (`It. 0`). | Código integrado (`PR #19`, `PR #58`); pendiente release/tag formal en `main`. |
+| **[v0.2.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/2) · Hito 1 (Oleada 1)** | 04/11/2026 | `CU-17` (Catálogo), `CU-18` (RBAC), `CU-12` (Pacientes) y `CU-14` (Agendas diarias). | `CU-18`, `CU-12` y `CU-14` completados; `CU-17` (#6) pendiente de alineación a `ICatalogoConfiguracionService`. |
+| **[v0.3.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/3) · Hito 2 (Oleada 2 - Bloque 1)** | 13/11/2026 | `CU-06`, `CU-07` (Prescripción), `CU-15` (Listas espera), `CU-13` (Citación), `CU-01` y `CU-08`. | 5 de 6 completados en `develop`; `CU-07` en `PR #59` pendiente de resolver conflicto. |
+| **[v0.4.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/4) · Hito 3 (Oleada 3)** | 27/11/2026 | `CU-22`, `CU-10` (Realización), `CU-19` (Auditoría), `CU-02` (Notificaciones), `CU-09` (Informes/DICOM) y `CU-03` (Historial). | 4 de 6 completados en `develop`; pendientes `CU-09` (#62) y `CU-03` (#63). |
+| **[v1.0.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/5) · Hito Final (Oleada 4 + It. N)** | 15/12/2026 | `CU-23`, `CU-24`, `CU-05`, `CU-04`, `CU-20`, `CU-11`, `CU-16`, `CU-21` + Integración E2E, JaCoCo ≥80%, VP, Manual y release a `main`. | `CU-23`, `CU-24`, `CU-05`, `CU-11`, `CU-16` y `CU-21` implementados en `develop`; pendientes `CU-04` (#64), `CU-20` (#65) e Iteración N (#68–#72). |
+
+---
+
+## 3. Desglose de Iteraciones por Oleadas
+
+### Oleada 1 — Configuración, Usuarios y Catálogo (v0.2.0)
+- **It. 1 (`CU-17`):** Configurar catálogo de pruebas y salas (`modulo-catalogo-configuracion`, Pedro / Pablo)
+- **It. 2 (`CU-18`):** Gestionar roles y permisos RBAC (`modulo-usuarios-seguridad`, Carlos)
+- **It. 3 (`CU-12`):** Gestionar alta, modificación y baja lógica de pacientes (`modulo-usuarios-seguridad`, Carlos)
+- **It. 4 (`CU-14`):** Gestionar agendas diarias de médicos y salas (`modulo-citas-agendas`, Pedro / Pablo)
+
+### Oleada 2 — Flujo Core de Prescripción y Citación (v0.3.0)
+- **It. 5 (`CU-06`):** Prescribir prueba diagnóstica puntual (`modulo-prescripcion-seguimiento`, Inés)
+- **It. 6 (`CU-07`):** Prescribir seguimiento periódico automatizado (`modulo-prescripcion-seguimiento`, Inés)
+- **It. 7 (`CU-15`):** Gestionar listas de espera, prioridades y huecos (`modulo-citas-agendas`, Pedro / Pablo)
+- **It. 8 (`CU-13`):** Asignar, reprogramar y cancelar citas definitivamente (`modulo-citas-agendas`, Pedro / Pablo)
+- **It. 9 (`CU-01`):** Consultar y autogestionar citas por paciente (`modulo-citas-agendas`, Pedro / Pablo)
+- **It. 10 (`CU-08`):** Consultar estado de solicitudes y agendas disponibles (`modulo-citas-agendas`, Pedro / Pablo)
+
+### Oleada 3 — Realización Clínica, DICOM, Auditoría e Informes (v0.4.0)
+- **It. 11 (`CU-22`):** Firmar consentimiento informado y checklist seguridad (`modulo-realizacion-informes-dicom`, Jorge)
+- **It. 12 (`CU-10`):** Registrar realización de prueba e incidencias (`modulo-realizacion-informes-dicom`, Jorge)
+- **It. 13 (`CU-19`):** Auditar actividades y accesos a datos clínicos (`modulo-usuarios-seguridad`, Carlos)
+- **It. 14 (`CU-02`):** Emitir y consultar notificaciones y recordatorios (`modulo-notificaciones-calidad`, Marcos)
+- **It. 15 (`CU-09`):** Crear y consultar informes clínicos y visor DICOM (`modulo-realizacion-informes-dicom`, Jorge)
+- **It. 16 (`CU-03`):** Consultar historial de pruebas realizadas (`modulo-realizacion-informes-dicom`, Jorge)
+
+### Oleada 4 — Valor Añadido, Analítica e Interoperabilidad Externa (v1.0.0)
+- **It. 17 (`CU-23`):** Reasignación inteligente de huecos liberados <48h (`modulo-citas-agendas`, Pedro / Pablo)
+- **It. 18 (`CU-24`):** Emitir alerta clínica por hallazgo radiológico crítico (`modulo-notificaciones-calidad`, Marcos)
+- **It. 19 (`CU-05`):** Consultar información de seguimiento periódico (`modulo-prescripcion-seguimiento`, Inés)
+- **It. 20 (`CU-04`):** Comunicar incidencias y encuestas de satisfacción (`modulo-notificaciones-calidad`, Marcos)
+- **It. 21 (`CU-20`):** Gestionar integración con sistemas externos SSO/HCE/PACS (`modulo-usuarios-seguridad`, Carlos)
+- **It. 22 (`CU-11`):** Consultar estadísticas de prescripción médica (`modulo-analitica-estadisticas`, Javier)
+- **It. 23 (`CU-16`):** Generar informes operativos de ocupación y demoras (`modulo-analitica-estadisticas`, Javier)
+- **It. 24 (`CU-21`):** Generar estadísticas globales y cuadros de mando (`modulo-analitica-estadisticas`, Javier)
+
+### Cierre del Proyecto — Fase de Transición (v1.0.0)
+- **It. N (`#68` a `#72`):** Integración global E2E (`frontend` + `backend`), pruebas T4/T5, cobertura JaCoCo ≥ 80% y CI, modelado Visual Paradigm, manual de usuario, imputación de horas y release final `v1.0.0` en `main`.
+
+---
+
+[⬅️ Volver al Índice Principal (Home)](Home)
