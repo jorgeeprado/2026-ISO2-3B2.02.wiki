@@ -12,6 +12,7 @@ Bienvenidos a la Wiki oficial del proyecto. Esta página actúa como **guía de 
 - 📋 **[Tablero Kanban del Proyecto (GitHub Projects)](https://github.com/users/jorgeeprado/projects/1/views/1)** · 🗺️ **[Roadmap Temporal (hasta 15/12/2026)](https://github.com/users/jorgeeprado/projects/1/views/5)** · 📦 **[Backlog (37 Issues)](https://github.com/users/jorgeeprado/projects/1/views/2)** · 👥 **[Team items](https://github.com/users/jorgeeprado/projects/1/views/3)** · 🙋 **[My items](https://github.com/users/jorgeeprado/projects/1/views/4)**
 - 📖 **[Ver resumen visual del Tablero Kanban, Roadmap y Releases en la Wiki](Tablero-Kanban-y-Roadmap)**
 - 🚀 **Última Release estable en `main`:** **[`v0.4.0` — Hito 3 (PR #82)](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0)** (`427/427` tests Maven en verde, Módulo 3 completo al 100% con JaCoCo `95,35%`).
+- 🌐 **Integración E2E y Portal Web (`v1.0.0` en revisión):** **[PR #84 (`#68`)](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84)** — `SescamBackendGateway` cableado a los 7 módulos + `SescamWebPortalServer` (`http://127.0.0.1:8080`) + `integracion-e2e` (`434` tests Maven en verde).
 
 ---
 
@@ -28,7 +29,7 @@ Bienvenidos a la Wiki oficial del proyecto. Esta página actúa como **guía de 
 4. ⚙️ **[Gestión de Configuración (SCMP)](Gestión-de-Configuración)**  
    Plan conforme a IEEE 828-2012, estrategia Git Flow (`main`, `develop`, `feature/`, `release/`, `hotfix/`), plan de versiones SemVer, responsabilidades y auditorías de configuración.
 5. ⚖️ **[Decisiones de Arquitectura y Diseño (ADR)](Decisiones)**  
-   Resumen e índice de las decisiones arquitectónicas `D-001` a `D-033` y enlace al registro completo en el repositorio.
+   Resumen e índice de las decisiones arquitectónicas `D-001` a `D-036` y enlace al registro completo en el repositorio.
 6. 📝 **[Actas de las reuniones de coordinación](Actas-de-reuniones)**  
    Índice histórico de todas las reuniones, decisiones, incidencias detectadas y compromisos trazables (`Acta nº 1` a `Acta nº 7`).
 7. 📘 **[Guía de Buenas Prácticas y Flujo Git](Guia-Buenas-Practicas-y-Flujo-Git)**  
@@ -44,7 +45,7 @@ Bienvenidos a la Wiki oficial del proyecto. Esta página actúa como **guía de 
 
 - 📄 **[README.md](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/README.md)** — Visión general, árbol Cliente-Servidor (`modulo-common-interfaces`, `backend/`, `frontend/`) y comandos Maven.
 - 📄 **[CONTEXT.md](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/CONTEXT.md)** — Contexto hospitalario SESCAM, catálogo de actores, `RN-01..08` y `RNF-01..11`.
-- 📄 **[DECISIONS.md](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DECISIONS.md)** — Registro completo de Architecture Decision Records (`D-001` a `D-035`).
+- 📄 **[DECISIONS.md](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DECISIONS.md)** — Registro completo de Architecture Decision Records (`D-001` a `D-036`).
 - 📄 **[DIAGNOSTICO_SESCAM.md](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DIAGNOSTICO_SESCAM.md)** — Auditoría integral SCMP, trazabilidad de los 24 CUs y hoja de ruta al 15/12.
 - 📄 **[PLAN.md](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/PLAN.md)** — Planificación PUD detallada, oleadas funcionales y estimación económica.
 - 🎫 **[Issues](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues)** · 🔀 **[Pull Requests](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pulls)** · 🎯 **[Milestones](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestones)** · 🏷️ **[Releases](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases)**
@@ -53,6 +54,6 @@ Bienvenidos a la Wiki oficial del proyecto. Esta página actúa como **guía de 
 ---
 
 ## 🏗️ Arquitectura y Tecnologías
-- **Stack Base:** Java 17 LTS, Apache Maven 3.8+ (proyecto multimódulo Cliente-Servidor con 11 artefactos en el reactor), JUnit 5 (`5.10.2`), Mockito (`5.11.0`) y JaCoCo (`0.8.12`, umbral ≥ 80%).
+- **Stack Base:** Java 17 LTS, Apache Maven 3.8+ (proyecto multimódulo Cliente-Servidor con 12 artefactos en el reactor tras PR #84), JUnit 5 (`5.10.2`), Mockito (`5.11.0`) y JaCoCo (`0.8.12`, umbral ≥ 80%).
 - **Desacoplamiento estricto (RNF-09 / RNF-11):** La capa Cliente (`frontend`) y los 7 módulos de negocio de `backend/` dependen exclusivamente de `modulo-common-interfaces`.
 - **Control de Versiones y Releases:** Estrategia **Git Flow** con integración continua vía *Pull Requests* hacia `develop` y liberaciones estables hacia `main` bajo **Semantic Versioning** (`v0.1.0` a `v1.0.0`).

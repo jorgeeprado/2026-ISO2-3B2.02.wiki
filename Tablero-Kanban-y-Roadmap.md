@@ -24,18 +24,18 @@ El seguimiento diario de todas las tareas (**37 Issues**: **23 cerradas** y **14
 
 ```mermaid
 flowchart LR
-    PB["Product Backlog (9)\nIt. N (#68-#72) + Entrega 2 (#76-#79)"] --> RD["Ready (1)\nCU-04 (#64)"]
+    PB["Product Backlog (8)\nIt. N (#69-#72) + Entrega 2 (#76-#79)"] --> RD["Ready (1)\nCU-04 (#64)"]
     RD --> IP["In Progress (2)\nCU-17 (#6), CU-21 (#66)"]
-    IP --> IR["In Review (2)\nCU-07 (#20 / PR #59), CU-20 (#65 / PR #74)"]
+    IP --> IR["In Review (3)\nCU-07 (#20 / PR #59), CU-20 (#65 / PR #74), It.N.1 (#68 / PR #84)"]
     IR --> DN["Done (23)\nHitos v0.1.0 - v0.4.0 y 5 CUs de v1.0.0"]
 ```
 
 | Columna Kanban | Cantidad | Issues Incluidas | Regla de Transición |
 | :--- | :---: | :--- | :--- |
-| **`Product Backlog`** | **9** | `#68, #69, #70, #71, #72` (`Iteración N`) y `#76, #77, #78, #79` (`Entrega 2`) | Planificadas con fechas escalonadas entre el `01/12` y el `15/12/2026`. |
+| **`Product Backlog`** | **8** | `#69, #70, #71, #72` (`Iteración N`) y `#76, #77, #78, #79` (`Entrega 2`) | Planificadas con fechas escalonadas entre el `01/12` y el `15/12/2026`. |
 | **`Ready`** | **1** | `#64` (`CU-04`, `@marcoss66`) | Lista para arrancar en rama `feature/` desde `develop`. |
 | **`In Progress`** | **2** | `#6` (`CU-17`, `@pedrodlafuente`/`@PabloSanchezOr`) y `#66` (`CU-21`, `@javiglr`) | En ajuste técnico (alineación de interfaz en `CU-17` y JaCoCo ≥80% en `CU-21`). |
-| **`In Review`** | **2** | `#20` (`CU-07`, PR [#59](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/59)) y `#65` (`CU-20`, PR [#74](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/74)) | Pull Requests abiertas en revisión/resolución de conflictos contra `develop`. |
+| **`In Review`** | **3** | `#20` (`CU-07`, PR [#59](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/59)), `#65` (`CU-20`, PR [#74](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/74)) y `#68` (`It. N.1 E2E`, PR [#84](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84)) | Pull Requests abiertas contra `develop` en revisión/cierre. |
 | **`Done`** | **23** | `#7, #8, #9, #10, #11, #13, #14, #15, #21, #25, #26, #27, #40, #42, #48, #49, #50, #51, #52, #56, #62, #63, #67` | PR revisada, tests en verde y mergeada en `develop` (+ liberadas hasta `v0.4.0` en `main`). |
 
 ---
@@ -62,8 +62,8 @@ gantt
     CU-20 Conflicto PR #74 (#65)           :active, 2026-11-28, 2026-12-03
     CU-04 Incidencias/Encuestas (#64)      :2026-11-30, 2026-12-06
     section Iteracion N (SESCAM)
+    It.N.1 Integracion E2E Gateway (#68)   :active, 2026-11-30, 2026-12-11
     It.N.3 Visual Paradigm .vpp (#70)      :2026-12-01, 2026-12-12
-    It.N.1 Integracion E2E Gateway (#68)   :2026-12-07, 2026-12-11
     It.N.2 JaCoCo >=80% Global y CI (#69)  :2026-12-08, 2026-12-12
     It.N.4 Manual, Horas y Autoev (#71)    :2026-12-09, 2026-12-14
     It.N.5 Release v1.0.0 a main (#72)     :2026-12-12, 2026-12-15
@@ -82,7 +82,7 @@ gantt
 | **Desbloqueo PRs/Deuda** | **#65** `CU-20` Integración externa (PR #74) | `@carldm011` | `v1.0.0` | `In Review` | `28/11` → `03/12` |
 | **CU Funcional** | **#64** `CU-04` Incidencias y encuestas | `@marcoss66` | `v1.0.0` | `Ready` | `30/11` → `06/12` |
 | **Iteración N (Cierre)** | **#70** `It. N.3` Visual Paradigm `.vpp` y UML | Todo el equipo (7) | `v1.0.0` | `Product Backlog` | `01/12` → `12/12` |
-| **Iteración N (Cierre)** | **#68** `It. N.1` Integración E2E Gateway | `@jorgeeprado` | `v1.0.0` | `Product Backlog` | `07/12` → `11/12` |
+| **Iteración N (Cierre)** | **#68** `It. N.1` Integración E2E Gateway y Portal Web ([PR #84](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84)) | `@jorgeeprado` | `v1.0.0` | `In Review` | `30/11` → `11/12` |
 | **Iteración N (Cierre)** | **#69** `It. N.2` JaCoCo ≥80% global y CI | `@jorgeeprado` | `v1.0.0` | `Product Backlog` | `08/12` → `12/12` |
 | **Iteración N (Cierre)** | **#71** `It. N.4` Manual, Horas y Autoevaluación | Todo el equipo (7) | `v1.0.0` | `Product Backlog` | `09/12` → `14/12` |
 | **Iteración N (Cierre)** | **#72** `It. N.5` Release `v1.0.0` a `main` | `@jorgeeprado` | `v1.0.0` | `Product Backlog` | `12/12` → **`15/12`** |
