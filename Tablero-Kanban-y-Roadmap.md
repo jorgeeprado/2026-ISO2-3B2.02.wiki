@@ -2,7 +2,7 @@
 
 > **Proyecto GitHub (Projects v2):** **[SESCAM · Tablero Kanban PUD (3B2.02)](https://github.com/users/jorgeeprado/projects/1)**  
 > **Fecha de actualización:** 30 de noviembre de 2026 · **Entrega Final:** 15 de diciembre de 2026  
-> **Última Release estable en `main`:** **[`v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0)** (PR [#82](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/82)) · **Rama `develop`:** `0.5.0-SNAPSHOT` (PR [#83](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/83))
+> **Última Release estable en `main`:** **[`v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0)** (PR [#82](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/82), núcleo de dominio Oleada 3 sin portal web) · **Rama `develop`:** `0.5.0-SNAPSHOT` (PR [#83](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/83)) · **Portal Web + E2E (`v1.0.0`):** **[PR #84](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84)** ([Guía de Ejecución](Demo-Web-y-Ejecucion))
 
 ---
 

@@ -1,6 +1,7 @@
 ### 🏥 Proyecto SESCAM (3B2.02)
 
 - 🏠 **[Inicio (Home)](Home)**
+- 🌐 **[Demo Web y Ejecución (`:8080`)](Demo-Web-y-Ejecucion)**
 - 📊 **[Tablero Kanban y Roadmap](Tablero-Kanban-y-Roadmap)**
 - 🧪 **[Parte Testing (Entrega 2)](Parte-Testing)**
 
@@ -22,7 +23,7 @@
 - 📅 [Planificación](Planificación)
 - 🔍 [Requisitos y casos de uso](Requisitos-y-casos-de-uso)
 - ⚙️ [Gestión de Configuración](Gestión-de-Configuración)
-- ⚖️ [Decisiones (D-001..D-035)](Decisiones)
+- ⚖️ [Decisiones (D-001..D-036)](Decisiones)
 - 📝 [Actas de reuniones (1–7)](Actas-de-reuniones)
 - 📘 [Guía de Buenas Prácticas](Guia-Buenas-Practicas-y-Flujo-Git)
 - 🧠 [Autoevaluación](Autoevaluación-y-experiencia)

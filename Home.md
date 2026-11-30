@@ -11,8 +11,8 @@ Bienvenidos a la Wiki oficial del proyecto. Esta página actúa como **guía de 
 
 - 📋 **[Tablero Kanban del Proyecto (GitHub Projects)](https://github.com/users/jorgeeprado/projects/1/views/1)** · 🗺️ **[Roadmap Temporal (hasta 15/12/2026)](https://github.com/users/jorgeeprado/projects/1/views/5)** · 📦 **[Backlog (37 Issues)](https://github.com/users/jorgeeprado/projects/1/views/2)** · 👥 **[Team items](https://github.com/users/jorgeeprado/projects/1/views/3)** · 🙋 **[My items](https://github.com/users/jorgeeprado/projects/1/views/4)**
 - 📖 **[Ver resumen visual del Tablero Kanban, Roadmap y Releases en la Wiki](Tablero-Kanban-y-Roadmap)**
-- 🚀 **Última Release estable en `main`:** **[`v0.4.0` — Hito 3 (PR #82)](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0)** (`427/427` tests Maven en verde, Módulo 3 completo al 100% con JaCoCo `95,35%`).
-- 🌐 **Integración E2E y Portal Web (`v1.0.0` en revisión):** **[PR #84 (`#68`)](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84)** — `SescamBackendGateway` cableado a los 7 módulos + `SescamWebPortalServer` (`http://127.0.0.1:8080`) + `integracion-e2e` (`434` tests Maven en verde).
+- 🚀 **Última Release estable en `main`:** **[`v0.4.0` — Hito 3 (PR #82)](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0)** (`427/427` tests Maven en verde, Módulo 3 completo al 100% con JaCoCo `95,35%`, sin interfaz web aún).
+- 🌐 **Integración E2E y Portal Web (`v1.0.0` en revisión):** **[PR #84 (`#68`)](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84)** — `SescamBackendGateway` cableado a los 7 módulos + `SescamWebPortalServer` (`http://127.0.0.1:8080`) + `integracion-e2e` (`434` tests Maven en verde). 👉 **[Ver guía paso a paso de arranque y demo Web](Demo-Web-y-Ejecucion)**
 
 ---
 
@@ -20,6 +20,8 @@ Bienvenidos a la Wiki oficial del proyecto. Esta página actúa como **guía de 
 
 0. 📊 **[Tablero Kanban, Roadmap y Releases](Tablero-Kanban-y-Roadmap)**  
    Enlaces directos a las 5 vistas de GitHub Projects (`Tablero Kanban`, `Roadmap`, `Backlog`, `Team items`, `My items`), diagramas visuales de estado/cronograma y trazabilidad de la Release `v0.4.0` en `main`.
+0b. 🌐 **[Demo Web Cliente-Servidor y Guía de Ejecución](Demo-Web-y-Ejecucion)**  
+   Instrucciones paso a paso para levantar el Portal Web interactivo (`http://127.0.0.1:8080`), datos precargados y endpoints `/api/*` incluidos en la PR #84 (`Iteración N.1` / `v1.0.0`).
 1. 👥 **[Equipo y roles](Equipo-y-roles)**  
    Composición de los 7 integrantes, profesora de prácticas (`CarmenOrmeno`), reparto modular, roles PUD/RADIT y matriz de revisión por pares (*Code Review*).
 2. 📅 **[Planificación y ejecución del proyecto](Planificación)**  
