@@ -37,7 +37,7 @@ Resumen de Requisitos No Funcionales clave: **RNF-01/02** (desempeño transaccio
 
 ## 3. Matriz Completa de Trazabilidad (24 Casos de Uso + It. 0 / It. N)
 
-| CU | Iteración | Caso de Uso | Módulo Maven | Responsable | Milestone | Issue | PR | Estado Actual (29/11/2026) |
+| CU | Iteración | Caso de Uso | Módulo Maven | Responsable | Milestone | Issue | PR | Estado Actual (30/11/2026) |
 | :-: | :-: | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
 | **It. 0** | It. 0 | Arquitectura Multimódulo y Cliente-Servidor | `common`, `backend`, `frontend` | `@jorgeeprado` | `v0.1.0` | [#67](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/67) | #19, #58 | ✅ Cerrada / Integrada en `develop` |
 | **CU-01** | It. 9 | Consultar y autogestionar citas por paciente | `modulo-citas-agendas` | `@PabloSanchezOr` / `@pedrodlafuente` | `v0.3.0` | [#50](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/50) | #44 | ✅ Cerrada / Integrada en `develop` |
@@ -59,12 +59,13 @@ Resumen de Requisitos No Funcionales clave: **RNF-01/02** (desempeño transaccio
 | **CU-17** | It. 1 | Configurar catálogo de pruebas y parámetros | `modulo-catalogo-configuracion` | `@pedrodlafuente` / `@PabloSanchezOr` | `v0.2.0` | [#6](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/6) | #30 | ⚠️ Abierta: alinear `ICatalogoConfiguracionService` y JaCoCo |
 | **CU-18** | It. 2 | Gestionar roles y permisos de usuarios (RBAC) | `modulo-usuarios-seguridad` | `@carldm011` | `v0.2.0` | [#7](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/7) | #54 | ✅ Cerrada / Integrada en `develop` |
 | **CU-19** | It. 13 | Auditar actividades y accesos a datos clínicos | `modulo-usuarios-seguridad` | `@carldm011` | `v0.4.0` | [#56](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/56) | #55 | ✅ Cerrada / Integrada en `develop` |
-| **CU-20** | It. 21 | Gestionar integración externa (SSO/HCE/PACS) | `modulo-usuarios-seguridad` | `@carldm011` | `v1.0.0` | [#65](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/65) | — | ⚠️ Parcial: falta supervisión conectores e `IHceClient` |
+| **CU-20** | It. 21 | Gestionar integración externa (SSO/HCE/PACS) | `modulo-usuarios-seguridad` | `@carldm011` | `v1.0.0` | [#65](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/65) | [#74](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/74) | 🔀 PR abierta con conflictos (alinear ruta `backend/`) |
 | **CU-21** | It. 24 | Generar estadísticas globales y cuadro de mando | `modulo-analitica-estadisticas` | `@javiglr` | `v1.0.0` | [#66](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/66) | #36 | ⚠️ Código en `develop` (PR #36); pendiente JaCoCo/VP |
 | **CU-22** | It. 11 | Firmar consentimiento y checklist seguridad | `modulo-realizacion-informes-dicom` | `@jorgeeprado` | `v0.4.0` | [#11](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/11) | #23 | ✅ Cerrada / Integrada en `develop` |
 | **CU-23** | It. 17 | Reasignación inteligente de huecos (<48h) | `modulo-citas-agendas` | `@PabloSanchezOr` / `@pedrodlafuente` | `v1.0.0` | [#48](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/48) | #47 | ✅ Cerrada / Integrada en `develop` |
 | **CU-24** | It. 18 | Emitir alerta por hallazgo radiológico crítico | `modulo-notificaciones-calidad` | `@marcoss66` | `v1.0.0` | [#13](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/13) | #61 | ✅ Cerrada / Integrada en `develop` (hook CU-09 pendiente) |
-| **It. N** | It. N | E2E, Testing/JaCoCo, CI, VP, Manual, Releases | Transversal | Todo el equipo (`@jorgeeprado`) | `v1.0.0` | [#68](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/68)–[#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72) | — | ⏳ En planificación / ejecución final |
+| **It. N** | It. N | E2E, Testing/JaCoCo, CI, VP, Manual, Releases | Transversal | Todo el equipo (`@jorgeeprado`) | `v1.0.0` | [#68](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/68)–[#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72) | [#75](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/75) ✅ (docs) | ⏳ En ejecución final (hasta 15/12/2026) |
+| **Ent. 2** | Ext. | Parte Testing (3 repositorios Maven + JUnit + JaCoCo ≥80% + PDFs) | `Testing-P1..P3` | 3 equipos (P1, P2, Eq. 3) | `v1.0.0` | [#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76)–[#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79) | — | ⏳ Planificada (`01/12` – `15/12/2026`) |
 
 ---
 
