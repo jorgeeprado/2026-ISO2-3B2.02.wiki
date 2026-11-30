@@ -5,7 +5,7 @@
 
 ---
 
-## Resumen de Decisiones Registradas (`D-001` a `D-033`)
+## Resumen de Decisiones Registradas (`D-001` a `D-035`)
 
 ### Bloque Fundacional (Iteración 0 — `Acta nº 1`)
 - **D-001 · Herramientas y Agentes IA:** VS Code + GitHub Copilot Chat + Gemini/Antigravity bajo enfoque *man-in-the-loop* y guardarraíles Markdown.
@@ -29,8 +29,10 @@
 - **D-027 · Consulta de solicitudes y agendas (`CU-08`):** `ConsultaSolicitudesAgendasServiceImpl` delega en `IPrescripcionService` y `DisponibilidadAgendaService`.
 - **D-031 · Reasignación de huecos <48h (`CU-23`):** Ventana temporal estricta `(ahora, ahora + 48h)` con `Clock` inyectado, exclusión de solicitud cancelada y delegación obligatoria en `CitacionAdministrativaService`. *(Nota: numeración salta de D-027 a D-031 en `DECISIONS.md` histórico).*
 
-### Bloque Arquitectura Global (`Iteración 18` — Jorge Prado)
+### Bloque Arquitectura Global y Módulo 3 (`Iteración 15, 16 y 18` — Jorge Prado)
 - **D-032 · Reestructuración Física Cliente-Servidor (`RNF-11` / `RNF-09`):** Organización en `modulo-common-interfaces/` (raíz), `backend/` (7 módulos servidor) y `frontend/` (`SescamBackendGateway`, `SescamClientView`) con 0 dependencias entre Cliente y las implementaciones de Backend.
+- **D-034 · Informes Clínicos, Visor DICOM y Firma Digital (`CU-09`):** Persistencia en memoria thread-safe con copias defensivas (`InformeRadiologicoRepositoryInMemory`), validación de `StudyInstanceUID` en `IPacsClient`, visor DICOM (`cargarSerieDicomVisor`), auditoría síncrona (`RN-07`), publicación en `IHceClient`, aviso en `INotificacionesCalidadService` y disparo síncrono `<<extend>>` hacia `CU-24` (`D-033`) en hallazgos críticos; activado JaCoCo ≥ 80% en Módulo 3 (`95,35%`).
+- **D-035 · Historial Longitudinal de Pruebas (`CU-03` / `RN-05` / `RN-07`):** Filtrado estricto de informes validados (`FIRMADO` / `ENMENDADO`), ordenación cronológica descendente, verificación RBAC `CONSULTAR_HISTORIAL` mediante `IUsuariosSeguridadService` y registro síncrono de auditoría (`HISTORIA_CLINICA:<pacienteId>`).
 
 ---
 

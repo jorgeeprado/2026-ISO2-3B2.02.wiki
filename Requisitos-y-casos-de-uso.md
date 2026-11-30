@@ -1,6 +1,6 @@
 # 🔍 Requisitos, Reglas de Negocio y Trazabilidad de los 24 Casos de Uso
 
-> **Documento fuente:** [`CONTEXT.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/CONTEXT.md) · **Planificación:** [Planificación](Planificación)
+> **Documento fuente:** [`CONTEXT.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/CONTEXT.md) · **Planificación:** [Planificación](Planificación) · **Seguimiento:** [Tablero Kanban y Roadmap](Tablero-Kanban-y-Roadmap)
 
 ---
 
@@ -42,13 +42,13 @@ Resumen de Requisitos No Funcionales clave: **RNF-01/02** (desempeño transaccio
 | **It. 0** | It. 0 | Arquitectura Multimódulo y Cliente-Servidor | `common`, `backend`, `frontend` | `@jorgeeprado` | `v0.1.0` | [#67](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/67) | #19, #58 | ✅ Cerrada / Integrada en `develop` |
 | **CU-01** | It. 9 | Consultar y autogestionar citas por paciente | `modulo-citas-agendas` | `@PabloSanchezOr` / `@pedrodlafuente` | `v0.3.0` | [#50](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/50) | #44 | ✅ Cerrada / Integrada en `develop` |
 | **CU-02** | It. 14 | Emitir y consultar notificaciones (`02.1` y `02.2`) | `modulo-notificaciones-calidad` | `@marcoss66` | `v0.4.0` | [#26](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/26), [#27](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/27) | #28, #29 | ✅ Cerradas / Integradas en `develop` |
-| **CU-03** | It. 16 | Consultar historial de pruebas realizadas | `modulo-realizacion-informes-dicom` | `@jorgeeprado` | `v0.4.0` | [#63](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/63) | — | ⏳ Pendiente de implementar |
+| **CU-03** | It. 16 | Consultar historial de pruebas realizadas | `modulo-realizacion-informes-dicom` | `@jorgeeprado` | `v0.4.0` | [#63](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/63) | [#81](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/81) ✅ | ✅ Cerrada / Integrada en `develop` y `main` (`v0.4.0`) |
 | **CU-04** | It. 20 | Comunicar incidencias y encuestas satisfacción | `modulo-notificaciones-calidad` | `@marcoss66` | `v1.0.0` | [#64](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/64) | — | ⏳ Pendiente de implementar |
 | **CU-05** | It. 19 | Consultar información de seguimiento periódico | `modulo-prescripcion-seguimiento` | `@Neesii` | `v1.0.0` | [#21](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/21) | #60 | ✅ Cerrada / Integrada en `develop` |
 | **CU-06** | It. 5 | Prescribir prueba diagnóstica puntual | `modulo-prescripcion-seguimiento` | `@Neesii` | `v0.3.0` | [#10](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/10) | #53 | ✅ Cerrada / Integrada en `develop` |
 | **CU-07** | It. 6 | Prescribir seguimiento periódico automatizado | `modulo-prescripcion-seguimiento` | `@Neesii` | `v0.3.0` | [#20](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/20) | [#59](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/59) | 🔀 PR abierta con conflictos |
 | **CU-08** | It. 10 | Consultar solicitudes y agendas disponibles | `modulo-citas-agendas` | `@PabloSanchezOr` / `@pedrodlafuente` | `v0.3.0` | [#49](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/49) | #46 | ✅ Cerrada / Integrada en `develop` |
-| **CU-09** | It. 15 | Crear/consultar informes clínicos y visor DICOM | `modulo-realizacion-informes-dicom` | `@jorgeeprado` | `v0.4.0` | [#62](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/62) | — | ⏳ Pendiente de implementar |
+| **CU-09** | It. 15 | Crear/consultar informes clínicos y visor DICOM | `modulo-realizacion-informes-dicom` | `@jorgeeprado` | `v0.4.0` | [#62](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/62) | [#80](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/80) ✅ | ✅ Cerrada / Integrada en `develop` y `main` (`v0.4.0`) |
 | **CU-10** | It. 12 | Registrar realización de prueba e incidencias | `modulo-realizacion-informes-dicom` | `@jorgeeprado` | `v0.4.0` | [#25](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/25) | #24 | ✅ Cerrada / Integrada en `develop` |
 | **CU-11** | It. 22 | Consultar estadísticas de prescripción médica | `modulo-analitica-estadisticas` | `@javiglr` | `v1.0.0` | [#15](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/15) | #36 | ✅ Cerrada / Integrada en `develop` |
 | **CU-12** | It. 3 | Alta, modificación y baja lógica de pacientes | `modulo-usuarios-seguridad` | `@carldm011` | `v0.2.0` | [#9](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/9) | #45 | ✅ Cerrada / Integrada en `develop` |

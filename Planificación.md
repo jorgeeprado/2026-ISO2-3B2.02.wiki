@@ -29,13 +29,13 @@
 
 ## 2. Calendario de Liberaciones (Releases SemVer y Milestones GitHub)
 
-| Milestone / Release | Fecha Objetivo | Alcance Funcional | Estado a 29/11/2026 |
+| Milestone / Release | Fecha Objetivo | Alcance Funcional | Estado a 30/11/2026 |
 | :--- | :---: | :--- | :--- |
-| **[v0.1.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/1) · Hito 0 (Inicio)** | 28/10/2026 | Esqueleto multimódulo Maven, contratos compartidos, DTOs y guardarraíles SDD (`It. 0`). | Código integrado (`PR #19`, `PR #58`); pendiente release/tag formal en `main`. |
-| **[v0.2.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/2) · Hito 1 (Oleada 1)** | 04/11/2026 | `CU-17` (Catálogo), `CU-18` (RBAC), `CU-12` (Pacientes) y `CU-14` (Agendas diarias). | `CU-18`, `CU-12` y `CU-14` completados; `CU-17` (#6) pendiente de alineación a `ICatalogoConfiguracionService`. |
-| **[v0.3.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/3) · Hito 2 (Oleada 2 - Bloque 1)** | 13/11/2026 | `CU-06`, `CU-07` (Prescripción), `CU-15` (Listas espera), `CU-13` (Citación), `CU-01` y `CU-08`. | 5 de 6 completados en `develop`; `CU-07` en `PR #59` pendiente de resolver conflicto. |
-| **[v0.4.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/4) · Hito 3 (Oleada 3)** | 27/11/2026 | `CU-22`, `CU-10` (Realización), `CU-19` (Auditoría), `CU-02` (Notificaciones), `CU-09` (Informes/DICOM) y `CU-03` (Historial). | 4 de 6 completados en `develop`; pendientes `CU-09` (#62) y `CU-03` (#63). |
-| **[v1.0.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/5) · Hito Final (Oleada 4 + It. N)** | 15/12/2026 | `CU-23`, `CU-24`, `CU-05`, `CU-04`, `CU-20`, `CU-11`, `CU-16`, `CU-21` + Integración E2E, JaCoCo ≥80%, VP, Manual y release a `main`. | `CU-23`, `CU-24`, `CU-05`, `CU-11`, `CU-16` y `CU-21` implementados en `develop`; pendientes `CU-04` (#64), `CU-20` (#65) e Iteración N (#68–#72). |
+| **[v0.1.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/1) · Hito 0 (Inicio)** | 28/10/2026 | Esqueleto multimódulo Maven, contratos compartidos, DTOs y guardarraíles SDD (`It. 0`). | ✅ **Cerrado (`1/1`)** — Consolidado dentro de la liberación `v0.4.0` en `main`. |
+| **[v0.2.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/2) · Hito 1 (Oleada 1)** | 04/11/2026 | `CU-17` (Catálogo), `CU-18` (RBAC), `CU-12` (Pacientes) y `CU-14` (Agendas diarias). | 🟡 `3/4` cerradas — `CU-17` (#6) pendiente de alineación a `ICatalogoConfiguracionService`. |
+| **[v0.3.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/3) · Hito 2 (Oleada 2 - Bloque 1)** | 13/11/2026 | `CU-06`, `CU-07` (Prescripción), `CU-15` (Listas espera), `CU-13` (Citación), `CU-01` y `CU-08`. | 🟡 `7/8` cerradas — `CU-07` en `PR #59` pendiente de resolver conflicto. |
+| **[v0.4.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/4) · Hito 3 (Oleada 3)** | 27/11/2026 *(30/11)* | `CU-22`, `CU-10` (Realización), `CU-19` (Auditoría), `CU-02` (Notificaciones), `CU-09` (Informes/DICOM) y `CU-03` (Historial). | ✅ **Cerrado (`7/7`) y Liberado en `main`** — **[Release `v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0)** (PR #80, #81, #82). |
+| **[v1.0.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/5) · Hito Final (Oleada 4 + It. N + Ent. 2)** | 15/12/2026 | `CU-23`, `CU-24`, `CU-05`, `CU-04`, `CU-20`, `CU-11`, `CU-16`, `CU-21` + Iteración N (#68–#72) + Entrega 2 (#76–#79). | 🟡 `5/17` cerradas (`develop` en `0.5.0-SNAPSHOT` tras PR #83) — Ver [Tablero Kanban y Roadmap](Tablero-Kanban-y-Roadmap). |
 
 ---
 

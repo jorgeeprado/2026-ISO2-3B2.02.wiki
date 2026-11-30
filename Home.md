@@ -7,8 +7,18 @@ Bienvenidos a la Wiki oficial del proyecto. Esta página actúa como **guía de 
 
 ---
 
+## 📊 Acceso Rápido: Tablero Kanban, Roadmap y Última Release (`v0.4.0`)
+
+- 📋 **[Tablero Kanban del Proyecto (GitHub Projects)](https://github.com/users/jorgeeprado/projects/1/views/1)** · 🗺️ **[Roadmap Temporal (hasta 15/12/2026)](https://github.com/users/jorgeeprado/projects/1/views/5)** · 📦 **[Backlog (37 Issues)](https://github.com/users/jorgeeprado/projects/1/views/2)** · 👥 **[Team items](https://github.com/users/jorgeeprado/projects/1/views/3)** · 🙋 **[My items](https://github.com/users/jorgeeprado/projects/1/views/4)**
+- 📖 **[Ver resumen visual del Tablero Kanban, Roadmap y Releases en la Wiki](Tablero-Kanban-y-Roadmap)**
+- 🚀 **Última Release estable en `main`:** **[`v0.4.0` — Hito 3 (PR #82)](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0)** (`427/427` tests Maven en verde, Módulo 3 completo al 100% con JaCoCo `95,35%`).
+
+---
+
 ## 🗂️ Guía de Lectura y Documentación Obligatoria
 
+0. 📊 **[Tablero Kanban, Roadmap y Releases](Tablero-Kanban-y-Roadmap)**  
+   Enlaces directos a las 5 vistas de GitHub Projects (`Tablero Kanban`, `Roadmap`, `Backlog`, `Team items`, `My items`), diagramas visuales de estado/cronograma y trazabilidad de la Release `v0.4.0` en `main`.
 1. 👥 **[Equipo y roles](Equipo-y-roles)**  
    Composición de los 7 integrantes, profesora de prácticas (`CarmenOrmeno`), reparto modular, roles PUD/RADIT y matriz de revisión por pares (*Code Review*).
 2. 📅 **[Planificación y ejecución del proyecto](Planificación)**  
@@ -34,9 +44,10 @@ Bienvenidos a la Wiki oficial del proyecto. Esta página actúa como **guía de 
 
 - 📄 **[README.md](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/README.md)** — Visión general, árbol Cliente-Servidor (`modulo-common-interfaces`, `backend/`, `frontend/`) y comandos Maven.
 - 📄 **[CONTEXT.md](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/CONTEXT.md)** — Contexto hospitalario SESCAM, catálogo de actores, `RN-01..08` y `RNF-01..11`.
-- 📄 **[DECISIONS.md](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DECISIONS.md)** — Registro completo de Architecture Decision Records (`D-001` a `D-033`).
+- 📄 **[DECISIONS.md](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DECISIONS.md)** — Registro completo de Architecture Decision Records (`D-001` a `D-035`).
+- 📄 **[DIAGNOSTICO_SESCAM.md](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DIAGNOSTICO_SESCAM.md)** — Auditoría integral SCMP, trazabilidad de los 24 CUs y hoja de ruta al 15/12.
 - 📄 **[PLAN.md](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/PLAN.md)** — Planificación PUD detallada, oleadas funcionales y estimación económica.
-- 🎫 **[Issues](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues)** · 🔀 **[Pull Requests](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pulls)** · 🎯 **[Milestones](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestones)**
+- 🎫 **[Issues](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues)** · 🔀 **[Pull Requests](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pulls)** · 🎯 **[Milestones](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestones)** · 🏷️ **[Releases](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases)**
 - 📐 **Modelado Visual Paradigm (`.vpp` / UML), Hojas de Imputación de Horas y Manual de Usuario:** Planificados en las Issues [#70](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/70) y [#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71) (Fase de Transición — Iteración N).
 
 ---

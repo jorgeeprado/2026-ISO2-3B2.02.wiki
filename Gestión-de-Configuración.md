@@ -36,12 +36,12 @@ Se someten a control de configuración y trazabilidad en GitHub:
 - **`release/vX.Y.Z`:** Rama de estabilización y versionado Maven previa a la fusión en `main`.
 - **`hotfix/`:** Correcciones urgentes sobre producción (`main`), con retrofusión a `develop`.
 
-### 4.2. Plan de Versionado Semántico (`SemVer`)
+### 4.2. Plan de Versionado Semántico (`SemVer`) y Releases
 Alineado con [`PLAN.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/PLAN.md):
-- **`v0.1.0` (28/10/2026):** Línea base de Iteración 0 (esqueleto multimódulo, contratos comunes y guardarraíles).
+- **`v0.1.0` (28/10/2026):** Línea base de Iteración 0 (Milestone [#1](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/1) ✅ Cerrado).
 - **`v0.2.0` (04/11/2026):** Hito 1 — Oleada 1 (`CU-17`, `CU-18`, `CU-12`, `CU-14`).
 - **`v0.3.0` (13/11/2026):** Hito 2 — Oleada 2 / Entrega Bloque 1 (`CU-06`, `CU-07`, `CU-15`, `CU-13`, `CU-01`, `CU-08`).
-- **`v0.4.0` (27/11/2026):** Hito 3 — Oleada 3 (`CU-22`, `CU-10`, `CU-19`, `CU-02`, `CU-09`, `CU-03`).
+- **`v0.4.0` (30/11/2026 — Liberada en `main`):** Hito 3 — Oleada 3 (`CU-22`, `CU-10`, `CU-19`, `CU-02`, `CU-09`, `CU-03`). Consolidada mediante rama `release/v0.4.0` → PR [#82](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/82) hacia `main`, limpieza de ficheros residuales de plantilla en `main`, publicación del tag y **[Release `v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0)** (`427/427` tests Maven en verde) y apertura del ciclo `0.5.0-SNAPSHOT` en `develop` (PR [#83](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/83)).
 - **`v1.0.0` (15/12/2026):** Hito Final — Oleada 4 (`CU-23`, `CU-24`, `CU-05`, `CU-04`, `CU-20`, `CU-11`, `CU-16`, `CU-21`) + Iteración N (integración E2E, cobertura ≥80%, Visual Paradigm y Manual de Usuario).
 
 ---
@@ -49,9 +49,9 @@ Alineado con [`PLAN.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/de
 ## 5. Auditorías de Configuración y Mantenimiento
 Antes de cada liberación y de la entrega final en `main` se audita:
 1. Coherencia entre módulos Maven (`pom.xml`), `modulo-common-interfaces` y ausencia de dependencias cruzadas entre módulos de `backend/` (`RNF-09`).
-2. Cumplimiento de pruebas unitarias/integración y umbral **JaCoCo ≥ 80%** (`RNF-10`).
-3. Trazabilidad completa: **Acta de reunión → Issue (con etiquetas, milestone y estimación IA/no-IA) → Rama `feature/` → Commits (`#ID`) → Pull Request revisada → Tablero Kanban → Wiki actualizada**.
-4. Este plan se revisa al cierre de cada fase PUD y cualquier desviación queda registrada en [`DECISIONS.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DECISIONS.md) y en las [Actas de reuniones](Actas-de-reuniones).
+2. Cumplimiento de pruebas unitarias/integración y umbral **JaCoCo ≥ 80%** (`RNF-10`), ya activo en Módulos 1, 2, 3 (`95,35%`) y 4.
+3. Trazabilidad completa: **Acta de reunión → Issue (con etiquetas, milestone y estimación IA/no-IA) → Rama `feature/` → Commits (`#ID`) → Pull Request revisada → [Tablero Kanban y Roadmap](Tablero-Kanban-y-Roadmap) → Wiki actualizada**.
+4. Este plan se revisa al cierre de cada fase PUD y cualquier desviación queda registrada en [`DECISIONS.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DECISIONS.md), en [`DIAGNOSTICO_SESCAM.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DIAGNOSTICO_SESCAM.md) y en las [Actas de reuniones](Actas-de-reuniones).
 
 ---
 
