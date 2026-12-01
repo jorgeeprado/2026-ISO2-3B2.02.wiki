@@ -21,6 +21,7 @@
 - **D-009 · Despacho desacoplado (`CU-02.1`):** `NotificacionesCalidadService` despacha mediante `ICanalNotificacion` con estados `PENDIENTE`, `ENVIADA`, `PARCIAL` o `FALLIDA`.
 - **D-010 · Consulta y persistencia JPA (`CU-02.2`):** API REST con Spring Web y Spring Data JPA (H2 en tests), conservando `INotificacionRepository` y adaptador en memoria.
 - **D-033 · Alerta por Hallazgo Crítico (`CU-24` / RN-06):** Envío síncrono multicanal (`POST /api/notificaciones/alertas-hallazgo-critico`) y contrato de extensión `<<extend>>` desde `CU-09`.
+- **D-042 · Incidencias y encuestas de satisfacción (`CU-04` / RN-05):** Sin cambios en el contrato común (la encuesta es un `IncidenciaDTO` sin `tipo`, con puntuación de 1 a 5 y cita). API REST `POST`/`GET /api/notificaciones/incidencias` con RBAC mediante `IUsuariosSeguridadService`, cita verificada con `ConsultaCitasService`, auditoría de incidencias clínicas y persistencia JPA con adaptador en memoria. El método del contrato común no aplica RBAC.
 
 ### Bloque Citas y Agendas (`Módulo 1` — Pedro de la Fuente y Pablo Sánchez)
 - **D-011 a D-016 · Agendas diarias y turnos (`CU-14`):** Reutilización segura de `AgendaMedicaDTO` con `TipoRecurso { MEDICO, SALA }`, contratos ISP (`GestionAgendaService`, `DisponibilidadAgendaService`), intervalos semiabiertos sin solapes, integridad frente a turnos ocupados, motivos obligatorios de bloqueo, DAO en memoria y JaCoCo 0.8.12 ≥ 80%.
