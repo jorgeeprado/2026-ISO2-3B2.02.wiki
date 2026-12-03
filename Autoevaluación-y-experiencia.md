@@ -35,7 +35,7 @@
 ## 5. Marcos Díaz-Pavón Romero (`@marcoss66`) — Módulo 4
 - **Contribución principal:** Notificaciones multicanal y API REST/JPA (`CU-02.1`, `CU-02.2`), alertas por hallazgos críticos (`CU-24`, `D-033`) e incidencias/encuestas (`CU-04`).
 - **Autocrítica y lecciones aprendidas:** *(Pendiente de completar por Marcos al cierre del proyecto)*
-- **Experiencia con Agentes de IA:** *(Pendiente de completar por Marcos al cierre del proyecto)*
+- **Experiencia con Agentes de IA:** Mi experiencia con la IA es buena, aunque hay que guiarla muy bien.
 
 ---
 
