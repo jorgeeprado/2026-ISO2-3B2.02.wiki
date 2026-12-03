@@ -5,7 +5,7 @@
 
 ---
 
-## Resumen de Decisiones Registradas (`D-001` a `D-036`)
+## Resumen de Decisiones Registradas (`D-001` a `D-046`)
 
 ### Bloque Fundacional (Iteración 0 — `Acta nº 1`)
 - **D-001 · Herramientas y Agentes IA:** VS Code + GitHub Copilot Chat + Gemini/Antigravity bajo enfoque *man-in-the-loop* y guardarraíles Markdown.
@@ -35,7 +35,17 @@
 - **D-032 · Reestructuración Física Cliente-Servidor (`RNF-11` / `RNF-09`):** Organización en `modulo-common-interfaces/` (raíz), `backend/` (7 módulos servidor) y `frontend/` (`SescamBackendGateway`, `SescamClientView`) con 0 dependencias entre Cliente y las implementaciones de Backend.
 - **D-034 · Informes Clínicos, Visor DICOM y Firma Digital (`CU-09`):** Persistencia en memoria thread-safe con copias defensivas (`InformeRadiologicoRepositoryInMemory`), validación de `StudyInstanceUID` en `IPacsClient`, visor DICOM (`cargarSerieDicomVisor`), auditoría síncrona (`RN-07`), publicación en `IHceClient`, aviso en `INotificacionesCalidadService` y disparo síncrono `<<extend>>` hacia `CU-24` (`D-033`) en hallazgos críticos; activado JaCoCo ≥ 80% en Módulo 3 (`95,35%`).
 - **D-035 · Historial Longitudinal de Pruebas (`CU-03` / `RN-05` / `RN-07`):** Filtrado estricto de informes validados (`FIRMADO` / `ENMENDADO`), ordenación cronológica descendente, verificación RBAC `CONSULTAR_HISTORIAL` mediante `IUsuariosSeguridadService` y registro síncrono de auditoría (`HISTORIA_CLINICA:<pacienteId>`).
-- **D-036 · Raíz de Composición E2E, Cableado Gateway y Portal Web HTTP (`Iteración N.1` / `#68` / PR #84):** Cableado completo en `SescamBackendGateway` (`Builder` con interfaces segregadas del Módulo 1 e `IAuditoriaService`), creación de `SescamWebPortalServer` (Java 17 `HttpServer` sin dependencias externas sirviendo Portal HTML5 + `/api/*`), y nuevo submódulo `integracion-e2e/` (`SescamApplicationBootstrap`, adaptador temporal `CatalogoConfiguracionBridgeAdapter` para `#6`, `SescamDemoApplication` y suite `SescamEndToEndIntegrationTest` sin mocks internos).
+- **D-036 · Raíz de Composición E2E, Cableado Gateway y Portal Web HTTP (`Iteración N.1` / `#68` / PR #84):** Cableado completo en `SescamBackendGateway` (`Builder` con interfaces segregadas del Módulo 1 e `IAuditoriaService`), creación de `SescamWebPortalServer` (Java 17 `HttpServer` sin dependencias externas sirviendo Portal HTML5 + `/api/*`), y nuevo submódulo `integracion-e2e/` (`SescamApplicationBootstrap`, adaptador temporal `CatalogoConfiguracionBridgeAdapter` para `#6`, `SescamDemoApplication` y suite `SescamEndToEndIntegrationTest` sin mocks internos). *(Gobernanza SCMP oficial del Coordinador y roles de revisión recogidos también en `DECISIONS.md`).*
+- **D-037 · Prompt Maestro SDD Persistente del Equipo:** Estandarización obligatoria de 7 guardarraíles SDD para agentes IA (`CONTEXT.md`/`DECISIONS.md`, aislamiento `RNF-09`, MVC en 3 capas, JaCoCo ≥ 80%, suites `*CalidadIso25010Test`, modelado `.puml` en `docs/diagramas/` y trazabilidad en `PLAN.md`).
+- **D-038 · Cierre ISO/IEC 25010 del Módulo 3 (`CU-03`, `CU-09`, `CU-10`, `CU-22`):** Propagación explícita del usuario en `CU-03` (`PAC-*` ↔ `USU-*`, bloqueo `SecurityException`), consulta y cola de reintentos resiliente sobre `IHceClient` (`RNF-07`), validación de alergia a yodo y auditoría en `CU-22`, copias defensivas y `ModuloRealizacionInformesCalidadIso25010Test` (`PR #86`).
+
+### Bloque Analítica, CI y Desviaciones del SCMP (`Módulo 7` + `Iteración N` — Javier y Equipo)
+- **D-039 · Cobertura JaCoCo del Módulo 7 en fase `verify` (`CU-21` / `PR #87`):** Configuración de JaCoCo 0.8.12 (`>= 80 %` instrucciones) ligado a `<phase>verify</phase>` en `modulo-analitica-estadisticas` para validar en `mvn verify`.
+- **D-040 · Control de Acceso RBAC en `CU-21` (`generarCuadroMandoGlobal`):** Sobrecarga con `usuarioSolicitanteId` y permiso `EXPORTAR_ESTADISTICAS` verificado en dominio vía `IUsuariosSeguridadService`.
+- **D-041 · Diagramas PlantUML Versionados (`docs/diagramas/`):** Convención de diagramas `.puml` editables y revisables en Git separados de los módulos Maven (`modulo-analitica-estadisticas` para `CU-11`, `CU-16`, `CU-21` en `PR #87` y `PR #94`; ampliada a Fase 1 global en `PR #95`).
+- **D-044 · Desviación SCMP — Ausencia de CI hasta el `03/12/2026` (`#69` / `PR #92`, `PR #93`):** Registro del periodo sin GitHub Actions (`05/10`–`03/12/2026`); incorporación de `.github/workflows/maven.yml` (*Build con Maven*, Java 17, `mvn -B verify`) y JaCoCo en todos los módulos restantes, más protección de `develop`/`main` exigiendo el check `build`.
+- **D-045 · Desviación — Releases `v0.1.0`, `v0.2.0` y `v0.3.0` no publicadas (`PR #93`):** Siguiendo revisión de la profesora (`03/12/2026`), no se crean releases retroactivas; las tres versiones quedan documentadas como hitos planificados consolidados en `v0.4.0` (`97ea2ca`).
+- **D-046 · Desviación — Aprobaciones de PR y Plantilla IA (`PR #92`, `PR #93`):** Registro histórico de PRs fusionadas antes del `03/12` sin *Approve* ni trazabilidad IA; implantación obligatoria de `.github/pull_request_template.md` (*Uso de IA* y `Closes #N`) y Ruleset con 1 aprobación por pares distinta del autor.
 
 ---
 

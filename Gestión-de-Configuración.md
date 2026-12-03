@@ -23,7 +23,8 @@ Se someten a control de configuración y trazabilidad en GitHub:
 - **Autoridad de Gestión de Configuración (CM Authority):** Jorge Prado Novillo (`@jorgeeprado`), responsable de supervisar el repositorio, políticas de ramas, milestones, etiquetas, auditorías de calidad y liberaciones finales.
 - **Control de cambios y revisión (*Man-in-the-loop*):**
   - Todo cambio funcional parte de una Issue trazada a un Caso de Uso / Iteración con estimación con y sin IA.
-  - Ninguna rama se integra en `develop` ni en `main` sin Pull Request revisada por pares y verificación de compilación/tests (`mvn test`).
+  - Desde la **PR #92 (`03/12/2026`, `D-044`)**, la verificación automática se ejecuta mediante **GitHub Actions** ([`.github/workflows/maven.yml`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/.github/workflows/maven.yml), workflow *Build con Maven*, Java 17, `mvn -B verify`) en cada `push` y `Pull Request` hacia `develop` y `main`. *(El periodo sin CI del `05/10/2026` al `03/12/2026` queda registrado como desviación en `D-044`.)*
+  - El repositorio protege `develop` y `main` mediante el Ruleset `Proteger main y develop`: ninguna rama se fusiona sin el check `build` en verde ni sin **1 aprobación (`Review > Approve`) de un integrante distinto del autor** (`D-046`), cumplimentando [`.github/pull_request_template.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/.github/pull_request_template.md) (resumen, `Closes #N`, qué hizo la IA y qué revisaron los humanos).
 
 ---
 
@@ -37,20 +38,21 @@ Se someten a control de configuración y trazabilidad en GitHub:
 - **`hotfix/`:** Correcciones urgentes sobre producción (`main`), con retrofusión a `develop`.
 
 ### 4.2. Plan de Versionado Semántico (`SemVer`) y Releases
-Alineado con [`PLAN.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/PLAN.md):
-- **`v0.1.0` (28/10/2026):** Línea base de Iteración 0 (Milestone [#1](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/1) ✅ Cerrado).
-- **`v0.2.0` (04/11/2026):** Hito 1 — Oleada 1 (`CU-17`, `CU-18`, `CU-12`, `CU-14`).
-- **`v0.3.0` (13/11/2026):** Hito 2 — Oleada 2 / Entrega Bloque 1 (`CU-06`, `CU-07`, `CU-15`, `CU-13`, `CU-01`, `CU-08`).
-- **`v0.4.0` (30/11/2026 — Liberada en `main`):** Hito 3 — Oleada 3 (`CU-22`, `CU-10`, `CU-19`, `CU-02`, `CU-09`, `CU-03`). Consolidada mediante rama `release/v0.4.0` → PR [#82](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/82) hacia `main`, limpieza de ficheros residuales de plantilla en `main`, publicación del tag y **[Release `v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0)** (`427/427` tests Maven en verde) y apertura del ciclo `0.5.0-SNAPSHOT` en `develop` (PR [#83](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/83)).
-- **`v1.0.0` (15/12/2026):** Hito Final — Oleada 4 (`CU-23`, `CU-24`, `CU-05`, `CU-04`, `CU-20`, `CU-11`, `CU-16`, `CU-21`) + Iteración N (integración E2E, cobertura ≥80%, Visual Paradigm y Manual de Usuario).
+Alineado con [`PLAN.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/PLAN.md) y con la desviación registrada en `D-045`:
+- **`v0.1.0` (planificada 28/10/2026 — no publicada en GitHub, desviación `D-045`):** Hito 0 planificado (línea base de Iteración 0, Milestone [#1](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/1) ✅ Cerrado). Consolidada en `v0.4.0`.
+- **`v0.2.0` (planificada 04/11/2026 — no publicada en GitHub, desviación `D-045`):** Hito 1 planificado — Oleada 1 (`CU-17`, `CU-18`, `CU-12`, `CU-14`). Consolidada en `v0.4.0` (salvo `CU-17`).
+- **`v0.3.0` (planificada 13/11/2026 — no publicada en GitHub, desviación `D-045`):** Hito 2 planificado — Oleada 2 / Entrega Bloque 1 (`CU-06`, `CU-07`, `CU-15`, `CU-13`, `CU-01`, `CU-08`). Consolidada en `v0.4.0` (salvo `CU-01`).
+- **`v0.4.0` (30/11/2026 — Primera Release real liberada en `main`):** Hito 3 — Oleada 3 (`CU-22`, `CU-10`, `CU-19`, `CU-02`, `CU-09`, `CU-03`) más hitos anteriores acumulados. Consolidada mediante rama `release/v0.4.0` → PR [#82](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/82) hacia `main`, publicación del tag y **[Release `v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0)** y apertura del ciclo `0.5.0-SNAPSHOT` en `develop` (PR [#83](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/83)).
+- **`v0.5.0` (en preparación en `develop` — ciclo `0.5.0-SNAPSHOT`):** Integración completa de Oleada 4 (`CU-04`, `CU-20`, `CU-21`), cierre Módulo 3 (`D-038`), CI GitHub Actions + JaCoCo en todos los módulos (`PR #92`) y cierre pendiente de `CU-17` y `CU-01`.
+- **`v1.0.0` (15/12/2026 — Hito Final planificado):** Oleada 4 + Iteración N (integración E2E PR `#84`, cobertura ≥ 80%, diagramas `.puml`/Visual Paradigm `.vpp`, actas, Manual de Usuario y liberación final en `main`).
 
 ---
 
 ## 5. Auditorías de Configuración y Mantenimiento
 Antes de cada liberación y de la entrega final en `main` se audita:
 1. Coherencia entre módulos Maven (`pom.xml`), `modulo-common-interfaces` y ausencia de dependencias cruzadas entre módulos de `backend/` (`RNF-09`).
-2. Cumplimiento de pruebas unitarias/integración y umbral **JaCoCo ≥ 80%** (`RNF-10`), ya activo en Módulos 1, 2, 3 (`95,35%`) y 4.
-3. Trazabilidad completa: **Acta de reunión → Issue (con etiquetas, milestone y estimación IA/no-IA) → Rama `feature/` → Commits (`#ID`) → Pull Request revisada → [Tablero Kanban y Roadmap](Tablero-Kanban-y-Roadmap) → Wiki actualizada**.
+2. Cumplimiento de pruebas unitarias/integración y umbral **JaCoCo ≥ 80%** (`RNF-10`), activo desde `PR #92` en **todos los módulos con lógica de negocio** (`backend/modulo-1..7` y `frontend`) con `560/560` tests en verde mediante CI (`Build con Maven`), generando únicamente informe informativo en `modulo-common-interfaces` (`D-044`). Véase [Informes de pruebas](Informes-de-pruebas).
+3. Trazabilidad completa: **Acta de reunión → Issue (con etiquetas, milestone y estimación IA/no-IA) → Rama `feature/` → Commits (`#ID`) → CI en verde + Pull Request con plantilla IA y `Approve` → [Tablero Kanban y Roadmap](Tablero-Kanban-y-Roadmap) → Wiki actualizada**.
 4. Este plan se revisa al cierre de cada fase PUD y cualquier desviación queda registrada en [`DECISIONS.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DECISIONS.md), en [`DIAGNOSTICO_SESCAM.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DIAGNOSTICO_SESCAM.md) y en las [Actas de reuniones](Actas-de-reuniones).
 
 ---

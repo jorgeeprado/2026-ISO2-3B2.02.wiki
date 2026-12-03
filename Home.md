@@ -31,14 +31,16 @@ Bienvenidos a la Wiki oficial del proyecto. Esta página actúa como **guía de 
 4. ⚙️ **[Gestión de Configuración (SCMP)](Gestión-de-Configuración)**  
    Plan conforme a IEEE 828-2012, estrategia Git Flow (`main`, `develop`, `feature/`, `release/`, `hotfix/`), plan de versiones SemVer, responsabilidades y auditorías de configuración.
 5. ⚖️ **[Decisiones de Arquitectura y Diseño (ADR)](Decisiones)**  
-   Resumen e índice de las decisiones arquitectónicas `D-001` a `D-036` y enlace al registro completo en el repositorio.
+   Resumen e índice de las decisiones arquitectónicas `D-001` a `D-046` y enlace al registro completo en el repositorio.
 6. 📝 **[Actas de las reuniones de coordinación](Actas-de-reuniones)**  
-   Índice histórico de todas las reuniones, decisiones, incidencias detectadas y compromisos trazables (`Acta nº 1` a `Acta nº 7`).
+   Índice histórico de todas las reuniones, decisiones, incidencias detectadas y compromisos trazables (`Acta nº 1` a `Acta nº 8`).
 7. 📘 **[Guía de Buenas Prácticas y Flujo Git](Guia-Buenas-Practicas-y-Flujo-Git)**  
    Directrices técnicas del equipo: aislamiento de contratos (`modulo-common-interfaces`), persistencia, trazabilidad en GitHub, modelado en Visual Paradigm y calendario hacia la entrega final del 15/12/2026.
 8. 🧠 **[Autoevaluación y experiencia](Autoevaluación-y-experiencia)**  
    Valoración individual y autocrítica de cada uno de los 7 miembros sobre su aprendizaje, el trabajo en equipo y la experiencia crítica con agentes de IA (AI4SE).
-9. 🧪 **[Parte Testing (Entrega 2 — 15/12/2026)](Parte-Testing)**  
+9. 📊 **[Informes de pruebas, Casos y Cobertura (S.04.02)](Informes-de-pruebas)**  
+   Resultados reales de **Maven Surefire (`560/560` tests)** y **JaCoCo (`90,39 %` agregado en módulos con lógica)** ejecutados por CI (*Build con Maven*), junto con la tabla de diseño de casos (técnicas y estrategia de combinación).
+10. 🧪 **[Parte Testing (Entrega 2 — 15/12/2026)](Parte-Testing)**  
    Reparto por parejas/equipos, matriz rotativa de pasos (Maven, casos de prueba PDF y JUnit/JaCoCo ≥ 80% en `hotfix`) y enlaces a los repositorios `ISO2-2026-Grupo3B2.02-Testing-P1..P3`.
 
 ---
@@ -47,11 +49,11 @@ Bienvenidos a la Wiki oficial del proyecto. Esta página actúa como **guía de 
 
 - 📄 **[README.md](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/README.md)** — Visión general, árbol Cliente-Servidor (`modulo-common-interfaces`, `backend/`, `frontend/`) y comandos Maven.
 - 📄 **[CONTEXT.md](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/CONTEXT.md)** — Contexto hospitalario SESCAM, catálogo de actores, `RN-01..08` y `RNF-01..11`.
-- 📄 **[DECISIONS.md](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DECISIONS.md)** — Registro completo de Architecture Decision Records (`D-001` a `D-036`).
+- 📄 **[DECISIONS.md](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DECISIONS.md)** — Registro completo de Architecture Decision Records (`D-001` a `D-046`).
 - 📄 **[DIAGNOSTICO_SESCAM.md](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DIAGNOSTICO_SESCAM.md)** — Auditoría integral SCMP, trazabilidad de los 24 CUs y hoja de ruta al 15/12.
 - 📄 **[PLAN.md](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/PLAN.md)** — Planificación PUD detallada, oleadas funcionales y estimación económica.
-- 🎫 **[Issues](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues)** · 🔀 **[Pull Requests](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pulls)** · 🎯 **[Milestones](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestones)** · 🏷️ **[Releases](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases)**
-- 📐 **Modelado Visual Paradigm (`.vpp` / UML), Hojas de Imputación de Horas y Manual de Usuario:** Planificados en las Issues [#70](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/70) y [#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71) (Fase de Transición — Iteración N).
+- 🎫 **[Issues](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues)** · 🔀 **[Pull Requests](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pulls)** · 🎯 **[Milestones](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestones)** · 🏷️ **[Releases](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases)** · ⚙️ **[Actions CI](https://github.com/jorgeeprado/2026-ISO2-3B2.02/actions)**
+- 📐 **Modelado UML (`docs/diagramas/`):** Diagramas `.puml` de Módulo 4 (`CU-04`), Módulo 7 (`CU-11`, `CU-16`, `CU-21`) y Fase 1 global en [PR #95](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/95) (`Ref #70`); Manual de Usuario e Imputación de Horas en [#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71).
 
 ---
 

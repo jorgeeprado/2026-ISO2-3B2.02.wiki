@@ -3,6 +3,7 @@
 - 🏠 **[Inicio (Home)](Home)**
 - 🌐 **[Demo Web y Ejecución (`:8080`)](Demo-Web-y-Ejecucion)**
 - 📊 **[Tablero Kanban y Roadmap](Tablero-Kanban-y-Roadmap)**
+- 📊 **[Informes de pruebas y JaCoCo (S.04.02)](Informes-de-pruebas)**
 - 🧪 **[Parte Testing (Entrega 2)](Parte-Testing)**
 
 ---
@@ -23,8 +24,8 @@
 - 📅 [Planificación](Planificación)
 - 🔍 [Requisitos y casos de uso](Requisitos-y-casos-de-uso)
 - ⚙️ [Gestión de Configuración](Gestión-de-Configuración)
-- ⚖️ [Decisiones (D-001..D-036)](Decisiones)
-- 📝 [Actas de reuniones (1–7)](Actas-de-reuniones)
+- ⚖️ [Decisiones (D-001..D-046)](Decisiones)
+- 📝 [Actas de reuniones (1–8)](Actas-de-reuniones)
 - 📘 [Guía de Buenas Prácticas](Guia-Buenas-Practicas-y-Flujo-Git)
 - 🧠 [Autoevaluación](Autoevaluación-y-experiencia)
 

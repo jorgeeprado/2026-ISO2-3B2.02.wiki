@@ -24,7 +24,7 @@
 Todos los miembros participan de manera transversal en las 5 disciplinas del Proceso Unificado (**R**equisitos, **A**nálisis, **D**iseño, **I**mplementación y **T**esting) sobre sus casos de uso asignados, actuando bajo el principio **man-in-the-loop** frente a los agentes de IA:
 
 - **Diseño e Interfaces:** Ningún caso de uso se implementa sin fijar previamente sus contratos en `modulo-common-interfaces`.
-- **Revisión por Pares (Peer Review):** Toda Pull Request hacia `develop` debe ser revisada por al menos un miembro distinto al autor (y validada por el Coordinador en cambios transversales o de arquitectura).
+- **Revisión por Pares (Peer Review):** Toda Pull Request hacia `develop` y `main` debe superar el check CI `build` y contar con la **aprobación (`Review > Approve`) de al menos un miembro distinto del autor**, incluidas las PRs del propio Coordinador (`D-046`, Ruleset `Proteger main y develop`):
   - **Módulo 1 y Módulo 6 (Pedro ↔ Pablo):** Revisión cruzada interna y validación de contratos comunes por Jorge.
   - **Módulo 2 (Inés):** Revisión por Carlos / Jorge.
   - **Módulo 3 (Jorge):** Revisión por Marcos / Carlos / Pedro.
