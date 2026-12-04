@@ -59,7 +59,7 @@ java -cp $cp es.uclm.esi.iso2.sescam.integracion.SescamDemoApplication --port=80
   # Solo pruebas End-to-End (flujo 7 módulos sin mocks + HTTP real + --smoke)
   mvn -pl integracion-e2e -am test -Dtest=SescamEndToEndIntegrationTest -Dsurefire.failIfNoSpecifiedTests=false
 
-  # Verificación oficial completa (compilación + 607 tests + umbrales JaCoCo)
+  # Verificación oficial completa (compilación + 599 tests + umbrales JaCoCo)
   mvn -B verify
   ```
 

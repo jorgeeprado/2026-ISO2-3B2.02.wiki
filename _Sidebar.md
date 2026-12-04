@@ -13,7 +13,7 @@
 
 - 📋 [Tablero Kanban](https://github.com/users/jorgeeprado/projects/1/views/1)
 - 🗺️ [Roadmap (hasta 15/12)](https://github.com/users/jorgeeprado/projects/1/views/5)
-- 📦 [Backlog (37 Issues)](https://github.com/users/jorgeeprado/projects/1/views/2)
+- 📦 [Backlog (45 issues)](https://github.com/users/jorgeeprado/projects/1/views/2)
 - 👥 [Team items](https://github.com/users/jorgeeprado/projects/1/views/3)
 - 🙋 [My items](https://github.com/users/jorgeeprado/projects/1/views/4)
 

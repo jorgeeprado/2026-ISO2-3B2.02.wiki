@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/banner-sescam.svg" width="100%" alt="SESCAM: Sistema Integral de Radiodiagnóstico e Imagen Médica. Ingeniería del Software II, grupo 3B2.02, ESI Ciudad Real (UCLM), curso 2026/27"></p>
+
 # 📚 Proyecto SESCAM — Ingeniería del Software II (ISO2)
 
 **Sistema Integral de Gestión de Radiodiagnóstico e Imagen Médica (SESCAM)**  
@@ -9,10 +11,10 @@ Bienvenidos a la Wiki oficial del proyecto. Esta página actúa como **guía de 
 
 ## 📊 Acceso Rápido: Tablero Kanban, Roadmap y Última Release (`v0.4.0`)
 
-- 📋 **[Tablero Kanban del Proyecto (GitHub Projects)](https://github.com/users/jorgeeprado/projects/1/views/1)** · 🗺️ **[Roadmap Temporal (hasta 15/12/2026)](https://github.com/users/jorgeeprado/projects/1/views/5)** · 📦 **[Backlog (37 Issues)](https://github.com/users/jorgeeprado/projects/1/views/2)** · 👥 **[Team items](https://github.com/users/jorgeeprado/projects/1/views/3)** · 🙋 **[My items](https://github.com/users/jorgeeprado/projects/1/views/4)**
+- 📋 **[Tablero Kanban del Proyecto (GitHub Projects)](https://github.com/users/jorgeeprado/projects/1/views/1)** · 🗺️ **[Roadmap Temporal (hasta 15/12/2026)](https://github.com/users/jorgeeprado/projects/1/views/5)** · 📦 **[Backlog (45 issues)](https://github.com/users/jorgeeprado/projects/1/views/2)** · 👥 **[Team items](https://github.com/users/jorgeeprado/projects/1/views/3)** · 🙋 **[My items](https://github.com/users/jorgeeprado/projects/1/views/4)**
 - 📖 **[Ver resumen visual del Tablero Kanban, Roadmap y Releases en la Wiki](Tablero-Kanban-y-Roadmap)**
 - 🚀 **Última Release estable en `main`:** **[`v0.4.0` — Hito 3 (PR #82)](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0)** (`427/427` tests Maven en verde, Módulo 3 completo al 100% con JaCoCo `95,35%`, sin interfaz web aún). **`develop` (`04/12/2026`):** `CU-17` ya integrada mediante **[PR #96](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/96)**.
-- 🌐 **Integración E2E y Portal Web (`v1.0.0`, integrada en `develop` el 04/12):** **[PR #84 (`#68`)](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84)** — `SescamBackendGateway` cableado a los 7 módulos + `SescamWebPortalServer` (`http://127.0.0.1:8080`) + `integracion-e2e` (`607` tests Maven en verde). 👉 **[Ver guía paso a paso de arranque y demo Web](Demo-Web-y-Ejecucion)**
+- 🌐 **Integración E2E y Portal Web (`v1.0.0`, integrada en `develop` el 04/12):** **[PR #84 (`#68`)](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84)** — `SescamBackendGateway` cableado a los 7 módulos + `SescamWebPortalServer` (`http://127.0.0.1:8080`) + `integracion-e2e` (`599` tests Maven en verde). 👉 **[Ver guía paso a paso de arranque y demo Web](Demo-Web-y-Ejecucion)**
 - 📦 **Modelado UML, Entregas PDF y Evidencias Visuales:** 👉 **[Entregas y Evidencias (`docs/entregas/`, `docs/diagramas/`, `docs/imagenes/`)](Entregas-y-Evidencias)**
 
 ---
