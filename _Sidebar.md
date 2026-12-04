@@ -1,6 +1,7 @@
 ### 🏥 Proyecto SESCAM (3B2.02)
 
 - 🏠 **[Inicio (Home)](Home)**
+- 📦 **[Entregas y Evidencias](Entregas-y-Evidencias)**
 - 🌐 **[Demo Web y Ejecución (`:8080`)](Demo-Web-y-Ejecucion)**
 - 📊 **[Tablero Kanban y Roadmap](Tablero-Kanban-y-Roadmap)**
 - 📊 **[Informes de pruebas y JaCoCo (S.04.02)](Informes-de-pruebas)**

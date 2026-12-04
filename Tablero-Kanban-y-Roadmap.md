@@ -20,21 +20,21 @@ El seguimiento diario de todas las tareas (**37 Issues**: **27 cerradas** y **10
 
 ---
 
-## 🔄 2. Flujo del Tablero Kanban (Estado Actual a 03/12/2026)
+## 🔄 2. Flujo del Tablero Kanban (Estado Actual a 04/12/2026)
 
 ```mermaid
 flowchart LR
-    PB["Product Backlog / Ready (8)\nIt. N (#69-#72) + Entrega 2 (#76-#79)"] --> IP["In Progress (1)\nCU-17 (#6)"]
+    PB["Product Backlog / Ready (8)\nIt. N (#69-#72) + Entrega 2 (#76-#79)"] --> IP["In Progress (0)\nSin deuda funcional"]
     IP --> IR["In Review (1 + PR #95)\nIt.N.1 (#68 / PR #84)"]
-    IR --> DN["Done (27)\nIncl. CU-04 (#64), CU-20 (#65), CU-21 (#66)"]
+    IR --> DN["Done (28)\nIncl. CU-17 (#6), CU-04 (#64), CU-20 (#65), CU-21 (#66)"]
 ```
 
 | Columna Kanban | Cantidad | Issues Incluidas | Regla de Transición |
 | :--- | :---: | :--- | :--- |
-| **`Product Backlog / Ready`** | **8** | `#69, #70, #71, #72` (`Iteración N`) y `#76, #77, #78, #79` (`Entrega 2`) | Planificadas hacia el `15/12/2026` (`#69` con CI/JaCoCo en verde vía `PR #92/#93`, pendiente de cierre documental; `#70` con Fase 1 en `PR #95`). |
-| **`In Progress`** | **1** | `#6` (`CU-17`, `@pedrodlafuente`/`@PabloSanchezOr`) | En ajuste técnico (alineación `ICatalogoConfiguracionService`). |
+| **`Product Backlog / Ready`** | **8** | `#69, #70, #71, #72` (`Iteración N`) y `#76, #77, #78, #79` (`Entrega 2`) | Planificadas hacia el `15/12/2026` (`#69` con CI/JaCoCo en verde vía `PR #92/#93`, pendiente de cierre documental; `#70` con Fase 1 en `PR #95` y Fase 2 en `docs/fase2-estados-modulo3-y-entregas`). |
+| **`In Progress`** | **0** | — *(cerrada `#6` / `CU-17` en `PR #96`)* | Todos los módulos de negocio de `develop` alineados a `modulo-common-interfaces`. |
 | **`In Review`** | **1** | `#68` (`It. N.1 E2E`, PR [#84](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84)) + `PR #95` (`Ref #70`) | Pull Requests con revisión y CI `build` obligatorio (`D-044`/`D-046`). |
-| **`Done`** | **27** | `#7..#11, #13..#15, #20, #21, #25..#27, #40, #42, #48..#52, #56, #62..#67` | PR aprobada/mergeada en `develop` (`CU-20` PR `#74`, `CU-21` PR `#87/#94`, `CU-04` PR `#88/#91`). |
+| **`Done`** | **28** | `#6..#11, #13..#15, #20, #21, #25..#27, #40, #42, #48..#52, #56, #62..#67` | PR aprobada/mergeada en `develop` (`CU-17` PR `#96`, `CU-20` PR `#74`, `CU-21` PR `#87/#94`, `CU-04` PR `#88/#91`). |
 
 ---
 
@@ -56,7 +56,7 @@ gantt
     section Desbloqueo Inmediato
     CU-07 Seguimiento PR #59 (#20)           :done, 2026-11-13, 2026-11-30
     CU-21 JaCoCo Mod.7 (#66)               :active, 2026-11-29, 2026-12-02
-    CU-17 Alinear contrato (#6)            :active, 2026-11-29, 2026-12-03
+    CU-17 Alinear contrato (#6)            :done, 2026-11-29, 2026-12-03
     CU-20 Conflicto PR #74 (#65)           :active, 2026-11-28, 2026-12-03
     CU-04 Incidencias/Encuestas (#64)      :done, 2026-12-01, 2026-12-01
     section Iteracion N (SESCAM)
@@ -70,12 +70,12 @@ gantt
     Cierre ZIP y Wiki Parte Testing (#79)  :2026-12-13, 2026-12-15
 ```
 
-### Desglose de Fechas de las 10 Issues Abiertas
+### Desglose de Fechas de las 9 Issues Abiertas
 
 | Bloque | Issue | Responsable(s) | Milestone | Estado Actual | Inicio → Entrega |
 | :--- | :--- | :--- | :---: | :---: | :---: |
-| **Desbloqueo Deuda** | **#6** `CU-17` Alinear `ICatalogoConfiguracionService` | `@pedrodlafuente`, `@PabloSanchezOr` | `v0.2.0` | `In Progress` | `29/11` → `03/12` |
-| **Iteración N (Cierre)** | **#70** `It. N.3` Visual Paradigm `.vpp` y UML | Todo el equipo (7) | `v1.0.0` | Fase 1 en `PR #95` | `01/12` → `12/12` |
+| **Desbloqueo Deuda** | **#6** `CU-17` Alinear `ICatalogoConfiguracionService` | `@pedrodlafuente`, `@PabloSanchezOr` | `v0.2.0` | ✅ Cerrada ([PR #96](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/96)) | `29/11` → `03/12` |
+| **Iteración N (Cierre)** | **#70** `It. N.3` Visual Paradigm `.vpp` y UML | Todo el equipo (7) | `v1.0.0` | Fase 1 (`PR #95`) + Fase 2 Estados/M3 | `01/12` → `12/12` |
 | **Iteración N (Cierre)** | **#68** `It. N.1` Integración E2E Gateway y Portal Web ([PR #84](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84)) | `@jorgeeprado` | `v1.0.0` | `In Review` (rebasar) | `30/11` → `11/12` |
 | **Iteración N (Cierre)** | **#69** `It. N.2` JaCoCo ≥80% global y CI (`PR #92/#93` integradas) | `@jorgeeprado`, `@javiglr` | `v1.0.0` | CI activo / falta cierre doc. | `03/12` → `12/12` |
 | **Iteración N (Cierre)** | **#71** `It. N.4` Manual, Horas y Autoevaluación | Todo el equipo (7) | `v1.0.0` | En progreso | `03/12` → `14/12` |
@@ -92,7 +92,7 @@ gantt
 | Milestone / Release | Estado | Issues | Detalle de Liberación |
 | :--- | :---: | :---: | :--- |
 | **[v0.1.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/1) · Hito 0** | ✅ **Cerrado** | `1 / 1` | No publicada como release en GitHub (`D-045`); consolidada en `v0.4.0`. |
-| **[v0.2.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/2) · Hito 1** | 🟡 Abierto | `3 / 4` | No publicada como release (`D-045`); solo resta alinear `#6` (`CU-17`). |
+| **[v0.2.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/2) · Hito 1** | ✅ **Cerrado (`4 / 4`)** | `4 / 4` | No publicada como release (`D-045`); `#6` (`CU-17`) integrada vía `PR #96` (`03/12/2026`). |
 | **[v0.3.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/3) · Hito 2** | ✅ Issues cerradas | `8 / 8` | No publicada como release (`D-045`); `#20` (`CU-07`, PR #59) cerrada. |
 | **[v0.4.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/4) · Hito 3** | ✅ **Cerrado y Liberado** | **`7 / 7`** | Única Release publicada en `main`: **[Release `v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0)** (`PR #82` / `97ea2ca`) y apertura `0.5.0-SNAPSHOT` en `develop` (`PR #83`). |
 | **[v1.0.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/5) · Hito Final** | 🟡 En curso | **`8 / 17`** | Cerradas `#64` (`CU-04`), `#65` (`CU-20`) y `#66` (`CU-21`). Objetivo final: **15 de diciembre de 2026**. |

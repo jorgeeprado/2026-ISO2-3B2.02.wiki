@@ -37,7 +37,7 @@ Resumen de Requisitos No Funcionales clave: **RNF-01/02** (desempeño transaccio
 
 ## 3. Matriz Completa de Trazabilidad (24 Casos de Uso + It. 0 / It. N)
 
-| CU | Iteración | Caso de Uso | Módulo Maven | Responsable | Milestone | Issue | PR | Estado Actual (`03/12/2026`) |
+| CU | Iteración | Caso de Uso | Módulo Maven | Responsable | Milestone | Issue | PR | Estado Actual (`04/12/2026`) |
 | :-: | :-: | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
 | **It. 0** | It. 0 | Arquitectura Multimódulo y Cliente-Servidor | `common`, `backend`, `frontend` | `@jorgeeprado` | `v0.1.0` | [#67](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/67) | #19, #58 | ✅ Cerrada / Integrada en `develop` |
 | **CU-01** | It. 9 | Consultar y autogestionar citas por paciente | `modulo-citas-agendas` | `@PabloSanchezOr` / `@pedrodlafuente` | `v0.3.0` | [#50](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/50) | #44 | ✅ Cerrada / Integrada en `develop` |
@@ -56,7 +56,7 @@ Resumen de Requisitos No Funcionales clave: **RNF-01/02** (desempeño transaccio
 | **CU-14** | It. 4 | Administrar agendas diarias de médicos y salas | `modulo-citas-agendas` | `@PabloSanchezOr` / `@pedrodlafuente` | `v0.2.0` | [#8](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/8) | #39 | ✅ Cerrada / Integrada en `develop` |
 | **CU-15** | It. 7 | Gestionar listas de espera, prioridades y huecos | `modulo-citas-agendas` | `@pedrodlafuente` / `@PabloSanchezOr` | `v0.3.0` | [#40](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/40) | #41 | ✅ Cerrada / Integrada en `develop` |
 | **CU-16** | It. 23 | Generar informes operativos ocupación/demoras | `modulo-analitica-estadisticas` | `@javiglr` | `v1.0.0` | [#14](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/14) | #37 | ✅ Cerrada / Integrada en `develop` |
-| **CU-17** | It. 1 | Configurar catálogo de pruebas y parámetros | `modulo-catalogo-configuracion` | `@pedrodlafuente` / `@PabloSanchezOr` | `v0.2.0` | [#6](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/6) | #30 | ⚠️ Abierta: alinear `ICatalogoConfiguracionService` y JaCoCo |
+| **CU-17** | It. 1 | Configurar catálogo de pruebas y parámetros | `modulo-catalogo-configuracion` | `@pedrodlafuente` / `@PabloSanchezOr` | `v0.2.0` | [#6](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/6) | #30, [#96](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/96) ✅ | ✅ Cerrada / Integrada en `develop` (`39` tests, JaCoCo ≥ 80%, `D-047`..`D-050`) |
 | **CU-18** | It. 2 | Gestionar roles y permisos de usuarios (RBAC) | `modulo-usuarios-seguridad` | `@carldm011` | `v0.2.0` | [#7](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/7) | #54 | ✅ Cerrada / Integrada en `develop` |
 | **CU-19** | It. 13 | Auditar actividades y accesos a datos clínicos | `modulo-usuarios-seguridad` | `@carldm011` | `v0.4.0` | [#56](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/56) | #55 | ✅ Cerrada / Integrada en `develop` |
 | **CU-20** | It. 21 | Gestionar integración externa (SSO/HCE/PACS) | `modulo-usuarios-seguridad` | `@carldm011` | `v1.0.0` | [#65](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/65) | [#74](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/74) ✅ | ✅ Cerrada / Integrada en `develop` (JaCoCo ≥ 80%) |
@@ -74,7 +74,9 @@ Resumen de Requisitos No Funcionales clave: **RNF-01/02** (desempeño transaccio
 - **Diagramas versionados en `develop` (`#70`):**
   - Módulo 7 (`CU-11`, `CU-16`, `CU-21` — casos de uso, análisis BCE, MVC y secuencia): [`docs/diagramas/modulo-analitica-estadisticas/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-analitica-estadisticas) (`PR #87`, `PR #94`).
   - Módulo 4 (`CU-04` — casos de uso, MVC y secuencia): [`docs/diagramas/modulo-notificaciones-calidad/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-notificaciones-calidad) (`PR #88`).
-  - **Fase 1 Global (24 CDUs + 11 diagramas de diseño sobre 174 clases reales desde Visual Paradigm 18.1):** [`PR #95`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/95) (`docs/diagramas/00-casos-uso/` y `docs/diagramas/01-diseno/`, check `build` en verde, pendiente de *Approve*).
+  - **Fase 1 Global (`12` diagramas en Visual Paradigm 18.1 `SESCAM.vpp`):** [`PR #95`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/95) (`docs/diagramas/00-casos-uso/` y `docs/diagramas/01-diseno/`, check `build` en verde, pendiente de *Approve*).
+  - **Fase 2 (`7` máquinas de estados + `16` diagramas del Módulo 3 en `SESCAM.vpp`):** [`docs/diagramas/02-estados/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/docs/fase2-estados-modulo3-y-entregas/docs/diagramas/02-estados) y [`docs/diagramas/modulo-realizacion-informes-dicom/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/docs/fase2-estados-modulo3-y-entregas/docs/diagramas/modulo-realizacion-informes-dicom).
+- **Entregas PDF y Evidencias Visuales:** Ver [Entregas y Evidencias](Entregas-y-Evidencias).
 - **Informes de pruebas y casos de prueba (S.04.01 / S.04.02):** Ver [Informes de pruebas](Informes-de-pruebas).
 
 ---

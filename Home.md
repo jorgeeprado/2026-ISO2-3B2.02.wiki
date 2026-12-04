@@ -11,8 +11,9 @@ Bienvenidos a la Wiki oficial del proyecto. Esta página actúa como **guía de 
 
 - 📋 **[Tablero Kanban del Proyecto (GitHub Projects)](https://github.com/users/jorgeeprado/projects/1/views/1)** · 🗺️ **[Roadmap Temporal (hasta 15/12/2026)](https://github.com/users/jorgeeprado/projects/1/views/5)** · 📦 **[Backlog (37 Issues)](https://github.com/users/jorgeeprado/projects/1/views/2)** · 👥 **[Team items](https://github.com/users/jorgeeprado/projects/1/views/3)** · 🙋 **[My items](https://github.com/users/jorgeeprado/projects/1/views/4)**
 - 📖 **[Ver resumen visual del Tablero Kanban, Roadmap y Releases en la Wiki](Tablero-Kanban-y-Roadmap)**
-- 🚀 **Última Release estable en `main`:** **[`v0.4.0` — Hito 3 (PR #82)](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0)** (`427/427` tests Maven en verde, Módulo 3 completo al 100% con JaCoCo `95,35%`, sin interfaz web aún).
+- 🚀 **Última Release estable en `main`:** **[`v0.4.0` — Hito 3 (PR #82)](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0)** (`427/427` tests Maven en verde, Módulo 3 completo al 100% con JaCoCo `95,35%`, sin interfaz web aún). **`develop` (`04/12/2026`):** `CU-17` ya integrada mediante **[PR #96](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/96)**.
 - 🌐 **Integración E2E y Portal Web (`v1.0.0` en revisión):** **[PR #84 (`#68`)](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84)** — `SescamBackendGateway` cableado a los 7 módulos + `SescamWebPortalServer` (`http://127.0.0.1:8080`) + `integracion-e2e` (`434` tests Maven en verde). 👉 **[Ver guía paso a paso de arranque y demo Web](Demo-Web-y-Ejecucion)**
+- 📦 **Modelado UML, Entregas PDF y Evidencias Visuales:** 👉 **[Entregas y Evidencias (`docs/entregas/`, `docs/diagramas/`, `docs/imagenes/`)](Entregas-y-Evidencias)**
 
 ---
 
@@ -22,6 +23,8 @@ Bienvenidos a la Wiki oficial del proyecto. Esta página actúa como **guía de 
    Enlaces directos a las 5 vistas de GitHub Projects (`Tablero Kanban`, `Roadmap`, `Backlog`, `Team items`, `My items`), diagramas visuales de estado/cronograma y trazabilidad de la Release `v0.4.0` en `main`.
 0b. 🌐 **[Demo Web Cliente-Servidor y Guía de Ejecución](Demo-Web-y-Ejecucion)**  
    Instrucciones paso a paso para levantar el Portal Web interactivo (`http://127.0.0.1:8080`), datos precargados y endpoints `/api/*` incluidos en la PR #84 (`Iteración N.1` / `v1.0.0`).
+0c. 📦 **[Entregas, Modelado y Evidencias Visuales](Entregas-y-Evidencias)**  
+   Repositorio separado de PDFs oficiales (**Entrega 1** y **Entrega 2**), galería de capturas (`docs/imagenes/`) e inventario completo de los `35` diagramas UML en Visual Paradigm (`SESCAM.vpp`), `.puml` y `.png`.
 1. 👥 **[Equipo y roles](Equipo-y-roles)**  
    Composición de los 7 integrantes, profesora de prácticas (`CarmenOrmeno`), reparto modular, roles PUD/RADIT y matriz de revisión por pares (*Code Review*).
 2. 📅 **[Planificación y ejecución del proyecto](Planificación)**  
@@ -53,7 +56,7 @@ Bienvenidos a la Wiki oficial del proyecto. Esta página actúa como **guía de 
 - 📄 **[DIAGNOSTICO_SESCAM.md](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DIAGNOSTICO_SESCAM.md)** — Auditoría integral SCMP, trazabilidad de los 24 CUs y hoja de ruta al 15/12.
 - 📄 **[PLAN.md](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/PLAN.md)** — Planificación PUD detallada, oleadas funcionales y estimación económica.
 - 🎫 **[Issues](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues)** · 🔀 **[Pull Requests](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pulls)** · 🎯 **[Milestones](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestones)** · 🏷️ **[Releases](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases)** · ⚙️ **[Actions CI](https://github.com/jorgeeprado/2026-ISO2-3B2.02/actions)**
-- 📐 **Modelado UML (`docs/diagramas/`):** Diagramas `.puml` de Módulo 4 (`CU-04`), Módulo 7 (`CU-11`, `CU-16`, `CU-21`) y Fase 1 global en [PR #95](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/95) (`Ref #70`); Manual de Usuario e Imputación de Horas en [#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71).
+- 📐 **Modelado UML (`docs/diagramas/`):** Módulo 4 (`CU-04`, `PR #88`), Módulo 7 (`CU-11`, `CU-16`, `CU-21`, `PR #94`), **Fase 1 Global** (`12` diagramas en [PR #95](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/95)) y **Fase 2** (`7` máquinas de estados en `02-estados/` + `16` diagramas del Módulo 3 en [`docs/diagramas/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/docs/fase2-estados-modulo3-y-entregas/docs/diagramas), `35` diagramas totales en `SESCAM.vpp`); entregas PDF en [`docs/entregas/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/docs/fase2-estados-modulo3-y-entregas/docs/entregas) y capturas en [`docs/imagenes/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/docs/fase2-estados-modulo3-y-entregas/docs/imagenes); Manual e Imputación en [#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71).
 
 ---
 

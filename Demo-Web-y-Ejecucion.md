@@ -1,8 +1,8 @@
 # 🌐 Demo Web Cliente-Servidor y Guía de Ejecución
 
-> **Estado de entregas (30/11/2026):**
-> - **Release [`v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0) (en `main`):** Cierre estable de la **Oleada 3 / Módulo 3** (`CU-22`, `CU-10`, `CU-19`, `CU-02`, `CU-09`, `CU-03`). Contiene el núcleo de dominio y tests (`427/427`), **todavía sin portal web** (en `v0.4.0` únicamente el Módulo 4 exponía endpoints REST aislados en `NotificacionController`).
-> - **Integración E2E y Portal Web (en revisión en [PR #84](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84) · Issue [#68](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/68)):** Corresponde a la **Iteración N.1 (`v1.0.0` / `0.5.0-SNAPSHOT`)**. Ensambla el frontend completo con los 7 módulos reales del backend y levanta una aplicación web interactiva en `http://127.0.0.1:8080`.
+> **Estado de entregas (04/12/2026):**
+> - **Release [`v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0) (en `main`):** Cierre estable de la **Oleada 3 / Módulo 3** (`CU-22`, `CU-10`, `CU-19`, `CU-02`, `CU-09`, `CU-03`, `97ea2ca`). *(Las versiones `v0.1.0–v0.3.0` no llegaron a publicarse como tags y quedan registradas como desviación en [Decisiones](Decisiones) `D-045`).*
+> - **Integración E2E y Portal Web ([PR #84](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84) abierta · Issue [#68](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/68)):** Ensambla el frontend completo con los 7 módulos reales del backend y levanta una aplicación web interactiva en `http://127.0.0.1:8080` *(pendiente de resolver conflictos, pasar el check `build` del CI y recibir aprobación de un compañero antes de fusionarse a `develop`, D-044/D-046)*.
 
 ---
 
@@ -59,8 +59,8 @@ java -cp $cp es.uclm.esi.iso2.sescam.integracion.SescamDemoApplication --port=80
   # Solo pruebas End-to-End (flujo 7 módulos sin mocks + HTTP real + --smoke)
   mvn -pl integracion-e2e test -Dtest=SescamEndToEndIntegrationTest
 
-  # Suite completa de los 12 módulos (434 tests + JaCoCo Módulos 1–4)
-  mvn clean test
+  # Verificación oficial completa (compilación + 560 tests + umbrales JaCoCo)
+  mvn -B verify
   ```
 
 ---
