@@ -2,7 +2,7 @@
 
 > **Estado de entregas (04/12/2026):**
 > - **Release [`v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0) (en `main`):** Cierre estable de la **Oleada 3 / Módulo 3** (`CU-22`, `CU-10`, `CU-19`, `CU-02`, `CU-09`, `CU-03`, `97ea2ca`). *(Las versiones `v0.1.0–v0.3.0` no llegaron a publicarse como tags y quedan registradas como desviación en [Decisiones](Decisiones) `D-045`).*
-> - **Integración E2E y Portal Web ([PR #84](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84) abierta · Issue [#68](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/68)):** Ensambla el frontend completo con los 7 módulos reales del backend y levanta una aplicación web interactiva en `http://127.0.0.1:8080` *(pendiente de resolver conflictos, pasar el check `build` del CI y recibir aprobación de un compañero antes de fusionarse a `develop`, D-044/D-046)*.
+> - **Integración E2E y Portal Web ([PR #84](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84) fusionada en `develop` el 04/12 · Issue [#68](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/68), que se cierra con la release en `main`):** Ensambla el frontend completo con los 7 módulos reales del backend y levanta una aplicación web interactiva en `http://127.0.0.1:8080`.
 
 ---
 
@@ -24,14 +24,14 @@ flowchart LR
     BOOT --> M7["Módulo 7\nAnalítica"]
 ```
 
-- **Regla de aislamiento (`RNF-09`):** `frontend/` sigue dependiendo exclusivamente de `modulo-common-interfaces`, y los 7 módulos de `backend/` siguen con 0 dependencias cruzadas. Todo el cableado reside en el módulo hermano [`integracion-e2e/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/feature/ItN1-integracion-e2e-gateway/integracion-e2e).
+- **Regla de aislamiento (`RNF-09`):** `frontend/` sigue dependiendo exclusivamente de `modulo-common-interfaces`, y los 7 módulos de `backend/` siguen con 0 dependencias cruzadas. Todo el cableado reside en el módulo hermano [`integracion-e2e/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/integracion-e2e).
 - **Adaptadores integrados:** Incluye implementaciones en memoria operativas para la demo de los puertos externos (`ISsoClient`, `ISisAdmisionClient`, `IPacsClient`, `IHceClient`), canal de notificaciones y `CatalogoConfiguracionBridgeAdapter` temporal hasta que cierre la alineación de `#6` (`CU-17`).
 
 ---
 
 ## 2. Cómo Arrancar la Página Web (Para Todo el Equipo)
 
-> **Prerrequisito:** Estar en la rama con la PR #84 (`feature/ItN1-integracion-e2e-gateway`, o `develop` una vez mergeada) y tener **JDK 17+** y **Maven 3.8+**.
+> **Prerrequisito:** Estar en `develop` (incluye la PR #84) y tener **JDK 17+** y **Maven 3.8+**.
 
 ### Opción A — Desde tu IDE (Eclipse / VS Code / IntelliJ IDEA — 1 clic)
 1. Asegúrate de haber actualizado Maven (`mvn compile`).
@@ -57,9 +57,9 @@ java -cp $cp es.uclm.esi.iso2.sescam.integracion.SescamDemoApplication --port=80
 - **Suite E2E y todo el repositorio:**
   ```bash
   # Solo pruebas End-to-End (flujo 7 módulos sin mocks + HTTP real + --smoke)
-  mvn -pl integracion-e2e test -Dtest=SescamEndToEndIntegrationTest
+  mvn -pl integracion-e2e -am test -Dtest=SescamEndToEndIntegrationTest -Dsurefire.failIfNoSpecifiedTests=false
 
-  # Verificación oficial completa (compilación + 560 tests + umbrales JaCoCo)
+  # Verificación oficial completa (compilación + 607 tests + umbrales JaCoCo)
   mvn -B verify
   ```
 

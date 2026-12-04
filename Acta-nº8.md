@@ -6,7 +6,7 @@
 
 **Fecha:** 03/12/2026
 
-**Versión trazable en repositorio:** [`docs/actas/Acta-08-2026-12-03.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/docs/diagramas-arquitectura-y-acta8/docs/actas/Acta-08-2026-12-03.md) *(en revisión mediante PR #95)*
+**Versión trazable en repositorio:** [`docs/actas/Acta-08-2026-12-03.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/actas/Acta-08-2026-12-03.md) *(fusionada en `develop` con la PR #95)*
 
 ---
 

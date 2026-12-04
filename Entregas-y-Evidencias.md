@@ -9,13 +9,13 @@
 
 | Carpeta / Archivo | Propósito | Estado (`04/12/2026`) |
 | :--- | :--- | :--- |
-| **[`docs/entregas/entrega-1/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/docs/fase2-estados-modulo3-y-entregas/docs/entregas/entrega-1)** | Memoria oficial PDF de la **Entrega 1** ([`ISOFT2-26-27-ET.01-2026-ISO2-3B2.02.pdf`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/docs/fase2-estados-modulo3-y-entregas/docs/entregas/entrega-1/ISOFT2-26-27-ET.01-2026-ISO2-3B2.02.pdf)) | ✅ Subida (`ET.01`) |
-| **[`docs/entregas/entrega-2/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/docs/fase2-estados-modulo3-y-entregas/docs/entregas/entrega-2)** | Paquete ZIP y PDFs teóricos de la **Entrega 2 — Testing** (`P1`, `P2`, `P3`, fecha límite `15/12/2026`) | ⏳ Planificada ([Parte Testing](Parte-Testing)) |
-| **[`docs/imagenes/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/docs/fase2-estados-modulo3-y-entregas/docs/imagenes)** | Capturas visuales: `github-actions-ci-verde.png`, `jacoco-cobertura-resumen.png`, `ruleset-ramas-protegidas.png` y `tablero-kanban-github.png` *(pendientes VP Teamwork y Portal `:8080`)* | ✅ `4 / 6` subidas |
-| **[`docs/diagramas/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/docs/fase2-estados-modulo3-y-entregas/docs/diagramas)** | Modelado UML completo (`35` diagramas en Visual Paradigm 18.1 `SESCAM.vpp` + `.puml` + `.png`) | ✅ Fase 1 + Fase 2 (Estados y Módulo 3) |
+| **[`docs/entregas/entrega-1/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/entregas/entrega-1)** | Memoria oficial PDF de la **Entrega 1** ([`ISOFT2-26-27-ET.01-2026-ISO2-3B2.02.pdf`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/entregas/entrega-1/ISOFT2-26-27-ET.01-2026-ISO2-3B2.02.pdf)) | ✅ Subida (`ET.01`) |
+| **[`docs/entregas/entrega-2/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/entregas/entrega-2)** | Paquete ZIP y PDFs teóricos de la **Entrega 2 — Testing** (`P1`, `P2`, `P3`, fecha límite `15/12/2026`) | ⏳ Planificada ([Parte Testing](Parte-Testing)) |
+| **[`docs/imagenes/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/imagenes)** | Capturas visuales: `github-actions-ci-verde.png`, `jacoco-cobertura-resumen.png`, `ruleset-ramas-protegidas.png` y `tablero-kanban-github.png` *(Portal `:8080` en la PR #105; pendiente VP Teamwork)* | ✅ `4 / 6` en `develop` |
+| **[`docs/diagramas/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas)** | Modelado UML completo (`35` diagramas en Visual Paradigm 18.1 `SESCAM.vpp` + `.puml` + `.png`) | ✅ Fase 1 + Fase 2 (Estados y Módulo 3) |
 | **[`docs/actas/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/actas)** | Actas oficiales de reuniones (`Acta nº 1` a `Acta nº 8`) | ✅ Actualizadas (`03/12/2026`) |
 
-*(Nota: los enlaces temporales a la rama `docs/fase2-estados-modulo3-y-entregas` pasarán a `develop` tras completar su PR y aprobación por pares).*
+*(Enlaces a `develop`: la rama `docs/fase2-estados-modulo3-y-entregas` se fusionó con la PR #97 el 04/12/2026).*
 
 ---
 
