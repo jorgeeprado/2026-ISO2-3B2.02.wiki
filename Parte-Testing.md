@@ -45,7 +45,7 @@ Cada repositorio es **público**, porque con cuenta gratuita la wiki [solo exist
 
 | Problema | Repositorio (Maven, `develop` + `hotfix`) | Documento teórico (PDF) | Estado a 05/12 |
 | :--- | :--- | :--- | :--- |
-| **Problema 1** · Coste de un aparcamiento | `ISO2-2026-Grupo3B2.02-Testing-P1` *(lo crea la Pareja 1)* | `ISO2-2026-Grupo3B2.02-Testing-P1.pdf` *(Pareja 2)* | ⏳ Sin crear: Paso 1 hasta el 07/12 |
+| **Problema 1** · Coste de un aparcamiento | [`ISO2-2026-Grupo3B2.02-Testing-P1`](https://github.com/jorgeeprado/ISO2-2026-Grupo3B2.02-Testing-P1) *(Pareja 1)* | `ISO2-2026-Grupo3B2.02-Testing-P1.pdf` *(Pareja 2)* | ✅ Paso 1 terminado (05/12) · ⏳ Paso 2 hasta el 10/12 |
 | **Problema 2** · Tipología de beca | `ISO2-2026-Grupo3B2.02-Testing-P2` *(lo crea la Pareja 2)* | `ISO2-2026-Grupo3B2.02-Testing-P2.pdf` *(Equipo 3)* | ⏳ Sin crear: Paso 1 hasta el 07/12 |
 | **Problema 3** · Riego de invernaderos | `ISO2-2026-Grupo3B2.02-Testing-P3` *(lo crea el Equipo 3)* | `ISO2-2026-Grupo3B2.02-Testing-P3.pdf` *(Pareja 1)* | ⏳ Sin crear: Paso 1 hasta el 07/12 |
 
