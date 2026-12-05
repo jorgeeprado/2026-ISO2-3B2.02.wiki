@@ -72,7 +72,7 @@ Acuerdos que el Coordinador dejó registrados el `01/12/2026`, después de esta 
 3. **`D-037` (Prompt Maestro SDD):** prompt común del equipo para los agentes de IA (MVC en 3 capas, JaCoCo ≥ 80 %, suites `*CalidadIso25010Test`, diagramas `.puml` y actualización de `PLAN.md` y `DECISIONS.md`).
 4. **Cierres asignados y su estado a 05/12/2026:** Módulo 3 con HCE resiliente (✅ PR #86), `CU-17` (✅ PR #96), `CU-04` (✅ PR #88), `CU-20` (✅ PR #74), `CU-07` (✅ PR #59), CI y JaCoCo en todos los módulos (✅ PR #92), integración E2E (✅ PR #84), `CU-01` (⏳ [#106](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/106)) y suites ISO 25010 restantes (⏳ [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69)).
 
-Versión en el repositorio: [`docs/actas/Acta-07-2026-11-30.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/docs/manual-usuario-y-diagnostico/docs/actas/Acta-07-2026-11-30.md) *(en revisión en la [PR #105](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/105))*.
+Versión en el repositorio: [`docs/actas/Acta-07-2026-11-30.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/actas/Acta-07-2026-11-30.md) *(integrada con la [PR #105](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/105))*.
 
 ---
 
