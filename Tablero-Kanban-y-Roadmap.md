@@ -8,13 +8,13 @@
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/enlace.svg" width="28" align="absmiddle" alt=""> 1. Las 5 vistas del proyecto
 
-| | Vista | Para qué sirve |
-| :-: | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/kanban.svg" width="24" alt=""> | **[Tablero Kanban](https://github.com/users/jorgeeprado/projects/1/views/1)** | Flujo por las 5 columnas del ciclo de vida: `Product Backlog` → `Ready` → `In Progress` → `In Review` → `Done` |
-| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/roadmap.svg" width="24" alt=""> | **[Roadmap](https://github.com/users/jorgeeprado/projects/1/views/5)** | Cronograma con `Fecha inicio` y `Fecha entrega`, agrupado por hito, hasta el 15/12/2026 |
-| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/backlog.svg" width="24" alt=""> | **[Backlog](https://github.com/users/jorgeeprado/projects/1/views/2)** | Tabla con las 48 tarjetas: estado, prioridad, responsables, hito, etiquetas y fechas |
-| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/equipo.svg" width="24" alt=""> | **[Team items](https://github.com/users/jorgeeprado/projects/1/views/3)** | Tareas abiertas repartidas entre los 7 integrantes |
-| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/autoevaluacion.svg" width="24" alt=""> | **[My items](https://github.com/users/jorgeeprado/projects/1/views/4)** | Las tareas de quien la abre (`assignee:@me`) |
+| Vista | Para qué sirve |
+| :--- | :--- |
+| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/kanban.svg" width="20" align="absmiddle" alt=""> **[Tablero Kanban](https://github.com/users/jorgeeprado/projects/1/views/1)** | Flujo por las 5 columnas del ciclo de vida: `Product Backlog` → `Ready` → `In Progress` → `In Review` → `Done` |
+| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/roadmap.svg" width="20" align="absmiddle" alt=""> **[Roadmap](https://github.com/users/jorgeeprado/projects/1/views/5)** | Cronograma con `Fecha inicio` y `Fecha entrega`, agrupado por hito, hasta el 15/12/2026 |
+| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/backlog.svg" width="20" align="absmiddle" alt=""> **[Backlog](https://github.com/users/jorgeeprado/projects/1/views/2)** | Tabla con las 48 tarjetas: estado, prioridad, responsables, hito, etiquetas y fechas |
+| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/equipo.svg" width="20" align="absmiddle" alt=""> **[Team items](https://github.com/users/jorgeeprado/projects/1/views/3)** | Tareas abiertas repartidas entre los 7 integrantes |
+| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/autoevaluacion.svg" width="20" align="absmiddle" alt=""> **[My items](https://github.com/users/jorgeeprado/projects/1/views/4)** | Las tareas de quien la abre (`assignee:@me`) |
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/kanban.svg" width="28" align="absmiddle" alt=""> 2. Flujo del tablero a 05/12/2026
 

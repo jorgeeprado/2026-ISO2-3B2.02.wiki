@@ -7,15 +7,15 @@
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/equipo.svg" width="28" align="absmiddle" alt=""> 1. Integrantes y asignación modular
 
-| | Integrante | Usuario GitHub | Rol en Equipo / SCMP | Módulo(s) Maven Asignado(s) | Casos de Uso |
-| :-: | :--- | :--- | :--- | :--- | :--- |
-| <img src="https://github.com/jorgeeprado.png?size=80" width="40" alt=""> | **Jorge Prado Novillo** | [`@jorgeeprado`](https://github.com/jorgeeprado) | **Coordinador General y Autoridad SCMP** · Analista/Desarrollador | `modulo-realizacion-informes-dicom` (Módulo 3), `modulo-common-interfaces`, `frontend` | CU-03, CU-09, CU-10, CU-22 + It. 0 / It. N |
-| <img src="https://github.com/pedrodlafuente.png?size=80" width="40" alt=""> | **Pedro de la Fuente Pintado** | [`@pedrodlafuente`](https://github.com/pedrodlafuente) | Especialista Requisitos/Diseño y Desarrollador | `modulo-citas-agendas` (Módulo 1) y `modulo-catalogo-configuracion` (Módulo 6) | CU-01 (parcial, #106), CU-08, CU-13, CU-14, CU-15, CU-23, CU-17 |
-| <img src="https://github.com/PabloSanchezOr.png?size=80" width="40" alt=""> | **Pablo Sánchez Orozco** | [`@PabloSanchezOr`](https://github.com/PabloSanchezOr) | Especialista Requisitos/Diseño y Desarrollador | `modulo-citas-agendas` (Módulo 1) y `modulo-catalogo-configuracion` (Módulo 6) | CU-01 (parcial, #106), CU-08, CU-13, CU-14, CU-15, CU-23, CU-17 |
-| <img src="https://github.com/Neesii.png?size=80" width="40" alt=""> | **Inés Ballesteros Ontalba** | [`@Neesii`](https://github.com/Neesii) | Analista, Desarrolladora y Secretaria de Actas iniciales | `modulo-prescripcion-seguimiento` (Módulo 2) | CU-05, CU-06, CU-07 |
-| <img src="https://github.com/marcoss66.png?size=80" width="40" alt=""> | **Marcos Díaz-Pavón Romero** | [`@marcoss66`](https://github.com/marcoss66) | Desarrollador Backend/REST y Especialista Calidad | `modulo-notificaciones-calidad` (Módulo 4) | CU-02 (`02.1`/`02.2`), CU-04, CU-24 |
-| <img src="https://github.com/carldm011.png?size=80" width="40" alt=""> | **Carlos de la Dueña Marques** | [`@carldm011`](https://github.com/carldm011) | Especialista Seguridad/Auditoría y Desarrollador | `modulo-usuarios-seguridad` (Módulo 5) | CU-12, CU-18, CU-19, CU-20 |
-| <img src="https://github.com/javiglr.png?size=80" width="40" alt=""> | **Javier Gómez-Lobo Ramírez** | [`@javiglr`](https://github.com/javiglr) | Analista de Métricas y Desarrollador | `modulo-analitica-estadisticas` (Módulo 7) | CU-11, CU-16, CU-21 |
+| Integrante | Usuario GitHub | Rol en Equipo / SCMP | Módulo(s) Maven Asignado(s) | Casos de Uso |
+| :--- | :--- | :--- | :--- | :--- |
+| <img src="https://github.com/jorgeeprado.png?size=80" width="32" align="absmiddle" alt=""> **Jorge Prado Novillo** | [`@jorgeeprado`](https://github.com/jorgeeprado) | **Coordinador General y Autoridad SCMP** · Analista/Desarrollador | `modulo-realizacion-informes-dicom` (Módulo 3), `modulo-common-interfaces`, `frontend` | CU-03, CU-09, CU-10, CU-22 + It. 0 / It. N |
+| <img src="https://github.com/pedrodlafuente.png?size=80" width="32" align="absmiddle" alt=""> **Pedro de la Fuente Pintado** | [`@pedrodlafuente`](https://github.com/pedrodlafuente) | Especialista Requisitos/Diseño y Desarrollador | `modulo-citas-agendas` (Módulo 1) y `modulo-catalogo-configuracion` (Módulo 6) | CU-01 (parcial, #106), CU-08, CU-13, CU-14, CU-15, CU-23, CU-17 |
+| <img src="https://github.com/PabloSanchezOr.png?size=80" width="32" align="absmiddle" alt=""> **Pablo Sánchez Orozco** | [`@PabloSanchezOr`](https://github.com/PabloSanchezOr) | Especialista Requisitos/Diseño y Desarrollador | `modulo-citas-agendas` (Módulo 1) y `modulo-catalogo-configuracion` (Módulo 6) | CU-01 (parcial, #106), CU-08, CU-13, CU-14, CU-15, CU-23, CU-17 |
+| <img src="https://github.com/Neesii.png?size=80" width="32" align="absmiddle" alt=""> **Inés Ballesteros Ontalba** | [`@Neesii`](https://github.com/Neesii) | Analista, Desarrolladora y Secretaria de Actas iniciales | `modulo-prescripcion-seguimiento` (Módulo 2) | CU-05, CU-06, CU-07 |
+| <img src="https://github.com/marcoss66.png?size=80" width="32" align="absmiddle" alt=""> **Marcos Díaz-Pavón Romero** | [`@marcoss66`](https://github.com/marcoss66) | Desarrollador Backend/REST y Especialista Calidad | `modulo-notificaciones-calidad` (Módulo 4) | CU-02 (`02.1`/`02.2`), CU-04, CU-24 |
+| <img src="https://github.com/carldm011.png?size=80" width="32" align="absmiddle" alt=""> **Carlos de la Dueña Marques** | [`@carldm011`](https://github.com/carldm011) | Especialista Seguridad/Auditoría y Desarrollador | `modulo-usuarios-seguridad` (Módulo 5) | CU-12, CU-18, CU-19, CU-20 |
+| <img src="https://github.com/javiglr.png?size=80" width="32" align="absmiddle" alt=""> **Javier Gómez-Lobo Ramírez** | [`@javiglr`](https://github.com/javiglr) | Analista de Métricas y Desarrollador | `modulo-analitica-estadisticas` (Módulo 7) | CU-11, CU-16, CU-21 |
 
 ---
 
