@@ -1,11 +1,13 @@
-# ⚖️ Decisiones de Arquitectura y Diseño (ADR)
+# <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/decisiones.svg" width="34" align="absmiddle" alt=""> Decisiones de Arquitectura y Diseño (ADR)
 
 > **Registro completo en el repositorio (`develop`):** [`DECISIONS.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DECISIONS.md)  
 > **Enfoque:** Spec-Driven Development (SDD) & Architecture-Centric Unified Process
 
 ---
 
-## Resumen de Decisiones Registradas (`D-001` a `D-046`)
+## Resumen de decisiones registradas (`D-001` a `D-051`)
+
+> Estado a 05/12/2026: **48 decisiones**. La numeración salta de `D-027` a `D-031` (no existen `D-028`–`D-030`). El texto completo, con contexto, alternativas y consecuencias, está en [`DECISIONS.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DECISIONS.md).
 
 ### Bloque Fundacional (Iteración 0 — `Acta nº 1`)
 - **D-001 · Herramientas y Agentes IA:** VS Code + GitHub Copilot Chat + Gemini/Antigravity bajo enfoque *man-in-the-loop* y guardarraíles Markdown.
@@ -31,11 +33,11 @@
 - **D-027 · Consulta de solicitudes y agendas (`CU-08`):** `ConsultaSolicitudesAgendasServiceImpl` delega en `IPrescripcionService` y `DisponibilidadAgendaService`.
 - **D-031 · Reasignación de huecos <48h (`CU-23`):** Ventana temporal estricta `(ahora, ahora + 48h)` con `Clock` inyectado, exclusión de solicitud cancelada y delegación obligatoria en `CitacionAdministrativaService`. *(Nota: numeración salta de D-027 a D-031 en `DECISIONS.md` histórico).*
 
-### Bloque Arquitectura Global, Módulo 3 e Integración E2E (`Iteraciones 15, 16, 18 y N.1` — Jorge Prado)
+### Bloque Arquitectura Global, Módulo 3 y Gobierno SCMP (`Iteraciones 15, 16 y transversal` — Jorge Prado)
 - **D-032 · Reestructuración Física Cliente-Servidor (`RNF-11` / `RNF-09`):** Organización en `modulo-common-interfaces/` (raíz), `backend/` (7 módulos servidor) y `frontend/` (`SescamBackendGateway`, `SescamClientView`) con 0 dependencias entre Cliente y las implementaciones de Backend.
 - **D-034 · Informes Clínicos, Visor DICOM y Firma Digital (`CU-09`):** Persistencia en memoria thread-safe con copias defensivas (`InformeRadiologicoRepositoryInMemory`), validación de `StudyInstanceUID` en `IPacsClient`, visor DICOM (`cargarSerieDicomVisor`), auditoría síncrona (`RN-07`), publicación en `IHceClient`, aviso en `INotificacionesCalidadService` y disparo síncrono `<<extend>>` hacia `CU-24` (`D-033`) en hallazgos críticos; activado JaCoCo ≥ 80% en Módulo 3 (`95,35%`).
 - **D-035 · Historial Longitudinal de Pruebas (`CU-03` / `RN-05` / `RN-07`):** Filtrado estricto de informes validados (`FIRMADO` / `ENMENDADO`), ordenación cronológica descendente, verificación RBAC `CONSULTAR_HISTORIAL` mediante `IUsuariosSeguridadService` y registro síncrono de auditoría (`HISTORIA_CLINICA:<pacienteId>`).
-- **D-036 · Raíz de Composición E2E, Cableado Gateway y Portal Web HTTP (`Iteración N.1` / `#68` / PR #84):** Cableado completo en `SescamBackendGateway` (`Builder` con interfaces segregadas del Módulo 1 e `IAuditoriaService`), creación de `SescamWebPortalServer` (Java 17 `HttpServer` sin dependencias externas sirviendo Portal HTML5 + `/api/*`), y nuevo submódulo `integracion-e2e/` (`SescamApplicationBootstrap`, adaptador temporal `CatalogoConfiguracionBridgeAdapter` para `#6`, `SescamDemoApplication` y suite `SescamEndToEndIntegrationTest` sin mocks internos). *(Gobernanza SCMP oficial del Coordinador y roles de revisión recogidos también en `DECISIONS.md`).*
+- **D-036 · Coordinación del proyecto, gobierno de PR y versiones (SCMP):** Jorge Prado Novillo asume la coordinación y la gestión de configuración: Git Flow estricto (sin commits directos en `main` ni merges sin revisión en `develop`), ramas `feature/`, `fix/`, `docs/` y `chore/` ligadas a su issue, releases con ramas `release/vX.Y.Z` y validación de actas y wiki ([Acta nº 7, anexo del 01/12](Acta-nº7)).
 - **D-037 · Prompt Maestro SDD Persistente del Equipo:** Estandarización obligatoria de 7 guardarraíles SDD para agentes IA (`CONTEXT.md`/`DECISIONS.md`, aislamiento `RNF-09`, MVC en 3 capas, JaCoCo ≥ 80%, suites `*CalidadIso25010Test`, modelado `.puml` en `docs/diagramas/` y trazabilidad en `PLAN.md`).
 - **D-038 · Cierre ISO/IEC 25010 del Módulo 3 (`CU-03`, `CU-09`, `CU-10`, `CU-22`):** Propagación explícita del usuario en `CU-03` (`PAC-*` ↔ `USU-*`, bloqueo `SecurityException`), consulta y cola de reintentos resiliente sobre `IHceClient` (`RNF-07`), validación de alergia a yodo y auditoría en `CU-22`, copias defensivas y `ModuloRealizacionInformesCalidadIso25010Test` (`PR #86`).
 
@@ -47,6 +49,11 @@
 - **D-045 · Desviación — Releases `v0.1.0`, `v0.2.0` y `v0.3.0` no publicadas (`PR #93`):** Siguiendo revisión de la profesora (`03/12/2026`), no se crean releases retroactivas; las tres versiones quedan documentadas como hitos planificados consolidados en `v0.4.0` (`97ea2ca`).
 - **D-046 · Desviación — Aprobaciones de PR y Plantilla IA (`PR #92`, `PR #93`):** Registro histórico de PRs fusionadas antes del `03/12` sin *Approve* ni trazabilidad IA; implantación obligatoria de `.github/pull_request_template.md` (*Uso de IA* y `Closes #N`) y Ruleset con 1 aprobación por pares distinta del autor.
 
----
+### Bloque Catálogo de Pruebas (`Módulo 6`, `CU-17` — Pedro de la Fuente y Pablo Sánchez, PR [#96](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/96))
+- **D-047 · `CU-17` implementa `ICatalogoConfiguracionService`:** `CatalogoConfiguracionServiceImpl` implementa por fin el contrato oficial que ya consumían el Módulo 7 y el `frontend`, sobre un `ITipoPruebaRepository` en memoria (`ConcurrentHashMap`) que guarda registros inmutables. El contrato antiguo `CatalogoService` queda como heredado, sin implementación ni borrado (`RNF-09`). Cierra la desalineación de la issue #6.
+- **D-048 · Validación del catálogo y `RN-04`:** `id`, `codigo`, `nombre` y `modalidad` son obligatorios; la duración va de 1 a 480 minutos; toda prueba de RM o con contraste debe exigir consentimiento informado; el código es único.
+- **D-049 · Baja lógica de tipos de prueba:** desactivar marca `activa = false` y nunca borra, para que la analítica (`CU-11`) conserve el histórico; `obtenerTipoPrueba` devuelve también los inactivos.
+- **D-050 · Alcance de `CU-17`:** solo el catálogo de tipos de prueba del contrato; sin catálogo de salas ni parámetros globales, que exigirían cambiar `modulo-common-interfaces`.
 
-[⬅️ Volver al Índice Principal (Home)](Home)
+### Bloque Integración Cliente-Servidor (`Iteración N.1`, #68 — Jorge Prado, PR [#84](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84))
+- **D-051 · Raíz de composición, `SescamBackendGateway` completo y Portal Web HTTP:** el `frontend` conserva el constructor de 7 servicios y añade un `Builder` con las interfaces segregadas del Módulo 1 e `IAuditoriaService`; `SescamWebPortalServer` (`HttpServer` del JDK, sin dependencias) sirve el portal HTML5 y `/api/*` sin duplicar lógica de negocio; el módulo `integracion-e2e/` ensambla los 7 módulos reales (incluidos `CU-17` y `CU-04`, ya sin adaptadores puente) y `SescamEndToEndIntegrationTest` recorre el flujo clínico completo sin mocks internos. Integrada en `develop` el 04/12/2026.

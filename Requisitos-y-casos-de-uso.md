@@ -1,10 +1,10 @@
-# 🔍 Requisitos, Reglas de Negocio y Trazabilidad de los 24 Casos de Uso
+# <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/requisitos.svg" width="34" align="absmiddle" alt=""> Requisitos, reglas de negocio y trazabilidad de los 24 casos de uso
 
 > **Documento fuente:** [`CONTEXT.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/CONTEXT.md) · **Planificación:** [Planificación](Planificación) · **Seguimiento:** [Tablero Kanban y Roadmap](Tablero-Kanban-y-Roadmap)
 
 ---
 
-## 1. Catálogo de Actores
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/equipo.svg" width="28" align="absmiddle" alt=""> 1. Catálogo de actores
 
 ### Actores Principales (Humanos)
 1. **Paciente (`PACIENTE`):** Autogestión de citas (`CU-01`), firma de consentimiento y checklist (`CU-22`), recepción de avisos (`CU-02`), consulta de historial (`CU-03`) e incidencias/encuestas (`CU-04`).
@@ -20,7 +20,7 @@
 
 ---
 
-## 2. Reglas de Negocio (`RN-01` a `RN-08`) y RNF (`ISO/IEC 25010`)
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/decisiones.svg" width="28" align="absmiddle" alt=""> 2. Reglas de Negocio (`RN-01` a `RN-08`) y RNF (`ISO/IEC 25010`)
 
 - **RN-01:** Orden estricto de lista de espera (`URGENTE` > `PREFERENTE` > `ORDINARIO`, desempate FIFO por fecha de prescripción).
 - **RN-02:** Potestad administrativa exclusiva para asignar, reprogramar o cancelar citas definitivamente.
@@ -35,12 +35,14 @@ Resumen de Requisitos No Funcionales clave: **RNF-01/02** (desempeño transaccio
 
 ---
 
-## 3. Matriz Completa de Trazabilidad (24 Casos de Uso + It. 0 / It. N)
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/backlog.svg" width="28" align="absmiddle" alt=""> 3. Matriz completa de trazabilidad (24 casos de uso + It. 0 / It. N)
 
-| CU | Iteración | Caso de Uso | Módulo Maven | Responsable | Milestone | Issue | PR | Estado Actual (`04/12/2026`) |
+**Resumen a 05/12/2026:** 23 de 24 casos de uso completos e integrados en `develop`. `CU-01` está parcial (#106).
+
+| CU | Iteración | Caso de Uso | Módulo Maven | Responsable | Milestone | Issue | PR | Estado (`05/12/2026`) |
 | :-: | :-: | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
 | **It. 0** | It. 0 | Arquitectura Multimódulo y Cliente-Servidor | `common`, `backend`, `frontend` | `@jorgeeprado` | `v0.1.0` | [#67](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/67) | #19, #58 | ✅ Cerrada / Integrada en `develop` |
-| **CU-01** | It. 9 | Consultar y autogestionar citas por paciente | `modulo-citas-agendas` | `@PabloSanchezOr` / `@pedrodlafuente` | `v0.3.0` | [#50](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/50) | #44 | ✅ Cerrada / Integrada en `develop` |
+| **CU-01** | It. 9 | Consultar y autogestionar citas por paciente | `modulo-citas-agendas` | `@PabloSanchezOr` / `@pedrodlafuente` | `v0.3.0` | [#50](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/50), [#106](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/106) | #44 | 🟡 **Parcial**: servicio en `develop`, pero falta `AutogestionCitasController`, sus tests y corregir `listarCitasPorPaciente` (#106, 08/12) |
 | **CU-02** | It. 14 | Emitir y consultar notificaciones (`02.1` y `02.2`) | `modulo-notificaciones-calidad` | `@marcoss66` | `v0.4.0` | [#26](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/26), [#27](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/27) | #28, #29 | ✅ Cerradas / Integradas en `develop` |
 | **CU-03** | It. 16 | Consultar historial de pruebas realizadas | `modulo-realizacion-informes-dicom` | `@jorgeeprado` | `v0.4.0` | [#63](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/63) | [#81](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/81) ✅ | ✅ Cerrada / Integrada en `develop` y `main` (`v0.4.0`) |
 | **CU-04** | It. 20 | Comunicar incidencias y encuestas satisfacción | `modulo-notificaciones-calidad` | `@marcoss66` | `v1.0.0` | [#64](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/64) | [#88](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/88) ✅ | ✅ Cerrada / Integrada en `develop` |
@@ -64,24 +66,28 @@ Resumen de Requisitos No Funcionales clave: **RNF-01/02** (desempeño transaccio
 | **CU-22** | It. 11 | Firmar consentimiento y checklist seguridad | `modulo-realizacion-informes-dicom` | `@jorgeeprado` | `v0.4.0` | [#11](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/11) | #23 | ✅ Cerrada / Integrada en `develop` |
 | **CU-23** | It. 17 | Reasignación inteligente de huecos (<48h) | `modulo-citas-agendas` | `@PabloSanchezOr` / `@pedrodlafuente` | `v1.0.0` | [#48](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/48) | #47 | ✅ Cerrada / Integrada en `develop` |
 | **CU-24** | It. 18 | Emitir alerta por hallazgo radiológico crítico | `modulo-notificaciones-calidad` | `@marcoss66` | `v1.0.0` | [#13](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/13) | #61 | ✅ Cerrada / Integrada en `develop` (conectada desde `CU-09`) |
-| **It. N.1** | It. N.1 | Integración E2E Cliente-Servidor y Portal Web | `frontend`, `integracion-e2e` | `@jorgeeprado` | `v1.0.0` | [#68](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/68) | [#84](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84) 🔀 | 🔄 En revisión (`In Review`, `434` tests Maven OK) |
-| **It. N** | It. N | Testing/JaCoCo global, CI, VP, Manual, Releases | Transversal | Todo el equipo (`@jorgeeprado`) | `v1.0.0` | [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69)–[#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72) | [#75](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/75), [#92](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/92), [#93](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/93), [#95](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/95) | ⏳ CI activo + desviaciones (`D-044`–`D-046`); Fase 1 UML en revisión (`#95`) |
-| **Ent. 2** | Ext. | Parte Testing (3 repositorios Maven + JUnit + JaCoCo ≥80% + PDFs) | `Testing-P1..P3` | 3 equipos (P1, P2, Eq. 3) | `v1.0.0` | [#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76)–[#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79) | — | ⏳ Planificada (`01/12` – `15/12/2026`) |
+| **It. N.1** | It. N.1 | Integración E2E Cliente-Servidor y Portal Web | `frontend`, `integracion-e2e` | `@jorgeeprado` | `v1.0.0` | [#68](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/68) | [#84](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84) ✅ | ✅ Integrada en `develop` el 04/12 (`599` tests en verde); la issue se cierra con la release `v1.0.0` |
+| **It. N** | It. N | Testing/JaCoCo global, CI, VP, Manual, Releases | Transversal | Todo el equipo (`@jorgeeprado`) | `v1.0.0` | [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69)–[#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72) | [#75](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/75), [#92](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/92), [#93](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/93), [#95](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/95), [#97](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/97), [#105](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/105) | 🟡 CI activo (`D-044`–`D-046`); UML Fase 1 y 2 en `develop`; diagramas por módulo #98–#104 (09/12–11/12); manual en la PR #105 |
+| **Ent. 2** | Ext. | Parte Testing (3 repositorios Maven + JUnit + JaCoCo ≥80% + PDFs) | `Testing-P1..P3` | 3 equipos (P1, P2, Eq. 3) | `v1.0.0` | [#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76)–[#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79) | — | 🟡 En curso (`01/12` – `15/12/2026`) |
 
 ---
 
-## 4. Documentos de Análisis y Modelado Visual Paradigm (`docs/diagramas/`)
-- **Diagramas versionados en `develop` (`#70`):**
-  - Módulo 7 (`CU-11`, `CU-16`, `CU-21` — casos de uso, análisis BCE, MVC y secuencia): [`docs/diagramas/modulo-analitica-estadisticas/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-analitica-estadisticas) (`PR #87`, `PR #94`).
-  - Módulo 4 (`CU-04` — casos de uso, MVC y secuencia): [`docs/diagramas/modulo-notificaciones-calidad/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-notificaciones-calidad) (`PR #88`).
-  - **Fase 1 Global (`12` diagramas en Visual Paradigm 18.1 `SESCAM.vpp`):** [`PR #95`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/95) (`docs/diagramas/00-casos-uso/` y `docs/diagramas/01-diseno/`, check `build` en verde, pendiente de *Approve*).
-  - **Fase 2 (`7` máquinas de estados + `16` diagramas del Módulo 3 en `SESCAM.vpp`):** [`docs/diagramas/02-estados/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/02-estados) y [`docs/diagramas/modulo-realizacion-informes-dicom/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-realizacion-informes-dicom).
-- **Entregas PDF y Evidencias Visuales:** Ver [Entregas y Evidencias](Entregas-y-Evidencias).
-- **Informes de pruebas y casos de prueba (S.04.01 / S.04.02):** Ver [Informes de pruebas](Informes-de-pruebas).
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/uml.svg" width="28" align="absmiddle" alt=""> 4. Análisis y modelado en Visual Paradigm (`docs/diagramas/`)
+
+| Bloque | Contenido | PR | Estado |
+| :--- | :--- | :---: | :--- |
+| **Fase 1 global** | Diagrama maestro de los 24 CU y 11 diagramas de diseño sobre los 174 tipos Java de `develop` ([`00-casos-uso/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/00-casos-uso), [`01-diseno/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/01-diseno)) | [#95](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/95) | ✅ En `develop` (04/12) |
+| **Fase 2** | 7 máquinas de estados ([`02-estados/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/02-estados)) y 16 diagramas del Módulo 3 ([`modulo-realizacion-informes-dicom/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-realizacion-informes-dicom)) | [#97](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/97) | ✅ En `develop` (04/12) |
+| **Módulo 7** | 12 `.puml` de `CU-11`, `CU-16` y `CU-21` ([carpeta](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-analitica-estadisticas)); falta importarlos en VP y exportar los PNG | [#87](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/87), [#94](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/94) | 🟡 PNG en [#103](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/103) |
+| **Módulo 4** | 3 `.puml` de `CU-04` ([carpeta](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-notificaciones-calidad)); faltan `CU-02` y `CU-24` | [#88](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/88) | 🟡 [#100](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/100) |
+| **Módulos 1, 2, 5 y 6** | Casos de uso, análisis, diseño y secuencia por CU | — | ⏳ [#98](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/98), [#99](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/99), [#101](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/101), [#102](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/102) (09/12) |
+| **Especificación de los 24 CU** | Plantillas de especificación, *Project Management* en VP y `.vpp` versionado | — | ⏳ [#104](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/104) (11/12) |
+
+Galería de los diagramas exportados: [Entregas y Evidencias](Entregas-y-Evidencias). Casos de prueba y cobertura: [Informes de pruebas](Informes-de-pruebas).
 
 ---
 
-## 5. Trazabilidad detallada del Módulo 4 (`modulo-notificaciones-calidad`)
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/enlace.svg" width="28" align="absmiddle" alt=""> 5. Trazabilidad detallada del Módulo 4 (`modulo-notificaciones-calidad`)
 
 Responsable: Marcos Díaz-Pavón Romero. Documento fuente: [`docs/trazabilidad-modulo4.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/trazabilidad-modulo4.md). El PR [#91](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/91) (`D-043`) está integrado en `develop` desde el 03/12/2026.
 

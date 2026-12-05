@@ -1,16 +1,16 @@
-# ⚙️ Plan de Gestión de la Configuración (SCMP)
+# <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/git.svg" width="34" align="absmiddle" alt=""> Plan de Gestión de la Configuración (SCMP)
 
 > **Estándar de referencia:** IEEE 828-2012 · **Metodología:** Proceso Unificado de Desarrollo (PUD) & Spec-Driven Development (SDD)  
 > **Grupo:** `3B2.02` · **Repositorio:** [`jorgeeprado/2026-ISO2-3B2.02`](https://github.com/jorgeeprado/2026-ISO2-3B2.02)
 
 ---
 
-## 1. Introducción, Propósito y Alcance
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/documento.svg" width="28" align="absmiddle" alt=""> 1. Introducción, Propósito y Alcance
 Este plan establece la guía para gestionar la configuración del **Sistema Integral de Gestión de Radiodiagnóstico e Imagen Médica del SESCAM**, garantizando la integridad del producto, la trazabilidad de requisitos y el control de cambios desde la fase de Inicio (**Iteración 0**) hasta la fase de Transición (**Iteración N**, entrega final del **15 de diciembre de 2026**).
 
 ---
 
-## 2. Elementos de Configuración Controlados (CI)
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/carpeta.svg" width="28" align="absmiddle" alt=""> 2. Elementos de Configuración Controlados (CI)
 Se someten a control de configuración y trazabilidad en GitHub:
 1. **Documentación y Gestión:** Actas de reuniones, matrices de requisitos/casos de uso, hojas de imputación de horas, modelos Visual Paradigm (`.vpp` / UML exportado) y Manual de Usuario.
 2. **Guardarraíles SDD para agentes de IA:** `README.md`, `CONTEXT.md`, `DECISIONS.md`, `PLAN.md` y plantillas `.github/ISSUE_TEMPLATE/`.
@@ -18,17 +18,17 @@ Se someten a control de configuración y trazabilidad en GitHub:
 
 ---
 
-## 3. Organización, Autoridades y Responsabilidades
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/equipo.svg" width="28" align="absmiddle" alt=""> 3. Organización, Autoridades y Responsabilidades
 - **Equipo de proyecto (7 integrantes + 1 profesora colaboradora):** Véase el detalle completo en [Equipo y roles](Equipo-y-roles).
 - **Autoridad de Gestión de Configuración (CM Authority):** Jorge Prado Novillo (`@jorgeeprado`), responsable de supervisar el repositorio, políticas de ramas, milestones, etiquetas, auditorías de calidad y liberaciones finales.
 - **Control de cambios y revisión (*Man-in-the-loop*):**
   - Todo cambio funcional parte de una Issue trazada a un Caso de Uso / Iteración con estimación con y sin IA.
   - Desde la **PR #92 (`03/12/2026`, `D-044`)**, la verificación automática se ejecuta mediante **GitHub Actions** ([`.github/workflows/maven.yml`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/.github/workflows/maven.yml), workflow *Build con Maven*, Java 17, `mvn -B verify`) en cada `push` y `Pull Request` hacia `develop` y `main`. *(El periodo sin CI del `05/10/2026` al `03/12/2026` queda registrado como desviación en `D-044`.)*
-  - El repositorio protege `develop` y `main` mediante el Ruleset `Proteger main y develop`: ninguna rama se fusiona sin el check `build` en verde ni sin **1 aprobación (`Review > Approve`) de un integrante distinto del autor** (`D-046`), cumplimentando [`.github/pull_request_template.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/.github/pull_request_template.md) (resumen, `Closes #N`, qué hizo la IA y qué revisaron los humanos).
+  - El repositorio protege `develop` y `main` mediante el Ruleset `Proteger main y develop`: ninguna rama se fusiona sin el check `build` en verde ni sin **1 aprobación (`Review > Approve`) de un integrante distinto del autor** (`D-046`); un *push* nuevo anula las aprobaciones anteriores (*Dismiss stale approvals*) y no hay *bypass*, cumplimentando [`.github/pull_request_template.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/.github/pull_request_template.md) (resumen, `Closes #N`, qué hizo la IA y qué revisaron los humanos).
 
 ---
 
-## 4. Estrategia de Control de Versiones (Git Flow) y SemVer
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/git.svg" width="28" align="absmiddle" alt=""> 4. Estrategia de Control de Versiones (Git Flow) y SemVer
 
 ### 4.1. Política de Ramas
 - **`main`:** Aloja únicamente versiones estables y liberaciones consolidadas (`v0.1.0`..`v1.0.0`). **Prohibidos los commits directos.**
@@ -43,15 +43,15 @@ Alineado con [`PLAN.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/de
 - **`v0.2.0` (planificada 04/11/2026 — no publicada en GitHub, desviación `D-045`):** Hito 1 planificado — Oleada 1 (`CU-17`, `CU-18`, `CU-12`, `CU-14`). Consolidada en `v0.4.0` (salvo `CU-17`).
 - **`v0.3.0` (planificada 13/11/2026 — no publicada en GitHub, desviación `D-045`):** Hito 2 planificado — Oleada 2 / Entrega Bloque 1 (`CU-06`, `CU-07`, `CU-15`, `CU-13`, `CU-01`, `CU-08`). Consolidada en `v0.4.0` (salvo `CU-01`).
 - **`v0.4.0` (30/11/2026 — Primera Release real liberada en `main`):** Hito 3 — Oleada 3 (`CU-22`, `CU-10`, `CU-19`, `CU-02`, `CU-09`, `CU-03`) más hitos anteriores acumulados. Consolidada mediante rama `release/v0.4.0` → PR [#82](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/82) hacia `main`, publicación del tag y **[Release `v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0)** y apertura del ciclo `0.5.0-SNAPSHOT` en `develop` (PR [#83](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/83)).
-- **`v0.5.0` (en preparación en `develop` — ciclo `0.5.0-SNAPSHOT`):** Integración completa de Oleada 4 (`CU-04`, `CU-20`, `CU-21`), cierre Módulo 3 (`D-038`), CI GitHub Actions + JaCoCo en todos los módulos (`PR #92`) y cierre pendiente de `CU-17` y `CU-01`.
-- **`v1.0.0` (15/12/2026 — Hito Final planificado):** Oleada 4 + Iteración N (integración E2E PR `#84`, cobertura ≥ 80%, diagramas `.puml`/Visual Paradigm `.vpp`, actas, Manual de Usuario y liberación final en `main`).
+- **Ciclo `0.5.0-SNAPSHOT` en `develop` (sin release propia):** Oleada 4 completa (`CU-04`, `CU-20`, `CU-21`…), cierre del Módulo 3 (`D-038`), CI y JaCoCo en todos los módulos (`PR #92`), `CU-17` alineado (`PR #96`, `D-047`–`D-050`), integración E2E y Portal Web (`PR #84`, `D-051`) y UML Fase 1 y 2 (`PR #95`, `PR #97`). Pendiente: `CU-01` (#106). Según el plan de [#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72), este ciclo se libera como `v1.0.0`.
+- **`v1.0.0` (rama `release/v1.0.0` el 13/12, entrega el 15/12/2026):** Oleada 4 + Iteración N (E2E, cobertura ≥ 80 %, diagramas `.puml`/`.vpp`, actas, manual de usuario, horas reales) con versión Maven `1.0.0`, PR a `main`, tag y GitHub Release ([#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72)).
 
 ---
 
-## 5. Auditorías de Configuración y Mantenimiento
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/diagnostico.svg" width="28" align="absmiddle" alt=""> 5. Auditorías de Configuración y Mantenimiento
 Antes de cada liberación y de la entrega final en `main` se audita:
 1. Coherencia entre módulos Maven (`pom.xml`), `modulo-common-interfaces` y ausencia de dependencias cruzadas entre módulos de `backend/` (`RNF-09`).
-2. Cumplimiento de pruebas unitarias/integración y umbral **JaCoCo ≥ 80%** (`RNF-10`), activo desde `PR #92` en **todos los módulos con lógica de negocio** (`backend/modulo-1..7` y `frontend`) con `560/560` tests en verde mediante CI (`Build con Maven`), generando únicamente informe informativo en `modulo-common-interfaces` (`D-044`). Véase [Informes de pruebas](Informes-de-pruebas).
+2. Cumplimiento de pruebas unitarias/integración y umbral **JaCoCo ≥ 80%** (`RNF-10`), activo desde `PR #92` en **todos los módulos con lógica de negocio** (`backend/modulo-1..7` y `frontend`) con `599` tests en verde mediante CI (05/12/2026) (`Build con Maven`), generando únicamente informe informativo en `modulo-common-interfaces` (`D-044`). Véase [Informes de pruebas](Informes-de-pruebas).
 3. Trazabilidad completa: **Acta de reunión → Issue (con etiquetas, milestone y estimación IA/no-IA) → Rama `feature/` → Commits (`#ID`) → CI en verde + Pull Request con plantilla IA y `Approve` → [Tablero Kanban y Roadmap](Tablero-Kanban-y-Roadmap) → Wiki actualizada**.
 4. Este plan se revisa al cierre de cada fase PUD y cualquier desviación queda registrada en [`DECISIONS.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DECISIONS.md), en [`DIAGNOSTICO_SESCAM.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DIAGNOSTICO_SESCAM.md) y en las [Actas de reuniones](Actas-de-reuniones).
 

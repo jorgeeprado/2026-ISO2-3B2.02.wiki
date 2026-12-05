@@ -1,47 +1,64 @@
-# 📊 Informes de Pruebas, Diseño de Casos y Cobertura (Surefire & JaCoCo)
+# <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/tests.svg" width="34" align="absmiddle" alt=""> Informes de pruebas, diseño de casos y cobertura (Surefire y JaCoCo)
 
-> **Prácticas de referencia:** S.02.07 (Integración Continua con Maven) · S.04.01 (Diseño de pruebas JUnit & CI) · S.04.02 (Informes Maven Surefire y JaCoCo)  
-> **Grupo:** `3B2.02` · **Última verificación medida:** `03/12/2026` sobre `develop` (`mvn -B verify`, Java 17 LTS en CI y verificación local)  
-> **Workflow CI oficial:** [`.github/workflows/maven.yml` (*Build con Maven*)](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/.github/workflows/maven.yml) · **Entrega rotativa 2:** [Parte Testing](Parte-Testing)
+> **Prácticas de referencia:** S.02.07 (integración continua con Maven) · S.04.01 (diseño de pruebas JUnit y CI) · S.04.02 (informes Surefire y JaCoCo)
+> **Última medición:** 05/12/2026 sobre `develop` (`61e4bae`, tras fusionar las PR #84, #95, #96 y #97) con `mvn -B clean verify`, Java 17
+> **Workflow de CI:** [`.github/workflows/maven.yml` (*Build con Maven*)](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/.github/workflows/maven.yml) · **Entrega 2:** [Parte Testing](Parte-Testing)
 
----
+<table>
+<tr>
+<td align="center" width="25%"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/tests.svg" width="40" alt=""><br><b>599</b><br><sub>tests en verde, 0 fallos</sub></td>
+<td align="center" width="25%"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/cobertura.svg" width="40" alt=""><br><b>91,08 %</b><br><sub>instrucciones cubiertas</sub></td>
+<td align="center" width="25%"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/codigo.svg" width="40" alt=""><br><b>77,01 %</b><br><sub>ramas cubiertas</sub></td>
+<td align="center" width="25%"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/ci.svg" width="40" alt=""><br><b>8 / 8</b><br><sub>módulos sobre el umbral del 80 %</sub></td>
+</tr>
+</table>
 
-## 1. Integración Continua y Cómo Generar / Consultar los Informes (S.04.02)
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/ci.svg" width="28" align="absmiddle" alt=""> 1. Integración continua y cómo consultar los informes
 
-Desde la **PR #92 (`03/12/2026`, `D-044`)**, cada `push` y cada `Pull Request` hacia `develop` y `main` ejecuta automáticamente en GitHub Actions (`ubuntu-latest`, **Java 17 Temurin**):
+Desde la **PR #92 (03/12/2026, `D-044`)**, cada `push` y cada Pull Request hacia `develop` y `main` ejecuta en GitHub Actions (`ubuntu-latest`, **Java 17 Temurin**):
 
 ```bash
 mvn -B verify
 ```
 
-Los informes locales generados tras la ejecución se ubican por submódulo en:
-- **Informes de ejecución Surefire (JUnit 5):** `<módulo>/target/surefire-reports/*.txt` y `TEST-*.xml`
-- **Informes HTML y CSV de cobertura JaCoCo (`0.8.12`):** `<módulo>/target/site/jacoco/index.html` y `<módulo>/target/site/jacoco/jacoco.csv`
-- **En GitHub Actions:** pestaña [**Actions → Build con Maven**](https://github.com/jorgeeprado/2026-ISO2-3B2.02/actions/workflows/maven.yml) (check obligatorio **`build`** exigido por el Ruleset de `develop` y `main`).
+En local, para medir desde cero (sin clases de compilaciones anteriores en `target/`):
 
----
+```bash
+mvn -B clean verify
+```
 
-## 2. Resumen Real de Ejecución Surefire y Cobertura JaCoCo por Módulo (`560 / 560` Tests en Verde)
+Dónde quedan los informes:
+- **Surefire (JUnit 5):** `<módulo>/target/surefire-reports/*.txt` y `TEST-*.xml`.
+- **JaCoCo 0.8.12:** `<módulo>/target/site/jacoco/index.html` y `jacoco.csv`.
+- **GitHub Actions:** [Actions → Build con Maven](https://github.com/jorgeeprado/2026-ISO2-3B2.02/actions/workflows/maven.yml). Es el check obligatorio **`build`** del Ruleset de `develop` y `main`.
 
-Resultados medidos directamente de los informes `Surefire` y `target/site/jacoco/jacoco.csv` sobre la rama `develop` (`03/12/2026`, `0` fallos, `0` errores, `0` pruebas saltadas):
+> [!IMPORTANT]
+> Mide siempre con `clean`. Sin él, Surefire puede ejecutar tests ya borrados del código que siguen compilados en `target/`: el 04/12 un build sin `clean` dio 607 tests porque seguía ejecutando un test antiguo del catálogo (`CatalogoServiceImplTest`). La cifra real es **599**.
 
-| Módulo Maven | Tests (`Surefire`) | Fallos / Saltados | Cobertura Instrucciones (`JaCoCo`) | Cobertura Ramas (`Branch`) | Líneas Cubiertas | Métodos Cubiertos | Umbral `pom.xml` (`≥ 80%`) |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| `modulo-common-interfaces` | `3` | `0 / 0` | `7,49 %` (`165 / 2.204`) | `0,00 %` (`0 / 80`) | `51 / 615` | `16 / 347` | Solo informe *(DTOs/interfaces sin lógica)* |
-| `backend/modulo-citas-agendas` | `150` | `0 / 0` | **`85,20 %`** (`3.120 / 3.662`) | `84,13 %` (`265 / 315`) | `647 / 772` | `181 / 215` | ✅ Activo (`test`, ≥ 80 %) |
-| `backend/modulo-prescripcion-seguimiento` | `26` | `0 / 0` | **`98,73 %`** (`700 / 709`) | `79,17 %` (`57 / 72`) | `171 / 173` | `51 / 51` | ✅ Activo (`test`, ≥ 80 %) |
-| `backend/modulo-realizacion-informes-dicom` | `68` | `0 / 0` | **`92,96 %`** (`2.232 / 2.401`) | `81,21 %` (`268 / 330`) | `528 / 571` | `131 / 142` | ✅ Activo (`test`, ≥ 80 %) |
-| `backend/modulo-notificaciones-calidad` | `138` | `0 / 0` | **`97,70 %`** (`2.039 / 2.087`) | `89,32 %` (`184 / 206`) | `478 / 487` | `128 / 130` | ✅ Activo (`test`, ≥ 80 %) |
-| `backend/modulo-usuarios-seguridad` | `126` | `0 / 0` | **`86,69 %`** (`5.028 / 5.800`) | `68,29 %` (`588 / 861`) | `1.096 / 1.257` | `216 / 242` | ✅ Activo (`test`, ≥ 80 %) |
-| `backend/modulo-catalogo-configuracion` | `8` | `0 / 0` | **`100,00 %`** (`65 / 65`) | `100,00 %` (`8 / 8`) | `15 / 15` | `6 / 6` | ✅ Activo (`verify`, ≥ 80 %) |
-| `backend/modulo-analitica-estadisticas` | `30` | `0 / 0` | **`97,13 %`** (`1.488 / 1.532`) | `81,90 %` (`95 / 116`) | `344 / 351` | `68 / 68` | ✅ Activo (`verify`, ≥ 80 %) |
-| `frontend` | `11` | `0 / 0` | **`98,15 %`** (`266 / 271`) | `78,95 %` (`15 / 19`) | `52 / 53` | `30 / 30` | ✅ Activo (`verify`, ≥ 80 %) |
-| **TOTAL MÓDULOS CON LÓGICA (8 módulos)** | **`557`** | **`0 / 0`** | **`90,39 %`** (`14.938 / 16.527`) | **`76,80 %`** (`1.480 / 1.927`) | **`3.331 / 3.679`** | **`811 / 884`** | ✅ **Todos ≥ 80 %** |
-| **TOTAL GLOBAL REACTOR (11 artefactos)** | **`560`** | **`0 / 0`** | **Cobertura global verificada** | — | — | — | ✅ **`BUILD SUCCESS`** (`49,7 s` CI) |
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/cobertura.svg" width="28" align="absmiddle" alt=""> 2. Resultados por módulo (599 tests en verde)
 
----
+Medido en los informes de Surefire y en `target/site/jacoco/jacoco.csv` de cada módulo (0 fallos, 0 errores, 0 omitidos):
 
-## 3. Estrategia de Diseño de Casos de Prueba y Técnicas Aplicadas
+| Módulo Maven | Tests | Instrucciones (JaCoCo) | Ramas | Líneas | Métodos | Umbral ≥ 80 % |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| `modulo-common-interfaces` | 3 | 7,49 % (165 / 2.204) | 0,00 % (0 / 80) | 51 / 615 | 16 / 347 | Solo informe *(DTO e interfaces sin lógica)* |
+| `backend/modulo-citas-agendas` (M1) | 150 | **85,20 %** (3.120 / 3.662) | 84,13 % (265 / 315) | 647 / 772 | 181 / 215 | ✅ |
+| `backend/modulo-prescripcion-seguimiento` (M2) | 26 | **98,73 %** (700 / 709) | 79,17 % (57 / 72) | 171 / 173 | 51 / 51 | ✅ |
+| `backend/modulo-realizacion-informes-dicom` (M3) | 68 | **92,96 %** (2.232 / 2.401) | 81,21 % (268 / 330) | 528 / 571 | 131 / 142 | ✅ |
+| `backend/modulo-notificaciones-calidad` (M4) | 139 | **97,71 %** (2.050 / 2.098) | 89,32 % (184 / 206) | 481 / 490 | 129 / 131 | ✅ |
+| `backend/modulo-usuarios-seguridad` (M5) | 126 | **86,69 %** (5.028 / 5.800) | 68,29 % (588 / 861) | 1.096 / 1.257 | 216 / 242 | ✅ |
+| `backend/modulo-catalogo-configuracion` (M6) | 39 | **100,00 %** (391 / 391) | 100,00 % (34 / 34) | 73 / 73 | 26 / 26 | ✅ |
+| `backend/modulo-analitica-estadisticas` (M7) | 30 | **97,13 %** (1.488 / 1.532) | 81,90 % (95 / 116) | 344 / 351 | 68 / 68 | ✅ |
+| `frontend` | 15 | **96,15 %** (1.974 / 2.053) | 75,28 % (67 / 89) | 364 / 374 | 130 / 135 | ✅ |
+| `integracion-e2e` | 3 | — | — | — | — | Sin JaCoCo *(suite E2E)* |
+| **Total de los 8 módulos con lógica** | **593** | **91,08 %** (16.983 / 18.646) | **77,01 %** (1.558 / 2.023) | **3.704 / 4.061** | **932 / 1.010** | ✅ **8 de 8** |
+| **Total del reactor (12 artefactos)** | **599** | — | — | — | — | ✅ `BUILD SUCCESS` (37,7 s en local) |
+
+**Cambios desde la medición del 03/12 (560 tests):** `CU-17` reescrito en el Módulo 6 (de 8 a 39 tests, [PR #96](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/96)), integración E2E y Portal Web (+4 en `frontend` y 3 en `integracion-e2e`, [PR #84](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84)) y una prueba más en el Módulo 4.
+
+**Lectura de las ramas:** el umbral del `pom.xml` se aplica a instrucciones. Tres módulos están por debajo del 80 % en ramas: M2 (79,17 %), M5 (68,29 %) y `frontend` (75,28 %). Es el siguiente margen de mejora de [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69).
+
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/requisitos.svg" width="28" align="absmiddle" alt=""> 3. Estrategia de Diseño de Casos de Prueba y Técnicas Aplicadas
 
 ### 3.1. Criterio de Estrategia de Combinación
 Dado que combinar de forma cartesiana (*All-Combinations*) todos los parámetros clínicos, roles, prioridades, contraindicaciones y estados provocaría explosión combinatoria sin aportar cobertura útil adicional, el proyecto aplica dos criterios complementarios:
@@ -67,13 +84,14 @@ Dado que combinar de forma cartesiana (*All-Combinations*) todos los parámetros
 
 ---
 
-## 4. Trazabilidad y Brechas Restantes de Testing
-- **Código y CI en `develop`:** Todos los módulos ejecutan Surefire + JaCoCo en cada PR mediante `.github/workflows/maven.yml` (`560/560` tests en verde).
-- **Pendiente para cerrar `v0.5.0` / `v1.0.0`:**
-  - Añadir controlador MVC y suite de cobertura unitaria/integración (`≥ 80 %`) específica de **`CU-01`** y alinear **`CU-17`** (`ICatalogoConfiguracionService` + `persistencia`/`presentacion`), a cargo de `@pedrodlafuente` y `@PabloSanchezOr`.
-  - Añadir tests de **`SescamClientViewTest`** y ampliar las suites explícitas `*CalidadIso25010Test.java` en los módulos que todavía no cuentan con clase dedicada (Módulos 1, 2, 5, 6 y `frontend`).
-  - Integrar JaCoCo y validar los tests E2E de `integracion-e2e` en la actualización de la PR `#84`.
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/backlog.svg" width="28" align="absmiddle" alt=""> 4. Brechas pendientes de testing
 
----
+| Brecha | Dónde | Issue | Responsable | Fecha |
+| :--- | :--- | :---: | :--- | :---: |
+| `CU-01` sin controlador ni tests propios, y `listarCitasPorSolicitud` recibe el id del paciente | `modulo-citas-agendas` | [#106](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/106) | Pedro y Pablo | 08/12 |
+| Suites `*CalidadIso25010Test` en M1, M2, M5 y M6, y `SescamClientViewTest` | Varios módulos y `frontend` | [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69) | Jorge y responsables de módulo | 11/12 |
+| Ramas por debajo del 80 % en M2, M5 y `frontend` | Esos tres módulos | [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69) | Responsables de módulo | 11/12 |
+| JaCoCo en `integracion-e2e` (opcional) | `integracion-e2e` | [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69) | Jorge | 11/12 |
+| Un estudio DICOM no válido devolvía 500 en el portal: corregido a 400, con un test E2E HTTP y otro unitario (601 tests) | M3 y `integracion-e2e` | [PR #107](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/107) | Jorge | En revisión |
 
-[⬅️ Volver al Índice Principal (Home)](Home) · [🧪 Ver Parte Testing (Entrega 2)](Parte-Testing)
+Ya cerradas desde el 03/12: alineación de `CU-17` con `ICatalogoConfiguracionService` ([PR #96](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/96)) y suite E2E dentro del CI ([PR #84](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84)).

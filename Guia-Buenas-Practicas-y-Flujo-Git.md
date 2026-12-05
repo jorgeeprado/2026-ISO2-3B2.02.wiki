@@ -1,44 +1,48 @@
-# 📘 Guía de Buenas Prácticas de Ingeniería y Flujo Git (SDD)
+# <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/guia.svg" width="34" align="absmiddle" alt=""> Guía de buenas prácticas y flujo Git (SDD)
 
-Directrices prácticas consensuadas por el equipo **3B2.02** para mantener la calidad arquitectónica, la trazabilidad en GitHub y el ritmo de trabajo hacia la entrega final del **15 de diciembre de 2026**.
+Directrices del equipo **3B2.02** para mantener la arquitectura, la trazabilidad en GitHub y el ritmo hasta la entrega del **15 de diciembre de 2026**. Actualizada el 05/12/2026 con el CI, el Ruleset y la plantilla de PR en vigor desde el 03/12 (`D-044`, `D-046`).
 
----
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/arquitectura.svg" width="28" align="absmiddle" alt=""> 1. Regla de oro: `modulo-common-interfaces` (`RNF-09`)
 
-## 1. Persistencia Desacoplada (Repositorios en Memoria y Adaptadores JPA)
-- La capa de persistencia sigue el patrón DAO/Repositorio mediante interfaces internas (`I...Repository`) y adaptadores en memoria (`ConcurrentHashMap` / `HashMap`) que permiten compilar en segundos y ejecutar pruebas unitarias deterministas y aisladas sin dependencias de infraestructura externa.
-- En los módulos que exponen persistencia JPA (como `modulo-notificaciones-calidad`, Decisión `D-010`), se mantiene el contrato abstracto `INotificacionRepository` y H2 en ámbito de test, preservando el desacoplamiento del dominio.
+- Ningún módulo de `backend/` ni el `frontend` importa clases concretas de otro módulo de negocio.
+- Toda comunicación entre módulos pasa por interfaces, DTO, enumerados y puertos de `modulo-common-interfaces`.
+- Así cada módulo se desarrolla en paralelo y se prueba aislado con **Mockito** (`RNF-10`). Solo `integracion-e2e/` conoce todas las implementaciones, porque es la raíz de composición (`D-051`).
 
----
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/git.svg" width="28" align="absmiddle" alt=""> 2. Flujo de una Pull Request, paso a paso
 
-## 2. Trazabilidad Estricta en GitHub (Git Flow + Peer Review)
-- Toda funcionalidad nace de un **Issue** asignado, etiquetado (módulo, prioridad, tipo y fase PUD) y vinculado a su **Milestone SemVer**.
-- El flujo obligatorio es:
-  1. Partir siempre de `develop` actualizada (`git pull origin develop`).
-  2. Crear rama `feature/CUXX-descripcion-corta`.
-  3. Referenciar el Issue en los mensajes de commit (`#ID`).
-  4. Abrir **Pull Request hacia `develop`** verificando `mvn test` en verde.
-  5. Solicitar **Code Review** de un compañero distinto al autor antes del merge.
+```mermaid
+flowchart LR
+    A["Issue con etiquetas,<br/>hito, prioridad y fechas"] --> B["Rama desde develop<br/>feature/ · fix/ · docs/"]
+    B --> C["Commits con #N"]
+    C --> D["mvn -B verify<br/>en local"]
+    D --> E["PR a develop<br/>con la plantilla"]
+    E --> F["CI build en verde"]
+    F --> G["Approve de otra persona"]
+    G --> H["Merge y tarjeta en Done"]
+```
 
----
+1. Parte de `develop` actualizada: `git pull origin develop`.
+2. Crea la rama con el prefijo que toque: `feature/CUXX-descripcion`, `fix/…`, `docs/…` o `chore/…`.
+3. Referencia la issue en cada commit (`#N`).
+4. Antes de subir, ejecuta **`mvn -B verify`** en local: debe pasar con los 599 tests y los umbrales de JaCoCo.
+5. Abre la **PR hacia `develop`** rellenando [`.github/pull_request_template.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/.github/pull_request_template.md): resumen, `Closes #N` o `Ref #N`, **qué hizo la IA** y **qué revisaron los humanos**.
+6. Espera al check **`build`** (GitHub Actions) en verde.
+7. Pide la revisión a un compañero según la [matriz de revisión](Equipo-y-roles). Sin **1 aprobación de otra persona** la PR no se puede fusionar, tampoco las del coordinador. Un *push* nuevo anula las aprobaciones anteriores.
+8. Al fusionar, comprueba que la tarjeta del [tablero](Tablero-Kanban-y-Roadmap) queda en *Done* (con `Ref #N`, muévela a mano cuando acabe el trabajo).
 
-## 3. Regla de Oro Arquitectónica: `modulo-common-interfaces` (`RNF-09`)
-- Ningún módulo de negocio dentro de `backend/` ni la capa `frontend` pueden importar clases concretas de otro módulo de negocio.
-- Toda comunicación intermodular se realiza exclusivamente a través de interfaces, DTOs, Enums y Puertos definidos en `modulo-common-interfaces`.
-- Esto permite desarrollar en paralelo y validar cada módulo de forma aislada con **Mockito** (`RNF-10`).
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/codigo.svg" width="28" align="absmiddle" alt=""> 3. Persistencia desacoplada
 
----
+- La persistencia sigue el patrón repositorio: interfaces internas (`I…Repository`) y adaptadores en memoria (`ConcurrentHashMap`) para compilar en segundos y tener pruebas deterministas sin infraestructura.
+- Donde hay JPA (Módulo 4, `D-010`) se mantiene el contrato abstracto e H2 solo en test.
 
-## 4. Modelado en Visual Paradigm 18.0
-- Para evitar conflictos binarios en el archivo `.vpp`, se centraliza la integración del modelo maestro en coordinación con el responsable SCMP (`#70`).
-- Cada integrante debe mantener actualizados los diagramas de casos de uso, secuencia y clases de su módulo, cumplimentando obligatoriamente los campos de la pestaña **Project Management** (Fase, Iteración, Autor, Disciplina RADIT) y exportando los diagramas para documentarlos en la Wiki.
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/uml.svg" width="28" align="absmiddle" alt=""> 4. Modelado en Visual Paradigm 18.1
 
----
+- El modelo maestro es `SESCAM.vpp`, compartido por Teamwork. Para evitar conflictos en el binario: `Team > Update` antes de empezar y `Team > Commit` al terminar cada bloque de trabajo.
+- Cada integrante modela sus casos de uso: diagrama de casos de uso, clases de análisis (BCE), clases de diseño (MVC) y secuencia. Rellena la pestaña **Project Management** (fase, iteración, autor y disciplina RADIT).
+- Exporta cada diagrama en `.puml` y `.png` a `docs/diagramas/<módulo>/` y súbelo con una PR. Plazo de los diagramas por módulo: **09/12** ([#98](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/98)–[#103](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/103)).
 
-## 5. Control de Calidad y Entregables Finales (15/12/2026)
-- **Cobertura mínima (RNF-10):** Todos los submódulos de negocio deben superar el **80% de cobertura** verificado con `jacoco-maven-plugin` (`0.8.12`).
-- **Compilación oficial (D-003):** Java **17 LTS** y Apache Maven **3.8+**.
-- **Cierre en `main`:** La entrega final requiere integrar `develop` mediante rama `release/v1.0.0` y Pull Request aprobada hacia `main`, dejando actualizados el Manual de Usuario, la imputación de horas reales y la autoevaluación individual de los 7 miembros.
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/release.svg" width="28" align="absmiddle" alt=""> 5. Calidad y entregables finales
 
----
-
-[⬅️ Volver al Índice Principal (Home)](Home)
+- **Cobertura mínima (`RNF-10`):** ≥ 80 % de instrucciones con `jacoco-maven-plugin` 0.8.12 en los 8 módulos con lógica (hoy todos lo cumplen, véase [Informes de pruebas](Informes-de-pruebas)).
+- **Compilación oficial (`D-003`):** Java **17 LTS** y Maven **3.8+**.
+- **Cierre en `main` (13/12):** rama `release/v1.0.0`, versiones Maven a `1.0.0`, PR aprobada hacia `main`, tag y GitHub Release ([#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72)). Antes deben estar el manual de usuario, la imputación de horas reales y la autoevaluación de los 7 integrantes ([#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71)).

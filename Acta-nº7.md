@@ -63,4 +63,17 @@ En esta reunión de coordinación se revisó el estado completo del repositorio 
 
 ---
 
+## Anexo — Acuerdos registrados el 01/12/2026
+
+Acuerdos que el Coordinador dejó registrados el `01/12/2026`, después de esta reunión y antes del [Acta nº 8](Acta-nº8). No fueron una reunión con asistentes: se adjuntan aquí para conservar su trazabilidad.
+
+1. **Liberación `v0.4.0`:** validada la integración de **CU-09** (PR #80, `D-034`) y **CU-03** (PR #81, `D-035`) en `develop` y `main`: release [`v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0) (PR #82, `97ea2ca`) y apertura de `0.5.0-SNAPSHOT` en `develop` (PR #83), con 427 tests en verde.
+2. **`D-036` (Gobierno SCMP):** Jorge Prado Novillo queda como Coordinador para Git Flow, aprobación de Pull Requests, releases SemVer y validación de actas.
+3. **`D-037` (Prompt Maestro SDD):** prompt común del equipo para los agentes de IA (MVC en 3 capas, JaCoCo ≥ 80 %, suites `*CalidadIso25010Test`, diagramas `.puml` y actualización de `PLAN.md` y `DECISIONS.md`).
+4. **Cierres asignados y su estado a 05/12/2026:** Módulo 3 con HCE resiliente (✅ PR #86), `CU-17` (✅ PR #96), `CU-04` (✅ PR #88), `CU-20` (✅ PR #74), `CU-07` (✅ PR #59), CI y JaCoCo en todos los módulos (✅ PR #92), integración E2E (✅ PR #84), `CU-01` (⏳ [#106](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/106)) y suites ISO 25010 restantes (⏳ [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69)).
+
+Versión en el repositorio: [`docs/actas/Acta-07-2026-11-30.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/docs/manual-usuario-y-diagnostico/docs/actas/Acta-07-2026-11-30.md) *(en revisión en la [PR #105](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/105))*.
+
+---
+
 [⬅️ Volver al Índice de Actas](Actas-de-reuniones)

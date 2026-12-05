@@ -1,4 +1,4 @@
-# 📅 Planificación y Ejecución del Proyecto (PUD)
+# <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/calendario.svg" width="34" align="absmiddle" alt=""> Planificación y ejecución del proyecto (PUD)
 
 > **Documento fuente:** [`PLAN.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/PLAN.md) · **Grupo:** `3B2.02`  
 > **Directriz Metodológica:** `1 Requisito Funcional = 1 Caso de Uso = 1 Iteración`  
@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Parámetros Económicos y Comparativa IA vs. Desarrollo Tradicional
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/cobertura.svg" width="28" align="absmiddle" alt=""> 1. Parámetros Económicos y Comparativa IA vs. Desarrollo Tradicional
 
 - **Jornada laboral humana:** 40 horas/semana por consultor junior (`25 €/hora`).
 - **Coste fijo Iteración 0 (Inicio):** 1.000,00 €.
@@ -27,19 +27,19 @@
 
 ---
 
-## 2. Calendario de Liberaciones (Releases SemVer y Milestones GitHub)
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/release.svg" width="28" align="absmiddle" alt=""> 2. Calendario de Liberaciones (Releases SemVer y Milestones GitHub)
 
-| Milestone / Release | Fecha Objetivo | Alcance Funcional | Estado a 04/12/2026 |
+| Milestone / Release | Fecha Objetivo | Alcance Funcional | Estado a 05/12/2026 |
 | :--- | :---: | :--- | :--- |
 | **[v0.1.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/1) · Hito 0 (Inicio)** | 28/10/2026 *(plan.)* | Esqueleto multimódulo Maven, contratos compartidos, DTOs y guardarraíles SDD (`It. 0`). | ✅ **Cerrado (`1/1`)** — No publicada como release en GitHub (`D-045`); consolidada en `v0.4.0`. |
-| **[v0.2.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/2) · Hito 1 (Oleada 1)** | 04/11/2026 *(plan.)* | `CU-17` (Catálogo), `CU-18` (RBAC), `CU-12` (Pacientes) y `CU-14` (Agendas diarias). | ✅ **`4/4` cerradas** — No publicada como release (`D-045`); `CU-17` (`#6`) integrada en `develop` vía [PR #96](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/96). |
-| **[v0.3.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/3) · Hito 2 (Oleada 2 - Bloque 1)** | 13/11/2026 *(plan.)* | `CU-06`, `CU-07` (Prescripción), `CU-15` (Listas espera), `CU-13` (Citación), `CU-01` y `CU-08`. | ✅ `8/8` cerradas — No publicada como release (`D-045`); consolidada en `v0.4.0` (`CU-01` en cierre adicional). |
+| **[v0.2.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/2) · Hito 1 (Oleada 1)** | 04/11/2026 *(plan.)* | `CU-17` (Catálogo), `CU-18` (RBAC), `CU-12` (Pacientes) y `CU-14` (Agendas diarias). | ✅ **Hito cerrado (`4/4`)** el 05/12 — No publicada como release (`D-045`); `CU-17` (`#6`) integrada en `develop` vía [PR #96](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/96) el 03/12. |
+| **[v0.3.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/3) · Hito 2 (Oleada 2 - Bloque 1)** | 13/11/2026 *(plan.)* | `CU-06`, `CU-07` (Prescripción), `CU-15` (Listas espera), `CU-13` (Citación), `CU-01` y `CU-08`. | ✅ **Hito cerrado (`8/8`)** el 05/12 — No publicada como release (`D-045`); consolidada en `v0.4.0`. El cierre funcional de `CU-01` sigue en [#106](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/106). |
 | **[v0.4.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/4) · Hito 3 (Oleada 3)** | 27/11/2026 *(30/11)* | `CU-22`, `CU-10` (Realización), `CU-19` (Auditoría), `CU-02` (Notificaciones), `CU-09` (Informes/DICOM) y `CU-03` (Historial). | ✅ **Primera Release real liberada en `main`** — **[Release `v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0)** (PR #80, #81, #82). |
-| **[v1.0.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/5) · Hito Final (Oleada 4 + It. N + Ent. 2)** | 15/12/2026 | `CU-23`, `CU-24`, `CU-05`, `CU-04`, `CU-20`, `CU-11`, `CU-16`, `CU-21` + Iteración N (#68–#72) + Entrega 2 (#76–#79). | 🟡 `8/17` cerradas (`develop` en `0.5.0-SNAPSHOT` con `560/560` tests CI, `CU-04` #88, `CU-20` #74 y `CU-21` #87 integrados) — Ver [Tablero Kanban y Roadmap](Tablero-Kanban-y-Roadmap). |
+| **[v1.0.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/5) · Hito Final (Oleada 4 + It. N + Ent. 2)** | 15/12/2026 | `CU-23`, `CU-24`, `CU-05`, `CU-04`, `CU-20`, `CU-11`, `CU-16`, `CU-21` + Iteración N (#68–#72) + Entrega 2 (#76–#79). | 🟡 **`8/25` cerradas**: toda la Oleada 4 integrada. Abiertas: Iteración N (#68–#72), Entrega 2 (#76–#79), diagramas por módulo (#98–#104) y `CU-01` (#106). `develop` en `0.5.0-SNAPSHOT` con `599` tests y E2E integrada (PR #84). Release prevista el 13/12 — Ver [Tablero Kanban y Roadmap](Tablero-Kanban-y-Roadmap). |
 
 ---
 
-## 3. Desglose de Iteraciones por Oleadas
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/roadmap.svg" width="28" align="absmiddle" alt=""> 3. Desglose de Iteraciones por Oleadas
 
 ### Oleada 1 — Configuración, Usuarios y Catálogo (v0.2.0)
 - **It. 1 (`CU-17`):** Configurar catálogo de pruebas y salas (`modulo-catalogo-configuracion`, Pedro / Pablo)
@@ -74,7 +74,7 @@
 - **It. 24 (`CU-21`):** Generar estadísticas globales y cuadros de mando (`modulo-analitica-estadisticas`, Javier)
 
 ### Cierre del Proyecto — Fase de Transición (v1.0.0)
-- **It. N (`#68` a `#72`):** Integración global E2E (`frontend` + `backend`), pruebas T4/T5, cobertura JaCoCo ≥ 80% y CI, modelado Visual Paradigm, manual de usuario, imputación de horas y release final `v1.0.0` en `main`.
+- **It. N (`#68` a `#72`, `#98`–`#104`, `#106`):** Integración global E2E (`frontend` + `backend`, ✅ PR #84 el 04/12), pruebas T4/T5, cobertura JaCoCo ≥ 80% y CI (✅ PR #92), modelado Visual Paradigm (Fase 1 y 2 ✅, diagramas por módulo hasta el 09/12), manual de usuario (PR #105), imputación de horas, cierre de `CU-01` y release final `v1.0.0` en `main` (13/12).
 
 ---
 

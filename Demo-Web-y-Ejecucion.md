@@ -1,35 +1,36 @@
-# 🌐 Demo Web Cliente-Servidor y Guía de Ejecución
+# <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/portal.svg" width="34" align="absmiddle" alt=""> Demo Web Cliente-Servidor y guía de ejecución
 
-> **Estado de entregas (04/12/2026):**
+> **Estado a 05/12/2026:**
 > - **Release [`v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0) (en `main`):** Cierre estable de la **Oleada 3 / Módulo 3** (`CU-22`, `CU-10`, `CU-19`, `CU-02`, `CU-09`, `CU-03`, `97ea2ca`). *(Las versiones `v0.1.0–v0.3.0` no llegaron a publicarse como tags y quedan registradas como desviación en [Decisiones](Decisiones) `D-045`).*
 > - **Integración E2E y Portal Web ([PR #84](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84) fusionada en `develop` el 04/12 · Issue [#68](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/68), que se cierra con la release en `main`):** Ensambla el frontend completo con los 7 módulos reales del backend y levanta una aplicación web interactiva en `http://127.0.0.1:8080`.
+> - **Manual de usuario por perfil**, con capturas reales: [`docs/manual/manual-usuario-sescam.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/docs/manual-usuario-y-diagnostico/docs/manual/manual-usuario-sescam.md) (en revisión en la [PR #105](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/105)).
 
 ---
 
-## 1. Arquitectura de la Demostración (`RNF-09` + `RNF-11`)
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/arquitectura.svg" width="28" align="absmiddle" alt=""> 1. Arquitectura de la Demostración (`RNF-09` + `RNF-11`)
 
 La demostración materializa la arquitectura **Cliente-Servidor con acceso Web** exigida en el enunciado del proyecto SESCAM sin acoplar ningún módulo de negocio entre sí:
 
 ```mermaid
 flowchart LR
-    NAV["Navegador Web\nhttp://127.0.0.1:8080"] <-->|"HTML5 + JSON /api/*"| WEB["SescamWebPortalServer\n(frontend / JDK HttpServer)"]
-    WEB <--> GW["SescamBackendGateway\n(100% contratos comunes)"]
-    GW <--> BOOT["integracion-e2e\nSescamApplicationBootstrap"]
-    BOOT --> M1["Módulo 1\nCitas y Agendas"]
-    BOOT --> M2["Módulo 2\nPrescripción"]
-    BOOT --> M3["Módulo 3\nDICOM / Informes"]
-    BOOT --> M4["Módulo 4\nNotificaciones"]
-    BOOT --> M5["Módulo 5\nUsuarios / Auditoría"]
-    BOOT --> M6["Módulo 6\nCatálogo (Bridge #6)"]
-    BOOT --> M7["Módulo 7\nAnalítica"]
+    NAV["Navegador Web<br/>http://127.0.0.1:8080"] <-->|"HTML5 + JSON /api/*"| WEB["SescamWebPortalServer<br/>(frontend / JDK HttpServer)"]
+    WEB <--> GW["SescamBackendGateway<br/>(100% contratos comunes)"]
+    GW <--> BOOT["integracion-e2e<br/>SescamApplicationBootstrap"]
+    BOOT --> M1["Módulo 1<br/>Citas y Agendas"]
+    BOOT --> M2["Módulo 2<br/>Prescripción"]
+    BOOT --> M3["Módulo 3<br/>DICOM / Informes"]
+    BOOT --> M4["Módulo 4<br/>Notificaciones"]
+    BOOT --> M5["Módulo 5<br/>Usuarios / Auditoría"]
+    BOOT --> M6["Módulo 6<br/>Catálogo (CU-17)"]
+    BOOT --> M7["Módulo 7<br/>Analítica"]
 ```
 
 - **Regla de aislamiento (`RNF-09`):** `frontend/` sigue dependiendo exclusivamente de `modulo-common-interfaces`, y los 7 módulos de `backend/` siguen con 0 dependencias cruzadas. Todo el cableado reside en el módulo hermano [`integracion-e2e/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/integracion-e2e).
-- **Adaptadores integrados:** Incluye implementaciones en memoria operativas para la demo de los puertos externos (`ISsoClient`, `ISisAdmisionClient`, `IPacsClient`, `IHceClient`), canal de notificaciones y `CatalogoConfiguracionBridgeAdapter` temporal hasta que cierre la alineación de `#6` (`CU-17`).
+- **Módulos reales y sistemas externos simulados:** los 7 módulos se ensamblan con sus implementaciones reales, incluidos el catálogo de `CU-17` (`CatalogoConfiguracionServiceImpl`, `D-047`) y las incidencias de `CU-04`, ya sin adaptadores puente (`D-051`). Solo los sistemas externos (`ISsoClient`, `ISisAdmisionClient`, `IPacsClient`, `IHceClient`) y el canal de notificaciones son simulaciones en memoria.
 
 ---
 
-## 2. Cómo Arrancar la Página Web (Para Todo el Equipo)
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/codigo.svg" width="28" align="absmiddle" alt=""> 2. Cómo Arrancar la Página Web (Para Todo el Equipo)
 
 > **Prerrequisito:** Estar en `develop` (incluye la PR #84) y tener **JDK 17+** y **Maven 3.8+**.
 
@@ -65,7 +66,7 @@ java -cp $cp es.uclm.esi.iso2.sescam.integracion.SescamDemoApplication --port=80
 
 ---
 
-## 3. Datos Precargados y Recorrido Guiado en la Web
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/backlog.svg" width="28" align="absmiddle" alt=""> 3. Datos Precargados y Recorrido Guiado en la Web
 
 Al iniciar `SescamDemoApplication`, `SescamApplicationBootstrap.seedDemoData()` precarga:
 - **Usuarios (RBAC):** `PAC-1` (`paciente1`), `PAC-2` (`paciente2`), `MED-1` (`dr.garcia`), `RAD-1` (`dr.rad`), `ADM-1` (`admision1`), `ADMIN-1` (`admin.sescam`).
@@ -89,7 +90,39 @@ Al iniciar `SescamDemoApplication`, `SescamApplicationBootstrap.seedDemoData()` 
 
 ---
 
-## 4. Endpoints JSON Disponibles en el Portal
+<a id="capturas-del-portal"></a>
+
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/evidencias.svg" width="28" align="absmiddle" alt=""> 4. Capturas del portal
+
+Tomadas el 04/12/2026 sobre `develop` con el portal real (`SescamDemoApplication`, Chrome sin interfaz). Pulsa una captura para verla a tamaño completo.
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><a href="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/portal/manual-01-inicio-paciente.png"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/portal/manual-01-inicio-paciente.png" width="420" alt="Pantalla inicial con el perfil PACIENTE: cabecera y los cuatro paneles"></a><br><sub>Pantalla inicial con el perfil PACIENTE: cabecera y los cuatro paneles</sub></td>
+<td align="center" valign="top" width="50%"><a href="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/portal/manual-02-medico-prescripcion.png"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/portal/manual-02-medico-prescripcion.png" width="420" alt="Perfil MEDICO: menú, catálogo y prescripción URGENTE"></a><br><sub>Perfil MEDICO: menú, catálogo y prescripción URGENTE</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%"><a href="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/portal/manual-03-lista-espera.png"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/portal/manual-03-lista-espera.png" width="420" alt="Lista de espera ordenada por RN-01 tras la prescripción"></a><br><sub>Lista de espera ordenada por RN-01 tras la prescripción</sub></td>
+<td align="center" valign="top" width="50%"><a href="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/portal/manual-04-informe-critico-alerta.png"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/portal/manual-04-informe-critico-alerta.png" width="420" alt="Informe crítico firmado y alerta CU-24 recibida por MED-1"></a><br><sub>Informe crítico firmado y alerta CU-24 recibida por MED-1</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%"><a href="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/portal/manual-05-admin-cuadro-mando.png"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/portal/manual-05-admin-cuadro-mando.png" width="420" alt="Perfil ADMIN_SISTEMA: catálogo, historial y cuadro de mando"></a><br><sub>Perfil ADMIN_SISTEMA: catálogo, historial y cuadro de mando</sub></td>
+<td align="center" valign="top" width="50%"><a href="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/portal/manual-06-administrativo-agenda.png"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/portal/manual-06-administrativo-agenda.png" width="420" alt="Perfil ADMINISTRATIVO_ADMISION: turnos de SALA-TAC-1"></a><br><sub>Perfil ADMINISTRATIVO_ADMISION: turnos de SALA-TAC-1</sub></td>
+</tr>
+</table>
+
+### Limitaciones conocidas de esta versión
+
+1. **Sin inicio de sesión:** el selector **Perfil** solo cambia el menú; los botones actúan con identidades fijas (`MED-1`, `RAD-1`, `ADMIN-1`). El RBAC sí se aplica en el backend: el cuadro de mando rechaza con 403 a quien no tiene `EXPORTAR_ESTADISTICAS`.
+2. **Opciones del menú sin pantalla:** consentimiento, seguimiento periódico, reprogramación y cancelación de citas, reasignación de huecos, altas de pacientes, gestión de usuarios y conectores están implementados y probados en el backend, pero el portal aún no los expone.
+3. **Datos en memoria:** se pierden al detener el portal; la agenda precargada solo existe para el día siguiente al arranque.
+4. **Cuadro de mando sobre datos de ejemplo:** las prescripciones y citas hechas en el portal no lo actualizan.
+5. **Estudio DICOM no válido:** el portal devolvía 500 en vez de 400. Está corregido en la [PR #107](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/107), en revisión.
+6. **`CU-01`:** el portal compensa el fallo de `listarCitasPorPaciente` recorriendo las solicitudes del paciente; la corrección en el Módulo 1 está en [#106](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/106).
+
+---
+
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/enlace.svg" width="28" align="absmiddle" alt=""> 5. Endpoints JSON Disponibles en el Portal
 
 | Método y Ruta | Caso(s) de Uso | Descripción |
 | :--- | :---: | :--- |
@@ -107,6 +140,3 @@ Al iniciar `SescamDemoApplication`, `SescamApplicationBootstrap.seedDemoData()` 
 | `GET /api/auditoria` | `CU-19` / `RN-07` | Trazas inmutables de accesos clínicos |
 | `GET /api/cuadro-mando` | `CU-21` | Indicadores globales de analítica operativa |
 
----
-
-[⬅️ Volver al Índice Principal (Home)](Home) · [📊 Ver Tablero Kanban y Roadmap](Tablero-Kanban-y-Roadmap)
