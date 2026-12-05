@@ -5,9 +5,9 @@
 
 ---
 
-## Resumen de decisiones registradas (`D-001` a `D-051`)
+## Resumen de decisiones registradas (`D-001` a `D-052`)
 
-> Estado a 05/12/2026: **48 decisiones**. La numeración salta de `D-027` a `D-031` (no existen `D-028`–`D-030`). El texto completo, con contexto, alternativas y consecuencias, está en [`DECISIONS.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DECISIONS.md).
+> Estado a 05/12/2026: **49 decisiones**. `D-053` (orden de los envíos al firmar un informe) está en revisión en la [PR #111](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/111). La numeración salta de `D-027` a `D-031` (no existen `D-028`–`D-030`). El texto completo, con contexto, alternativas y consecuencias, está en [`DECISIONS.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DECISIONS.md).
 
 ### Bloque Fundacional (Iteración 0 — `Acta nº 1`)
 - **D-001 · Herramientas y Agentes IA:** VS Code + GitHub Copilot Chat + Gemini/Antigravity bajo enfoque *man-in-the-loop* y guardarraíles Markdown.
@@ -57,3 +57,6 @@
 
 ### Bloque Integración Cliente-Servidor (`Iteración N.1`, #68 — Jorge Prado, PR [#84](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84))
 - **D-051 · Raíz de composición, `SescamBackendGateway` completo y Portal Web HTTP:** el `frontend` conserva el constructor de 7 servicios y añade un `Builder` con las interfaces segregadas del Módulo 1 e `IAuditoriaService`; `SescamWebPortalServer` (`HttpServer` del JDK, sin dependencias) sirve el portal HTML5 y `/api/*` sin duplicar lógica de negocio; el módulo `integracion-e2e/` ensambla los 7 módulos reales (incluidos `CU-17` y `CU-04`, ya sin adaptadores puente) y `SescamEndToEndIntegrationTest` recorre el flujo clínico completo sin mocks internos. Integrada en `develop` el 04/12/2026.
+
+### Bloque Diagramas por caso de uso (`Iteración N.3`, #100 — Marcos Díaz-Pavón, PR [#109](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/109))
+- **D-052 · Diagramas por caso de uso del Módulo 4 (`CU-02`, `CU-04` y `CU-24`):** describen el código de `develop` en `docs/diagramas/modulo-notificaciones-calidad/` y actualizan los de `CU-04` con la encuesta única por cita (`D-043`). Los PNG son preliminares (PlantUML 1.2024.7) hasta exportarlos desde Visual Paradigm 18.1; la #100 sigue abierta hasta importarlos en `SESCAM.vpp`. Al revisarlos se detectó que la alerta de `CU-24` dependía del aviso al paciente (`RN-06`), tratado en #110.

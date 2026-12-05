@@ -41,19 +41,132 @@ flowchart LR
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/enlace.svg" width="28" align="absmiddle" alt=""> 3. Repositorios, PDF y estado
 
-Cada repositorio se comparte con los 7 integrantes y con la profesora de prácticas (`@CarmenOrmeno`).
+Cada repositorio es **público**, porque con cuenta gratuita la wiki [solo existe en repositorios públicos](https://docs.github.com/es/communities/documenting-your-project-with-wikis/about-wikis). Se comparte con los 7 integrantes y con la profesora de prácticas (`@CarmenOrmeno`). Cuando exista cada repositorio, su enlace sustituye al nombre en esta tabla.
 
-| Problema | Repositorio (Maven, `develop` + `hotfix`) | Documento teórico (PDF) | Estado |
+| Problema | Repositorio (Maven, `develop` + `hotfix`) | Documento teórico (PDF) | Estado a 05/12 |
 | :--- | :--- | :--- | :--- |
-| **Problema 1** | `ISO2-2026-Grupo3B2.02-Testing-P1` *(lo crea la Pareja 1)* | `ISO2-2026-Grupo3B2.02-Testing-P1.pdf` | 🟡 Paso 1 en curso (Pareja 1) |
-| **Problema 2** | `ISO2-2026-Grupo3B2.02-Testing-P2` *(lo crea la Pareja 2)* | `ISO2-2026-Grupo3B2.02-Testing-P2.pdf` | ⏳ Pendiente de crear el repositorio |
-| **Problema 3** | `ISO2-2026-Grupo3B2.02-Testing-P3` *(lo crea el Equipo 3)* | `ISO2-2026-Grupo3B2.02-Testing-P3.pdf` | ⏳ Pendiente de crear el repositorio |
+| **Problema 1** · Coste de un aparcamiento | `ISO2-2026-Grupo3B2.02-Testing-P1` *(lo crea la Pareja 1)* | `ISO2-2026-Grupo3B2.02-Testing-P1.pdf` *(Pareja 2)* | ⏳ Sin crear: Paso 1 hasta el 07/12 |
+| **Problema 2** · Tipología de beca | `ISO2-2026-Grupo3B2.02-Testing-P2` *(lo crea la Pareja 2)* | `ISO2-2026-Grupo3B2.02-Testing-P2.pdf` *(Equipo 3)* | ⏳ Sin crear: Paso 1 hasta el 07/12 |
+| **Problema 3** · Riego de invernaderos | `ISO2-2026-Grupo3B2.02-Testing-P3` *(lo crea el Equipo 3)* | `ISO2-2026-Grupo3B2.02-Testing-P3.pdf` *(Pareja 1)* | ⏳ Sin crear: Paso 1 hasta el 07/12 |
 
-Cuando exista cada repositorio, su enlace sustituye al nombre de esta tabla. Los tres pasos de cada equipo vencen el **14/12** y el ZIP final el **15/12** ([#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79)).
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/calendario.svg" width="28" align="absmiddle" alt=""> 4. Calendario e instrucciones por equipo
 
-## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/requisitos.svg" width="28" align="absmiddle" alt=""> 4. Requisitos obligatorios de la entrega
+Las instrucciones completas de cada equipo están en su issue: Pareja 1 en [#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76), Pareja 2 en [#77](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/77) y Equipo 3 en [#78](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/78); la entrega del coordinador, en [#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79). Cada una incluye la checklist de los tres pasos, las decisiones que hay que documentar en cada problema y la plantilla del `pom.xml`.
 
-1. **Ramas:** el código de implementación va en `develop`; los tests JUnit (apartados 5–8 de ET.02.01), en la rama `hotfix`.
-2. **Cobertura e informes:** plugins **Maven Surefire** y **JaCoCo** con cobertura **≥ 80 %**, incluidos los métodos críticos de lógica de negocio. Los resultados se publican en la **wiki de cada repositorio**.
-3. **Campus Virtual:** los tres PDF (`ISO2-2026-Grupo3B2.02-Testing-P1.pdf`, `P2.pdf` y `P3.pdf`) en un **único ZIP**, subido una sola vez por el coordinador y enlazado desde la wiki de cada problema. Copia en [`docs/entregas/entrega-2/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/entregas/entrega-2).
-4. **Trazabilidad:** en cada paso y en cada wiki debe constar qué pareja o equipo lo ha hecho.
+| Fecha | Paso | Qué tiene que estar hecho |
+| :---: | :--- | :--- |
+| **Lun 07/12** | Paso 1 | Los 3 repositorios creados, públicos y compartidos, con el programa en `develop`, un README con las decisiones y la wiki creada |
+| **Jue 10/12** | Paso 2 | Los 3 PDF con los 10 apartados de ET.02.01, en `docs/` de cada repositorio y enlazados en su wiki |
+| **Lun 14/12** | Paso 3 | Tests de los apartados 5 a 8 en la rama `hotfix`, `mvn clean verify site` en verde con JaCoCo ≥ 80 % y la página «Informe de pruebas» en cada wiki |
+| **Mar 15/12** | Entrega | El coordinador sube una sola vez el ZIP con los 3 PDF al Campus Virtual |
+
+Las fechas intermedias son del grupo, no del enunciado. El Paso 1 se movió del 05/12 al 07/12 porque el 05/12 aún no había ningún repositorio creado.
+
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/requisitos.svg" width="28" align="absmiddle" alt=""> 5. Requisitos obligatorios del enunciado
+
+1. **Nombres:** proyecto Maven y repositorio `ISO2-2026-Grupo3B2.02-Testing-PM`, y PDF `ISO2-2026-Grupo3B2.02-Testing-PM.pdf`, con M = 1, 2 o 3 (acordado en el [Acta nº 7](Acta-nº7)).
+2. **Ramas:** el código va en `develop`. Los tests JUnit de los apartados 5 a 8 de ET.02.01 van en la rama **`hotfix`**, que es obligatoria. Ahí se versiona también `target/` con los informes, como en el [repositorio de ejemplo](https://github.com/jaredgs93/maven-testing-demo) del enunciado.
+3. **Diseño de casos (Paso 2):** los 10 apartados de ET.02.01, del pseudocódigo a MC/DC, indicando para cada valor de prueba la técnica usada: clases de equivalencia, valores límite o conjetura de errores.
+4. **Cobertura e informes (Paso 3):** plugins **Maven Surefire** y **JaCoCo** con cobertura **≥ 80 %**, incluidos los métodos críticos de la lógica de negocio. Los resultados se publican en la **wiki de cada repositorio**.
+5. **Campus Virtual:** los tres PDF van en un **único ZIP**, subido una sola vez por el coordinador. Cada PDF se enlaza también desde la wiki de su repositorio. Hay una copia en [`docs/entregas/entrega-2/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/entregas/entrega-2).
+6. **Trazabilidad:** en cada paso y en cada wiki consta qué pareja o equipo lo ha hecho.
+
+> [!CAUTION]
+> Si no se sube el PDF al Campus Virtual, el ejercicio cuenta como «no presentado» para todo el grupo. Si no se crean las wikis o no se enlazan desde el repositorio principal, la nota de esta parte de la práctica es un 0.
+
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/guia.svg" width="28" align="absmiddle" alt=""> 6. Plantilla del `pom.xml` para el Paso 3
+
+Probada el 05/12/2026 con `mvn clean verify site` en un proyecto de ejemplo. Con todos los casos, los tests pasan y se generan los informes de Surefire y JaCoCo. Si la cobertura baja del 80 %, el build falla con *Coverage checks have not been met*.
+
+<details>
+<summary><b>Plantilla del <code>pom.xml</code> para el Paso 3</b>. Probada con <code>mvn clean verify site</code> en Java 17 a 25: el build falla si la cobertura baja del 80 %.</summary>
+
+```xml
+<!-- En <dependencies> (ya debería estar desde el Paso 1) -->
+<dependency>
+    <groupId>org.junit.jupiter</groupId>
+    <artifactId>junit-jupiter</artifactId>
+    <version>5.10.2</version>
+    <scope>test</scope>
+</dependency>
+
+<!-- En <build><plugins> -->
+<plugin>
+    <groupId>org.apache.maven.plugins</groupId>
+    <artifactId>maven-surefire-plugin</artifactId>
+    <version>3.2.5</version>
+</plugin>
+<plugin>
+    <groupId>org.jacoco</groupId>
+    <artifactId>jacoco-maven-plugin</artifactId>
+    <version>0.8.16</version>
+    <executions>
+        <execution>
+            <id>preparar-agente</id>
+            <goals><goal>prepare-agent</goal></goals>
+        </execution>
+        <execution>
+            <id>informe</id>
+            <phase>verify</phase>
+            <goals><goal>report</goal></goals>
+        </execution>
+        <execution>
+            <id>comprobar-80</id>
+            <goals><goal>check</goal></goals>
+            <configuration>
+                <rules>
+                    <rule>
+                        <element>BUNDLE</element>
+                        <limits>
+                            <limit>
+                                <counter>INSTRUCTION</counter>
+                                <value>COVEREDRATIO</value>
+                                <minimum>0.80</minimum>
+                            </limit>
+                            <limit>
+                                <counter>BRANCH</counter>
+                                <value>COVEREDRATIO</value>
+                                <minimum>0.80</minimum>
+                            </limit>
+                        </limits>
+                    </rule>
+                </rules>
+            </configuration>
+        </execution>
+    </executions>
+</plugin>
+<plugin>
+    <groupId>org.apache.maven.plugins</groupId>
+    <artifactId>maven-site-plugin</artifactId>
+    <version>3.12.1</version>
+</plugin>
+
+<!-- Después de </build> -->
+<reporting>
+    <plugins>
+        <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-project-info-reports-plugin</artifactId>
+            <version>3.5.0</version>
+        </plugin>
+        <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-surefire-report-plugin</artifactId>
+            <version>3.2.5</version>
+        </plugin>
+        <plugin>
+            <groupId>org.jacoco</groupId>
+            <artifactId>jacoco-maven-plugin</artifactId>
+            <version>0.8.16</version>
+            <reportSets>
+                <reportSet>
+                    <reports><report>report</report></reports>
+                </reportSet>
+            </reportSets>
+        </plugin>
+    </plugins>
+</reporting>
+```
+
+Informes que se generan: `target/site/surefire-report.html` (Surefire) y `target/site/jacoco/index.html` (JaCoCo).
+</details>

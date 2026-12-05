@@ -24,7 +24,7 @@ flowchart LR
 1. Parte de `develop` actualizada: `git pull origin develop`.
 2. Crea la rama con el prefijo que toque: `feature/CUXX-descripcion`, `fix/…`, `docs/…` o `chore/…`.
 3. Referencia la issue en cada commit (`#N`).
-4. Antes de subir, ejecuta **`mvn -B verify`** en local: debe pasar con los 599 tests y los umbrales de JaCoCo.
+4. Antes de subir, ejecuta **`mvn -B verify`** en local: deben pasar todos los tests (605 a 05/12) y los umbrales de JaCoCo.
 5. Abre la **PR hacia `develop`** rellenando [`.github/pull_request_template.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/.github/pull_request_template.md): resumen, `Closes #N` o `Ref #N`, **qué hizo la IA** y **qué revisaron los humanos**.
 6. Espera al check **`build`** (GitHub Actions) en verde.
 7. Pide la revisión a un compañero según la [matriz de revisión](Equipo-y-roles). Sin **1 aprobación de otra persona** la PR no se puede fusionar, tampoco las del coordinador. Un *push* nuevo anula las aprobaciones anteriores.

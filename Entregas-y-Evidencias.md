@@ -128,7 +128,7 @@ Las capturas del Portal Web están en [Demo Web y ejecución](Demo-Web-y-Ejecuci
 - [x] PDF de la **Entrega 1** en `docs/entregas/entrega-1/`.
 - [x] Capturas de CI, JaCoCo, Ruleset y tablero en `docs/imagenes/`.
 - [x] Diagramas de la Fase 1 y la Fase 2 en `docs/diagramas/` (PR #95 y PR #97).
-- [ ] Captura del portal y manual de usuario (PR #105).
-- [ ] Diagramas por módulo (#98–#104) y especificación de los 24 CU (09/12–11/12).
+- [x] Captura del portal y manual de usuario (PR #105, fusionada el 05/12).
+- [ ] Diagramas por módulo (#98–#104) y especificación de los 24 CU (09/12–11/12). Los del Módulo 4 ya están en PlantUML (PR #109).
 - [ ] Capturas finales de Visual Paradigm y del tablero, al cerrar el proyecto.
 - [ ] **Entrega 2 (15/12/2026):** los 3 PDF (`P1`, `P2`, `P3`) y el ZIP en `docs/entregas/entrega-2/`, enlazados también desde [Parte Testing](Parte-Testing).

@@ -60,7 +60,7 @@ java -cp $cp es.uclm.esi.iso2.sescam.integracion.SescamDemoApplication --port=80
   # Solo pruebas End-to-End (flujo 7 módulos sin mocks + HTTP real + --smoke)
   mvn -pl integracion-e2e -am test -Dtest=SescamEndToEndIntegrationTest -Dsurefire.failIfNoSpecifiedTests=false
 
-  # Verificación oficial completa (compilación + 599 tests + umbrales JaCoCo)
+  # Verificación oficial completa (compilación + todos los tests + umbrales JaCoCo)
   mvn -B verify
   ```
 
@@ -118,7 +118,8 @@ Tomadas el 04/12/2026 sobre `develop` con el portal real (`SescamDemoApplication
 3. **Datos en memoria:** se pierden al detener el portal; la agenda precargada solo existe para el día siguiente al arranque.
 4. **Cuadro de mando sobre datos de ejemplo:** las prescripciones y citas hechas en el portal no lo actualizan.
 5. **Estudio DICOM no válido:** el portal devolvía 500 en vez de 400. Está corregido en la [PR #107](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/107), en revisión.
-6. **`CU-01`:** el portal compensa el fallo de `listarCitasPorPaciente` recorriendo las solicitudes del paciente; la corrección en el Módulo 1 está en [#106](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/106).
+
+> Resuelta el 05/12: la consulta de citas del paciente (`CU-01`). El Módulo 1 recorre las solicitudes del paciente ([PR #108](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/108)) y el portal llama directamente a `listarCitasPorPaciente`.
 
 ---
 

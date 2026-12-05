@@ -37,12 +37,12 @@ Resumen de Requisitos No Funcionales clave: **RNF-01/02** (desempeño transaccio
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/backlog.svg" width="28" align="absmiddle" alt=""> 3. Matriz completa de trazabilidad (24 casos de uso + It. 0 / It. N)
 
-**Resumen a 05/12/2026:** 23 de 24 casos de uso completos e integrados en `develop`. `CU-01` está parcial (#106).
+**Resumen a 05/12/2026:** los 24 casos de uso están completos e integrados en `develop`. El último, `CU-01`, se cerró el 05/12 con la PR #108 (#106).
 
 | CU | Iteración | Caso de Uso | Módulo Maven | Responsable | Milestone | Issue | PR | Estado (`05/12/2026`) |
 | :-: | :-: | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
 | **It. 0** | It. 0 | Arquitectura Multimódulo y Cliente-Servidor | `common`, `backend`, `frontend` | `@jorgeeprado` | `v0.1.0` | [#67](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/67) | #19, #58 | ✅ Cerrada / Integrada en `develop` |
-| **CU-01** | It. 9 | Consultar y autogestionar citas por paciente | `modulo-citas-agendas` | `@PabloSanchezOr` / `@pedrodlafuente` | `v0.3.0` | [#50](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/50), [#106](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/106) | #44 | 🟡 **Parcial**: servicio en `develop`, pero falta `AutogestionCitasController`, sus tests y corregir `listarCitasPorPaciente` (#106, 08/12) |
+| **CU-01** | It. 9 | Consultar y autogestionar citas por paciente | `modulo-citas-agendas` | `@PabloSanchezOr` / `@pedrodlafuente` | `v0.3.0` | [#50](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/50), [#106](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/106) | #44, #108 | ✅ Cerrada / Integrada en `develop` (05/12: `AutogestionCitasController`, 6 tests y `listarCitasPorPaciente` corregido) |
 | **CU-02** | It. 14 | Emitir y consultar notificaciones (`02.1` y `02.2`) | `modulo-notificaciones-calidad` | `@marcoss66` | `v0.4.0` | [#26](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/26), [#27](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/27) | #28, #29 | ✅ Cerradas / Integradas en `develop` |
 | **CU-03** | It. 16 | Consultar historial de pruebas realizadas | `modulo-realizacion-informes-dicom` | `@jorgeeprado` | `v0.4.0` | [#63](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/63) | [#81](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/81) ✅ | ✅ Cerrada / Integrada en `develop` y `main` (`v0.4.0`) |
 | **CU-04** | It. 20 | Comunicar incidencias y encuestas satisfacción | `modulo-notificaciones-calidad` | `@marcoss66` | `v1.0.0` | [#64](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/64) | [#88](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/88) ✅ | ✅ Cerrada / Integrada en `develop` |

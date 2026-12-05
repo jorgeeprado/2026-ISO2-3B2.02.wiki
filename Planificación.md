@@ -74,7 +74,7 @@
 - **It. 24 (`CU-21`):** Generar estadísticas globales y cuadros de mando (`modulo-analitica-estadisticas`, Javier)
 
 ### Cierre del Proyecto — Fase de Transición (v1.0.0)
-- **It. N (`#68` a `#72`, `#98`–`#104`, `#106`):** Integración global E2E (`frontend` + `backend`, ✅ PR #84 el 04/12), pruebas T4/T5, cobertura JaCoCo ≥ 80% y CI (✅ PR #92), modelado Visual Paradigm (Fase 1 y 2 ✅, diagramas por módulo hasta el 09/12), manual de usuario (PR #105), imputación de horas, cierre de `CU-01` y release final `v1.0.0` en `main` (13/12).
+- **It. N (`#68` a `#72`, `#98`–`#104`, `#106`):** Integración global E2E (`frontend` + `backend`, ✅ PR #84 el 04/12), pruebas T4/T5, cobertura JaCoCo ≥ 80% y CI (✅ PR #92), modelado Visual Paradigm (Fase 1 y 2 ✅, diagramas por módulo hasta el 09/12), manual de usuario (✅ PR #105), imputación de horas, cierre de `CU-01` (✅ PR #108, 05/12) y release final `v1.0.0` en `main` (13/12).
 
 ---
 
