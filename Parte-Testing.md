@@ -1,7 +1,7 @@
 # <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/testing.svg" width="34" align="absmiddle" alt=""> Parte Testing — Entrega 2 (Teoría 2 y Prácticas)
 
 > **Asignatura:** Ingeniería del Software II (curso 2026/27) — UCLM · **Grupo:** `3B2.02`
-> **Fecha límite:** **martes 15 de diciembre de 2026** · **Estado a:** 08/12/2026 · **Seguimiento:** issues [#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76), [#77](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/77), [#78](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/78) y [#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79)
+> **Fecha límite:** **martes 15 de diciembre de 2026** · **Estado a:** 10/12/2026 · **Seguimiento:** issues [#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76), [#77](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/77), [#78](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/78) y [#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79)
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/equipo.svg" width="28" align="absmiddle" alt=""> 1. Equipos (Paso 0)
 
@@ -41,11 +41,11 @@ flowchart LR
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/enlace.svg" width="28" align="absmiddle" alt=""> 3. Repositorios, PDF y estado
 
-Cada repositorio es **público**, porque con cuenta gratuita la wiki [solo existe en repositorios públicos](https://docs.github.com/es/communities/documenting-your-project-with-wikis/about-wikis). Se comparte con los 7 integrantes y con la profesora de prácticas (`@CarmenOrmeno`). Cada fila enlaza el repositorio y su wiki, que es donde va el informe de pruebas del Paso 3. El PDF se enlazará cuando esté en `docs/`.
+Cada repositorio es **público**, porque con cuenta gratuita la wiki [solo existe en repositorios públicos](https://docs.github.com/es/communities/documenting-your-project-with-wikis/about-wikis). Se comparte con los 7 integrantes y con la profesora de prácticas (`@CarmenOrmeno`). Cada fila enlaza el repositorio y su wiki, que es donde va el informe de pruebas del Paso 3. Los tres PDF ya están en `docs/` de la rama `develop` de su repositorio.
 
-| Problema | Repositorio (Maven, `develop` + `hotfix`) | Wiki | Documento teórico (PDF) | Estado a 08/12 |
+| Problema | Repositorio (Maven, `develop` + `hotfix`) | Wiki | Documento teórico (PDF) | Estado a 10/12 |
 | :--- | :--- | :--- | :--- | :--- |
-| **Problema 1** · Coste de un aparcamiento | [`ISO2-2026-Grupo3B2.02-Testing-P1`](https://github.com/jorgeeprado/ISO2-2026-Grupo3B2.02-Testing-P1) *(Pareja 1)* | [Wiki del P1](https://github.com/jorgeeprado/ISO2-2026-Grupo3B2.02-Testing-P1/wiki) | `ISO2-2026-Grupo3B2.02-Testing-P1.pdf` *(Pareja 2)* | ✅ Paso 1 terminado (05/12) · ⏳ Paso 2 hasta el 10/12 |
+| **Problema 1** · Coste de un aparcamiento | [`ISO2-2026-Grupo3B2.02-Testing-P1`](https://github.com/jorgeeprado/ISO2-2026-Grupo3B2.02-Testing-P1) *(Pareja 1)* | [Wiki del P1](https://github.com/jorgeeprado/ISO2-2026-Grupo3B2.02-Testing-P1/wiki) | [`ISO2-2026-Grupo3B2.02-Testing-P1.pdf`](https://github.com/jorgeeprado/ISO2-2026-Grupo3B2.02-Testing-P1/blob/develop/docs/ISO2-2026-Grupo3B2.02-Testing-P1.pdf) *(Pareja 2)* | ✅ Paso 1 terminado (05/12) · ✅ Paso 2 terminado (10/12) · ⏳ Paso 3 hasta el 14/12 |
 | **Problema 2** · Tipología de beca | [`ISO2-2026-Grupo3B2.02-Testing-P2`](https://github.com/PabloSanchezOr/ISO2-2026-Grupo3B2.02-Testing-P2) *(Pareja 2)* | [Wiki del P2](https://github.com/PabloSanchezOr/ISO2-2026-Grupo3B2.02-Testing-P2/wiki) | [`ISO2-2026-Grupo3B2.02-Testing-P2.pdf`](https://github.com/PabloSanchezOr/ISO2-2026-Grupo3B2.02-Testing-P2/blob/develop/docs/ISO2-2026-Grupo3B2.02-Testing-P2.pdf) *(Equipo 3)* | ✅ Paso 1 terminado (07/12) · ✅ Paso 2 terminado (08/12) · ✅ Paso 3 terminado (08/12): [Informe de pruebas](https://github.com/PabloSanchezOr/ISO2-2026-Grupo3B2.02-Testing-P2/wiki/Informe-de-pruebas), 490 tests, 97,9 % de instrucciones y 100 % de ramas |
 | **Problema 3** · Riego de invernaderos | [`ISO2-2026-Grupo3B2.02-Testing-P3`](https://github.com/Neesii/ISO2-2026-Grupo3B2.02-Testing-P3) *(Equipo 3)* | [Wiki del P3](https://github.com/Neesii/ISO2-2026-Grupo3B2.02-Testing-P3/wiki) | [`ISO2-2026-Grupo3B2.02-Testing-P3.pdf`](https://github.com/Neesii/ISO2-2026-Grupo3B2.02-Testing-P3/blob/develop/docs/ISO2-2026-Grupo3B2.02-Testing-P3.pdf) *(Pareja 1)* | ✅ Paso 1 terminado (06/12) · ✅ Paso 2 terminado (07/12) · ⏳ Paso 3 hasta el 14/12 |
 
