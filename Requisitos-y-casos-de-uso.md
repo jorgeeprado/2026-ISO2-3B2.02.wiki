@@ -74,14 +74,20 @@ Resumen de Requisitos No Funcionales clave: **RNF-01/02** (desempeño transaccio
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/uml.svg" width="28" align="absmiddle" alt=""> 4. Análisis y modelado en Visual Paradigm (`docs/diagramas/`)
 
-| Bloque | Contenido | PR | Estado |
-| :--- | :--- | :---: | :--- |
-| **Fase 1 global** | Diagrama maestro de los 24 CU y 11 diagramas de diseño sobre los 174 tipos Java de `develop` ([`00-casos-uso/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/00-casos-uso), [`01-diseno/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/01-diseno)) | [#95](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/95) | ✅ En `develop` (04/12) |
-| **Fase 2** | 7 máquinas de estados ([`02-estados/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/02-estados)) y 16 diagramas del Módulo 3 ([`modulo-realizacion-informes-dicom/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-realizacion-informes-dicom)) | [#97](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/97) | ✅ En `develop` (04/12) |
-| **Módulo 7** | 12 `.puml` de `CU-11`, `CU-16` y `CU-21` ([carpeta](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-analitica-estadisticas)); falta importarlos en VP y exportar los PNG | [#87](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/87), [#94](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/94) | 🟡 PNG en [#103](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/103) |
-| **Módulo 4** | 3 `.puml` de `CU-04` ([carpeta](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-notificaciones-calidad)); faltan `CU-02` y `CU-24` | [#88](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/88) | 🟡 [#100](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/100) |
-| **Módulos 1, 2, 5 y 6** | Casos de uso, análisis, diseño y secuencia por CU | — | ⏳ [#98](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/98), [#99](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/99), [#101](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/101), [#102](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/102) (09/12) |
-| **Especificación de los 24 CU** | Plantillas de especificación, *Project Management* en VP y `.vpp` versionado | — | ⏳ [#104](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/104) (11/12) |
+**Estado a 10/12/2026.** `SESCAM.vpp` (Teamwork, rev. 21) tiene **115 diagramas**: el maestro de casos de uso, 24 de casos de uso por CU, 24 de clases de análisis (BCE), 24 de clases de diseño MVC, 24 de secuencia, 11 de diseño y 7 máquinas de estados. Cada CU tiene sus 4 diagramas y la pestaña *Project Management* completa (fase, iteración, autor, disciplina, estado y prioridad). Cada carpeta guarda el `.puml` y el `.png` de cada diagrama y un `README` con la tabla CU / iteración / diagramas; el índice completo está en [`docs/diagramas/README.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/diagramas/README.md).
+
+| Bloque | Carpeta | CU | Diagramas | PR | Estado |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| **Maestro y diseño** | [`00-casos-uso/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/00-casos-uso), [`01-diseno/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/01-diseno) | Los 24 | 1 + 11 | [#95](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/95) | ✅ En `develop` |
+| **Máquinas de estados** | [`02-estados/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/02-estados) | — | 7 | [#97](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/97) | ✅ En `develop` |
+| **Módulo 1** · Citas y agendas | [`modulo-citas-agendas/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-citas-agendas) | `CU-01`, `CU-08`, `CU-13`, `CU-14`, `CU-15`, `CU-23` | 24 | [#118](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/118) | ✅ [#98](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/98) · PNG de VP en [#122](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/122) |
+| **Módulo 2** · Prescripción y seguimiento | [`modulo-prescripcion-seguimiento/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-prescripcion-seguimiento) | `CU-05`, `CU-06`, `CU-07` | 12 | [#121](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/121), [#123](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/123) | ✅ [#99](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/99) |
+| **Módulo 3** · Informes y visor DICOM | [`modulo-realizacion-informes-dicom/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-realizacion-informes-dicom) | `CU-03`, `CU-09`, `CU-10`, `CU-22` | 16 | [#97](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/97) | ✅ En `develop` |
+| **Módulo 4** · Notificaciones y calidad | [`modulo-notificaciones-calidad/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-notificaciones-calidad) | `CU-02`, `CU-04`, `CU-24` | 12 | [#88](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/88), [#109](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/109) | ✅ [#100](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/100) · PNG de VP en [#122](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/122) |
+| **Módulo 5** · Usuarios y seguridad | [`modulo-usuarios-seguridad/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-usuarios-seguridad) | `CU-12`, `CU-18`, `CU-19`, `CU-20` | 16 | [#115](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/115) | ✅ [#101](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/101) · PNG de VP en [#122](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/122) |
+| **Módulo 6** · Catálogo y configuración | [`modulo-catalogo-configuracion/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-catalogo-configuracion) | `CU-17` | 4 | [#117](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/117) | ✅ [#102](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/102) · PNG de VP en [#122](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/122) |
+| **Módulo 7** · Analítica y estadísticas | [`modulo-analitica-estadisticas/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-analitica-estadisticas) | `CU-11`, `CU-16`, `CU-21` | 12 | [#87](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/87), [#119](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/119) | ✅ [#103](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/103) · índice y PNG de VP en [#120](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/120) y [#122](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/122) |
+| **Especificación de los 24 CU** | — | Los 24 | — | — | ⏳ [#104](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/104): flujos principal y alternativos en VP y en esta página, y `SESCAM.vpp` versionado en `docs/diagramas/` |
 
 Galería de los diagramas exportados: [Entregas y Evidencias](Entregas-y-Evidencias). Casos de prueba y cobertura: [Informes de pruebas](Informes-de-pruebas).
 
@@ -102,12 +108,12 @@ Responsable: Marcos Díaz-Pavón Romero. Documento fuente: [`docs/trazabilidad-m
 
 `mvn clean verify` (JDK 21): 138 pruebas del módulo sin fallos; cobertura JaCoCo del 97,7 % en instrucciones y 89,3 % en ramas.
 
-### Pendiente
+### Lo que quedaba pendiente (estado a 10/12)
 
 | Elemento | Casos de uso | Situación |
 |---|---|---|
-| Diagramas PlantUML | CU-02, CU-24 | Los elaborará el equipo más adelante. Los de CU-04 están en `docs/diagramas/modulo-notificaciones-calidad/` y no reflejan aún `D-043` |
-| Especificación en Visual Paradigm | CU-02.1, CU-02.2, CU-04 | Sin evidencia en el repositorio |
+| Diagramas UML | CU-02, CU-24 | ✅ Hechos en la PR [#109](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/109), junto con el diagrama que faltaba de CU-04 y su actualización a `D-043`; están en `SESCAM.vpp` y sus PNG de Visual Paradigm van en la PR [#122](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/122) |
+| Especificación en Visual Paradigm | CU-02.1, CU-02.2, CU-04 | 🟡 *Project Management* completo en `SESCAM.vpp`; los flujos de la especificación van en [#104](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/104) |
 | RBAC en consulta, marcado y alerta | CU-02.2, CU-24 | Pendiente de acordar con los módulos consumidores |
 
 ---
