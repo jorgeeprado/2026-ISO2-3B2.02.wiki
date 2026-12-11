@@ -37,7 +37,7 @@ Resumen de Requisitos No Funcionales clave: **RNF-01/02** (desempeño transaccio
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/backlog.svg" width="28" align="absmiddle" alt=""> 3. Matriz completa de trazabilidad (24 casos de uso + It. 0 / It. N)
 
-**Resumen a 05/12/2026:** los 24 casos de uso están completos e integrados en `develop`. El último, `CU-01`, se cerró el 05/12 con la PR #108 (#106).
+**Resumen a 05/12/2026:** los 24 casos de uso están completos e integrados en `develop`. El último, `CU-01`, se cerró el 05/12 con la PR #108 (#106). La especificación textual de cada uno (actores, precondiciones, flujo principal, flujos alternativos y postcondiciones) está en [Especificación de los 24 casos de uso](Especificacion-de-casos-de-uso).
 
 | CU | Iteración | Caso de Uso | Módulo Maven | Responsable | Milestone | Issue | PR | Estado (`05/12/2026`) |
 | :-: | :-: | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
@@ -87,7 +87,7 @@ Resumen de Requisitos No Funcionales clave: **RNF-01/02** (desempeño transaccio
 | **Módulo 5** · Usuarios y seguridad | [`modulo-usuarios-seguridad/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-usuarios-seguridad) | `CU-12`, `CU-18`, `CU-19`, `CU-20` | 16 | [#115](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/115) | ✅ [#101](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/101) · PNG de VP en [#122](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/122) |
 | **Módulo 6** · Catálogo y configuración | [`modulo-catalogo-configuracion/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-catalogo-configuracion) | `CU-17` | 4 | [#117](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/117) | ✅ [#102](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/102) · PNG de VP en [#122](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/122) |
 | **Módulo 7** · Analítica y estadísticas | [`modulo-analitica-estadisticas/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-analitica-estadisticas) | `CU-11`, `CU-16`, `CU-21` | 12 | [#87](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/87), [#119](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/119) | ✅ [#103](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/103) · índice y PNG de VP en [#120](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/120) y [#122](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/122) |
-| **Especificación de los 24 CU** | — | Los 24 | — | — | ⏳ [#104](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/104): flujos principal y alternativos en VP y en esta página, y `SESCAM.vpp` versionado en `docs/diagramas/` |
+| **Especificación de los 24 CU** | [Especificación de los 24 casos de uso](Especificacion-de-casos-de-uso) | Los 24 | — | — | 🟡 [#104](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/104): especificación completa en la wiki (11/12); falta volcarla en las descripciones de `SESCAM.vpp` y versionar el `.vpp` en `docs/diagramas/` |
 
 Galería de los diagramas exportados: [Entregas y Evidencias](Entregas-y-Evidencias). Casos de prueba y cobertura: [Informes de pruebas](Informes-de-pruebas).
 

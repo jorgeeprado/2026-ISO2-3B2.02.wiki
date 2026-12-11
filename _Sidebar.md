@@ -10,6 +10,7 @@
 **Documentación PUD / SCMP**
 
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/requisitos.svg" width="16" align="absmiddle" alt=""> [Requisitos y casos de uso](Requisitos-y-casos-de-uso)<br>
+<img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/requisitos.svg" width="16" align="absmiddle" alt=""> [Especificación de los 24 CU](Especificacion-de-casos-de-uso)<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/calendario.svg" width="16" align="absmiddle" alt=""> [Planificación](Planificación)<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/git.svg" width="16" align="absmiddle" alt=""> [Gestión de configuración](Gestión-de-Configuración)<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/decisiones.svg" width="16" align="absmiddle" alt=""> [Decisiones (D-001–D-052)](Decisiones)<br>
