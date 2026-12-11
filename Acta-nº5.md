@@ -1,14 +1,14 @@
 # Acta nº 5
 
-> ⚠️ **BORRADOR TRAZABLE (pendiente de validar lista exacta de asistentes por el equipo).**
-
-**Asistentes (a validar):** Jorge Prado Novillo, Javier Gómez-Lobo Ramírez, Carlos de la Dueña Marques, Pablo Sánchez Orozco, Marcos Díaz-Pavón Romero, Inés Ballesteros Ontalba, Pedro de la Fuente Pintado.
+**Asistentes:** Jorge Prado Novillo, Javier Gómez-Lobo Ramírez, Carlos de la Dueña Marques, Pablo Sánchez Orozco, Marcos Díaz-Pavón Romero, Inés Ballesteros Ontalba, Pedro de la Fuente Pintado.
 
 **Título:** Reestructuración física Cliente-Servidor (`frontend` / `backend`, D-032) e integración de Módulo 5
 
 **Fecha:** 22/11/2026
 
-**Faltas de asistencia:** *(Pendiente de confirmar)*
+**Faltas de asistencia:** ninguna (asisten los 7 integrantes).
+
+**Estado:** ✅ Validada por el Coordinador (Jorge Prado Novillo) el 11/12/2026 · **Versión trazable en repositorio:** [`docs/actas/Acta-05-2026-11-22.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/actas/Acta-05-2026-11-22.md)
 
 ---
 

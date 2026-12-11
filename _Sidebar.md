@@ -15,7 +15,7 @@
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/git.svg" width="16" align="absmiddle" alt=""> [Gestión de configuración](Gestión-de-Configuración)<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/decisiones.svg" width="16" align="absmiddle" alt=""> [Decisiones (D-001–D-057)](Decisiones)<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/equipo.svg" width="16" align="absmiddle" alt=""> [Equipo y roles](Equipo-y-roles)<br>
-<img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/actas.svg" width="16" align="absmiddle" alt=""> [Actas (nº 1–8)](Actas-de-reuniones)<br>
+<img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/actas.svg" width="16" align="absmiddle" alt=""> [Actas (nº 1–17)](Actas-de-reuniones)<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/guia.svg" width="16" align="absmiddle" alt=""> [Buenas prácticas](Guia-Buenas-Practicas-y-Flujo-Git)<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/autoevaluacion.svg" width="16" align="absmiddle" alt=""> [Autoevaluación](Autoevaluación-y-experiencia)
 

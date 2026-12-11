@@ -38,7 +38,7 @@
 </tr>
 <tr>
 <td valign="top"><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/wiki/Equipo-y-roles"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/equipo.svg" width="44" alt=""></a><br><b><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/wiki/Equipo-y-roles">Equipo y roles</a></b><br><sub>Los 7 integrantes, sus módulos y la matriz de revisión por pares.</sub></td>
-<td valign="top"><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/wiki/Actas-de-reuniones"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/actas.svg" width="44" alt=""></a><br><b><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/wiki/Actas-de-reuniones">Actas de reuniones</a></b><br><sub>Actas nº 1 a nº 8, con decisiones, compromisos y errores detectados.</sub></td>
+<td valign="top"><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/wiki/Actas-de-reuniones"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/actas.svg" width="44" alt=""></a><br><b><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/wiki/Actas-de-reuniones">Actas de reuniones</a></b><br><sub>Actas nº 1 a nº 17: coordinación y reuniones de cada equipo de la Entrega 2, con decisiones, compromisos y errores detectados.</sub></td>
 <td valign="top"><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/wiki/Guia-Buenas-Practicas-y-Flujo-Git"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/guia.svg" width="44" alt=""></a><br><b><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/wiki/Guia-Buenas-Practicas-y-Flujo-Git">Buenas prácticas y flujo Git</a></b><br><sub>Contratos comunes, flujo de una PR paso a paso y modelado en Visual Paradigm.</sub></td>
 </tr>
 <tr>
@@ -55,7 +55,7 @@
 | **11/12** | Especificación de los 24 CU en Visual Paradigm y en la wiki, y `SESCAM.vpp` versionado en `docs/diagramas/` ([#104](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/104) y [#70](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/70), [PR #126](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/126) en revisión) | Jorge |
 | **12/12** | Horas reales en cada issue y autoevaluaciones (autocrítica y uso de IA) ([#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71)) | Todo el equipo |
 | **13/12** | Release `v1.0.0`: rama `release/v1.0.0`, versiones Maven a `1.0.0`, merge a `main` y etiqueta ([#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72)) | Jorge |
-| **14/12** | Entrega 2, Paso 3: fusionar las PR del P1 y del P2 y completar el informe del P3 ([#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76)–[#78](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/78)) | Pareja 1, Pareja 2 y Equipo 3 |
+| **14/12** | Entrega 2: los tres pasos ya están hechos ([actas nº 9 a nº 17](Actas-de-reuniones)); falta pasar `develop` a `main` en los tres repositorios de Testing ([#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76)–[#78](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/78)) | Pareja 1, Pareja 2 y Equipo 3 |
 | **15/12** | Memoria única de la Entrega 2, ZIP en el Campus Virtual y wiki de la Parte Testing ([#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79)) | Jorge |
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/documento.svg" width="30" align="absmiddle" alt=""> Documentos del repositorio (`develop`)

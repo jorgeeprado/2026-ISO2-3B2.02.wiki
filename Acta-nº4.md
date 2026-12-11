@@ -1,14 +1,14 @@
 # Acta nº 4
 
-> ⚠️ **BORRADOR TRAZABLE (pendiente de validar lista exacta de asistentes por el equipo).**
-
-**Asistentes (a validar):** Jorge Prado Novillo, Javier Gómez-Lobo Ramírez, Carlos de la Dueña Marques, Pablo Sánchez Orozco, Marcos Díaz-Pavón Romero, Inés Ballesteros Ontalba, Pedro de la Fuente Pintado.
+**Asistentes:** Jorge Prado Novillo, Javier Gómez-Lobo Ramírez, Carlos de la Dueña Marques, Pablo Sánchez Orozco, Marcos Díaz-Pavón Romero, Inés Ballesteros Ontalba, Pedro de la Fuente Pintado.
 
 **Título:** Consolidación de Módulo 2 (`CU-06`) y desarrollo de seguridad y auditoría (Módulo 5)
 
 **Fecha:** 18/11/2026
 
-**Faltas de asistencia:** *(Pendiente de confirmar)*
+**Faltas de asistencia:** ninguna (asisten los 7 integrantes).
+
+**Estado:** ✅ Validada por el Coordinador (Jorge Prado Novillo) el 11/12/2026 · **Versión trazable en repositorio:** [`docs/actas/Acta-04-2026-11-18.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/actas/Acta-04-2026-11-18.md)
 
 ---
 

@@ -1,14 +1,14 @@
 # Acta nº 3
 
-> ⚠️ **BORRADOR TRAZABLE (pendiente de validar lista exacta de asistentes por el equipo).**
-
-**Asistentes (a validar):** Jorge Prado Novillo, Javier Gómez-Lobo Ramírez, Carlos de la Dueña Marques, Pablo Sánchez Orozco, Marcos Díaz-Pavón Romero, Inés Ballesteros Ontalba, Pedro de la Fuente Pintado.
+**Asistentes:** Jorge Prado Novillo, Javier Gómez-Lobo Ramírez, Carlos de la Dueña Marques, Pablo Sánchez Orozco, Marcos Díaz-Pavón Romero, Inés Ballesteros Ontalba, Pedro de la Fuente Pintado.
 
 **Título:** Cierre del Bloque 1 e integración de Oleadas 1 y 2 en `develop`
 
 **Fecha:** 13/11/2026
 
-**Faltas de asistencia:** *(Pendiente de confirmar)*
+**Faltas de asistencia:** ninguna (asisten los 7 integrantes).
+
+**Estado:** ✅ Validada por el Coordinador (Jorge Prado Novillo) el 11/12/2026 · **Versión trazable en repositorio:** [`docs/actas/Acta-03-2026-11-13.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/actas/Acta-03-2026-11-13.md)
 
 ---
 
