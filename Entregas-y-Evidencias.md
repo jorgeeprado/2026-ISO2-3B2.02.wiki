@@ -8,9 +8,9 @@
 | Carpeta | Contenido | Estado |
 | :--- | :--- | :--- |
 | <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/documento.svg" width="20" align="absmiddle" alt=""> [`docs/entregas/entrega-1/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/entregas/entrega-1) | Memoria de la **Entrega 1** ([`ISOFT2-26-27-ET.01-2026-ISO2-3B2.02.pdf`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/entregas/entrega-1/ISOFT2-26-27-ET.01-2026-ISO2-3B2.02.pdf)) | ✅ Subida |
-| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/testing.svg" width="20" align="absmiddle" alt=""> [`docs/entregas/entrega-2/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/entregas/entrega-2) | PDF teóricos `P1`–`P3` (los tres ya copiados, PR #124 y #125) y memoria única de la **Entrega 2 · Testing** (15/12/2026) | 🟡 Falta la memoria y el ZIP ([Parte Testing](Parte-Testing), [#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79)) |
+| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/testing.svg" width="20" align="absmiddle" alt=""> [`docs/entregas/entrega-2/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/entregas/entrega-2) | Memoria única PDF (`51` págs. para Moodle), ZIP completo y PDFs `P1`–`P3` actualizados con `#77`/`#78` | ✅ En `develop` (pendiente subida a Moodle el 15/12, [Parte Testing](Parte-Testing), [#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79)) |
 | <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/uml.svg" width="20" align="absmiddle" alt=""> [`docs/diagramas/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas) | `SESCAM.vpp` + `.puml` + `.png`: casos de uso, diseño, estados y diagramas por caso de uso | ✅ 115 diagramas: Fase 1 y 2 y los 7 módulos (PNG exportados de VP, `D-055`) · `SESCAM.vpp` con la especificación de los 24 CU (`D-056`) |
-| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/imagenes.svg" width="20" align="absmiddle" alt=""> [`docs/imagenes/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/imagenes) | Capturas: CI en verde, JaCoCo, Ruleset, tablero Kanban y portal web | ✅ 5 de 6 en `develop` · falta la de Visual Paradigm |
+| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/imagenes.svg" width="20" align="absmiddle" alt=""> [`docs/imagenes/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/imagenes) | Capturas: CI en verde, JaCoCo, Ruleset, tablero Kanban, Visual Paradigm y portal web | ✅ 6 de 6 en `develop` (`visual-paradigm-teamwork.png` integrada con la [PR #126](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/126)) |
 | <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/manual.svg" width="20" align="absmiddle" alt=""> [`docs/manual/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/manual) | Manual de usuario del Portal Web por perfil, con 6 capturas reales | ✅ En `develop` desde la [PR #105](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/105), revisado el 11/12 |
 | <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/actas.svg" width="20" align="absmiddle" alt=""> [`docs/actas/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/actas) | Actas nº 1 a nº 8 | ✅ Al día (Acta nº 7 corregida en la PR #105) |
 
@@ -125,17 +125,22 @@ Los diagramas por caso de uso de los demás módulos (96 PNG exportados de Visua
 <td align="center"><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/imagenes/ruleset-ramas-protegidas.png"><img src="https://raw.githubusercontent.com/jorgeeprado/2026-ISO2-3B2.02/develop/docs/imagenes/ruleset-ramas-protegidas.png" width="380" alt="Ruleset que protege main y develop"></a><br><sub>Ruleset de <code>main</code> y <code>develop</code></sub></td>
 <td align="center"><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/imagenes/tablero-kanban-github.png"><img src="https://raw.githubusercontent.com/jorgeeprado/2026-ISO2-3B2.02/develop/docs/imagenes/tablero-kanban-github.png" width="380" alt="Tablero Kanban de GitHub Projects"></a><br><sub>Tablero Kanban <i>(se repetirá al cierre)</i></sub></td>
 </tr>
+<tr>
+<td align="center"><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/imagenes/visual-paradigm-teamwork.png"><img src="https://raw.githubusercontent.com/jorgeeprado/2026-ISO2-3B2.02/develop/docs/imagenes/visual-paradigm-teamwork.png" width="380" alt="Proyecto SESCAM.vpp en Visual Paradigm 18.1"></a><br><sub>Visual Paradigm 18.1 · <code>SESCAM.vpp</code> (115 diagramas)</sub></td>
+<td align="center"><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/manual/manual-usuario-sescam.md"><img src="https://raw.githubusercontent.com/jorgeeprado/2026-ISO2-3B2.02/develop/docs/imagenes/portal-web-sescam.png" width="380" alt="Portal Web SESCAM perfil MEDICO"></a><br><sub>Portal Web SESCAM (perfil <code>MEDICO</code>)</sub></td>
+</tr>
 </table>
 
-Las capturas del Portal Web están en [Demo Web y ejecución](Demo-Web-y-Ejecucion#capturas-del-portal). La de Visual Paradigm y la nueva del tablero se harán al cerrar el proyecto, con el modelo ya especificado y versionado.
+Las capturas del Portal Web están en [Demo Web y ejecución](Demo-Web-y-Ejecucion#capturas-del-portal) y la de Visual Paradigm ya figura en `docs/imagenes/` ([PR #126](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/126)). Al cerrar `#71` y `#72` se renovará únicamente la captura final del tablero Kanban.
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/backlog.svg" width="28" align="absmiddle" alt=""> 5. Lista de comprobación de las entregas
 
 - [x] PDF de la **Entrega 1** en `docs/entregas/entrega-1/`.
-- [x] Capturas de CI, JaCoCo, Ruleset y tablero en `docs/imagenes/`.
+- [x] Capturas de CI, JaCoCo, Ruleset, tablero, Portal Web y Visual Paradigm en `docs/imagenes/`.
 - [x] Diagramas de la Fase 1 y la Fase 2 en `docs/diagramas/` (PR #95 y PR #97).
 - [x] Captura del portal y manual de usuario (PR #105, fusionada el 05/12).
 - [x] Diagramas por caso de uso de los 7 módulos (#98–#103, PR #120 y #122, 09/12) y especificación de los 24 CU en la wiki y en VP (#104, 11/12).
-- [ ] Capturas finales de Visual Paradigm y del tablero, al cerrar el proyecto.
-- [x] Los 3 PDF de la Entrega 2 (`P1`, `P2`, `P3`) en `docs/entregas/entrega-2/` (PR #124 y #125).
-- [ ] **Entrega 2 (15/12/2026):** memoria única y ZIP en el Campus Virtual, enlazados también desde [Parte Testing](Parte-Testing) (#79).
+- [x] `SESCAM.vpp` (115 diagramas) versionado y captura de Visual Paradigm subida (PR #126, 11/12).
+- [ ] Recaptura final del tablero Kanban al cerrar `#71` y `#72` para `v1.0.0`.
+- [x] Los 3 PDF de la Entrega 2 (`P1`, `P2`, `P3`), la memoria única (`51` págs.) y el ZIP en `docs/entregas/entrega-2/` (actualizados el 11/12 con `#77`/`#78`).
+- [ ] **Entrega 2 (15/12/2026):** subida del PDF único a Moodle (*Subir Trabajo Teoría 2*), aceptación de la profesora en P2 y correo final a prácticas ([#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79)).
