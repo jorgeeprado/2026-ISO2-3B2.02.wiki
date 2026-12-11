@@ -58,7 +58,7 @@ El 11/12 se completaron los PDF del P2 y del P3 (portada con usuarios de GitHub 
 - **P2:** [PR #7](https://github.com/PabloSanchezOr/ISO2-2026-Grupo3B2.02-Testing-P2/pull/7), que incluye la [#6](https://github.com/PabloSanchezOr/ISO2-2026-Grupo3B2.02-Testing-P2/pull/6) con el uso de IA en el README.
 - **P3:** [PR #7](https://github.com/Neesii/ISO2-2026-Grupo3B2.02-Testing-P3/pull/7).
 
-Quedan por fusionar las PR a `main` del [P2 (#8)](https://github.com/PabloSanchezOr/ISO2-2026-Grupo3B2.02-Testing-P2/pull/8) y del [P3 (#6)](https://github.com/Neesii/ISO2-2026-Grupo3B2.02-Testing-P3/pull/6).
+Ese mismo día se llevaron a `main` el P2 ([PR #8](https://github.com/PabloSanchezOr/ISO2-2026-Grupo3B2.02-Testing-P2/pull/8)) y el P3 ([PR #6](https://github.com/Neesii/ISO2-2026-Grupo3B2.02-Testing-P3/pull/6)). Así, los tres repositorios tienen en `main` el código, los tests, el enunciado y el PDF, sin `target/`.
 
 Cada paso tiene su acta, con las fechas de trabajo y de entrega sacadas de los commits, las PR y las issues: [Actas nº 9 a nº 17](Actas-de-reuniones).
 
