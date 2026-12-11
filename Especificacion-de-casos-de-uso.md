@@ -746,7 +746,7 @@
 
 **Flujos alternativos**
 - **A1 (paso 2):** el turno no existe → `IllegalArgumentException`; no está libre → `IllegalStateException`.
-- **A2 (paso 3):** el turno empieza dentro de más de 48 horas → no se reasigna y se devuelve vacío; el hueco sigue el circuito normal de CU-13.
+- **A2 (paso 3):** faltan más de 48 horas para el turno → no se reasigna y se devuelve vacío; el hueco sigue el circuito normal de CU-13.
 - **A3 (paso 5):** no hay candidatos → se devuelve vacío.
 - **A4 (pasos 4 y 6):** la lista de espera devuelve candidatos nulos o sin solicitud, o CU-13 no devuelve la cita → `IllegalStateException`.
 

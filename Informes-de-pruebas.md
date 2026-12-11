@@ -1,14 +1,15 @@
 # <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/tests.svg" width="34" align="absmiddle" alt=""> Informes de pruebas, diseño de casos y cobertura (Surefire y JaCoCo)
 
 > **Prácticas de referencia:** S.02.07 (integración continua con Maven) · S.04.01 (diseño de pruebas JUnit y CI) · S.04.02 (informes Surefire y JaCoCo)
-> **Última medición:** 05/12/2026 sobre `develop` (`286f238`, tras fusionar las PR #105, #108 y #109) con `mvn -B clean verify`, Java 17
+> **Última build de la CI:** 11/12/2026 sobre `develop` (`8063308`, tras fusionar las PR #120, #122, #124 y #125): **647 tests en verde** y el `check` de JaCoCo cumplido en los 8 módulos con lógica  
+> **Última medición completa de cobertura:** 05/12/2026 sobre `286f238` con `mvn -B clean verify`, Java 17. Después solo han cambiado los Módulos 2 y 3, cuyas cifras nuevas se indican en la tabla
 > **Workflow de CI:** [`.github/workflows/maven.yml` (*Build con Maven*)](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/.github/workflows/maven.yml) · **Entrega 2:** [Parte Testing](Parte-Testing)
 
 <table>
 <tr>
-<td align="center" width="25%"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/tests.svg" width="40" alt=""><br><b>605</b><br><sub>tests en verde, 0 fallos</sub></td>
-<td align="center" width="25%"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/cobertura.svg" width="40" alt=""><br><b>91,47 %</b><br><sub>instrucciones cubiertas</sub></td>
-<td align="center" width="25%"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/codigo.svg" width="40" alt=""><br><b>77,37 %</b><br><sub>ramas cubiertas</sub></td>
+<td align="center" width="25%"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/tests.svg" width="40" alt=""><br><b>647</b><br><sub>tests en verde, 0 fallos (CI, 11/12)</sub></td>
+<td align="center" width="25%"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/cobertura.svg" width="40" alt=""><br><b>91,47 %</b><br><sub>instrucciones cubiertas (05/12)</sub></td>
+<td align="center" width="25%"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/codigo.svg" width="40" alt=""><br><b>77,37 %</b><br><sub>ramas cubiertas (05/12)</sub></td>
 <td align="center" width="25%"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/ci.svg" width="40" alt=""><br><b>8 / 8</b><br><sub>módulos sobre el umbral del 80 %</sub></td>
 </tr>
 </table>
@@ -35,30 +36,32 @@ Dónde quedan los informes:
 > [!IMPORTANT]
 > Mide siempre con `clean`. Sin él, Surefire puede ejecutar tests ya borrados del código que siguen compilados en `target/`: el 04/12 un build sin `clean` dio 607 tests porque seguía ejecutando un test antiguo del catálogo (`CatalogoServiceImplTest`). La cifra real ese día era **599**.
 
-## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/cobertura.svg" width="28" align="absmiddle" alt=""> 2. Resultados por módulo (605 tests en verde)
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/cobertura.svg" width="28" align="absmiddle" alt=""> 2. Resultados por módulo (647 tests en verde)
 
-Medido en los informes de Surefire y en `target/site/jacoco/jacoco.csv` de cada módulo (0 fallos, 0 errores, 0 omitidos):
+Tests: build de la CI del 11/12 (0 fallos, 0 errores, 0 omitidos). Cobertura: `target/site/jacoco/jacoco.csv` de la medición completa del 05/12, salvo en M2 y M3, que llevan la cifra de su última PR:
 
 | Módulo Maven | Tests | Instrucciones (JaCoCo) | Ramas | Líneas | Métodos | Umbral ≥ 80 % |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | `modulo-common-interfaces` | 3 | 7,49 % (165 / 2.204) | 0,00 % (0 / 80) | 51 / 615 | 16 / 347 | Solo informe *(DTO e interfaces sin lógica)* |
 | `backend/modulo-citas-agendas` (M1) | 156 | **87,36 %** (3.312 / 3.791) | 86,02 % (283 / 329) | 695 / 803 | 194 / 226 | ✅ |
-| `backend/modulo-prescripcion-seguimiento` (M2) | 26 | **98,73 %** (700 / 709) | 79,17 % (57 / 72) | 171 / 173 | 51 / 51 | ✅ |
-| `backend/modulo-realizacion-informes-dicom` (M3) | 68 | **92,96 %** (2.232 / 2.401) | 81,21 % (268 / 330) | 528 / 571 | 131 / 142 | ✅ |
+| `backend/modulo-prescripcion-seguimiento` (M2) | 62 | **97,87 %** | 84,69 % | — | — | ✅ *(09/12, [PR #121](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/121), `D-054`)* |
+| `backend/modulo-realizacion-informes-dicom` (M3) | 73 | **93,12 %** | 81,36 % | — | — | ✅ *(05/12, [PR #111](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/111) con 72 tests; [PR #107](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/107) añade 1)* |
 | `backend/modulo-notificaciones-calidad` (M4) | 139 | **97,71 %** (2.050 / 2.098) | 89,32 % (184 / 206) | 481 / 490 | 129 / 131 | ✅ |
 | `backend/modulo-usuarios-seguridad` (M5) | 126 | **86,69 %** (5.028 / 5.800) | 68,29 % (588 / 861) | 1.096 / 1.257 | 216 / 242 | ✅ |
 | `backend/modulo-catalogo-configuracion` (M6) | 39 | **100,00 %** (391 / 391) | 100,00 % (34 / 34) | 73 / 73 | 26 / 26 | ✅ |
 | `backend/modulo-analitica-estadisticas` (M7) | 30 | **97,13 %** (1.488 / 1.532) | 81,90 % (95 / 116) | 344 / 351 | 68 / 68 | ✅ |
 | `frontend` | 15 | **96,10 %** (1.949 / 2.028) | 75,29 % (64 / 85) | 359 / 369 | 129 / 134 | ✅ |
-| `integracion-e2e` | 3 | — | — | — | — | Sin JaCoCo *(suite E2E)* |
-| **Total de los 8 módulos con lógica** | **599** | **91,47 %** (17.150 / 18.750) | **77,37 %** (1.573 / 2.033) | **3.747 / 4.087** | **944 / 1.020** | ✅ **8 de 8** |
-| **Total del reactor (12 artefactos)** | **605** | — | — | — | — | ✅ `BUILD SUCCESS` (43,6 s en local) |
+| `integracion-e2e` | 4 | — | — | — | — | Sin JaCoCo *(suite E2E)* |
+| **Total de los 8 módulos con lógica** | **640** | **91,47 %** *(05/12, con 599 tests)* | **77,37 %** *(05/12)* | — | — | ✅ **8 de 8** en la CI del 11/12 |
+| **Total del reactor (12 artefactos)** | **647** | — | — | — | — | ✅ `BUILD SUCCESS` en *Build con Maven* (`8063308`) |
 
-**Cambios desde la medición anterior del 05/12 (599 tests):** cierre de `CU-01` en el Módulo 1 ([PR #108](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/108)): +6 tests de `AutogestionCitasServiceImpl` y el nuevo `AutogestionCitasController`. En `frontend`, el portal ya no compensa `listarCitasPorPaciente` (25 instrucciones menos). La [PR #109](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/109) solo añade diagramas.
+**Cambios desde el 05/12 (605 → 647 tests):** cierre de `CU-05`, `CU-06` y `CU-07` en el Módulo 2 con RBAC, auditoría y la suite `PrescripcionSeguimientoCalidadIso25010Test` (de 26 a 62 tests, [PR #121](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/121), `D-054`); alerta de `CU-24` antes del aviso al paciente (+4 en M3, [PR #111](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/111), `D-053`); estudio DICOM no válido → 400 (+1 en M3 y +1 E2E HTTP, [PR #107](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/107)).
+
+**Cambios del 05/12 (599 → 605 tests):** cierre de `CU-01` en el Módulo 1 ([PR #108](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/108)): +6 tests de `AutogestionCitasServiceImpl` y el nuevo `AutogestionCitasController`. En `frontend`, el portal ya no compensa `listarCitasPorPaciente` (25 instrucciones menos). La [PR #109](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/109) solo añade diagramas.
 
 **Cambios desde la medición del 03/12 (560 tests):** `CU-17` reescrito en el Módulo 6 (de 8 a 39 tests, [PR #96](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/96)), integración E2E y Portal Web (+4 en `frontend` y 3 en `integracion-e2e`, [PR #84](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84)) y una prueba más en el Módulo 4.
 
-**Lectura de las ramas:** el umbral del `pom.xml` se aplica a instrucciones. Tres módulos están por debajo del 80 % en ramas: M2 (79,17 %), M5 (68,29 %) y `frontend` (75,29 %). Es el siguiente margen de mejora de [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69).
+**Lectura de las ramas:** el umbral del `pom.xml` se aplica a instrucciones. M2 ya supera el 80 % en ramas (84,69 %). Siguen por debajo M5 (68,29 %) y `frontend` (75,29 %); es mejora opcional tras la release, porque el criterio del curso (instrucciones ≥ 80 %) se cumple.
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/requisitos.svg" width="28" align="absmiddle" alt=""> 3. Estrategia de Diseño de Casos de Prueba y Técnicas Aplicadas
 
@@ -88,12 +91,13 @@ Dado que combinar de forma cartesiana (*All-Combinations*) todos los parámetros
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/backlog.svg" width="28" align="absmiddle" alt=""> 4. Brechas pendientes de testing
 
-| Brecha | Dónde | Issue | Responsable | Fecha |
+| Brecha | Dónde | Referencia | Responsable | Estado |
 | :--- | :--- | :---: | :--- | :---: |
-| La alerta de `CU-24` no salía si fallaba el aviso al paciente (`RN-06`): ahora sale antes y los fallos se auditan, con 4 tests nuevos (611 tests junto con la PR #107) | `modulo-realizacion-informes-dicom` (M3) | [#110](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/110) · [PR #111](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/111) | Jorge | En revisión |
-| Suites `*CalidadIso25010Test` en M1, M2, M5 y M6, y `SescamClientViewTest` | Varios módulos y `frontend` | [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69) | Jorge y responsables de módulo | 11/12 |
-| Ramas por debajo del 80 % en M2, M5 y `frontend` | Esos tres módulos | [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69) | Responsables de módulo | 11/12 |
-| JaCoCo en `integracion-e2e` (opcional) | `integracion-e2e` | [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69) | Jorge | 11/12 |
-| Un estudio DICOM no válido devolvía 500 en el portal: corregido a 400, con un test E2E HTTP y otro unitario (+2 tests) | M3 y `integracion-e2e` | [PR #107](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/107) | Jorge | En revisión |
+| Suites `*CalidadIso25010Test` en M1, M5 y M6, y `SescamClientViewTest` | Esos módulos y `frontend` | [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69) (cerrada) | Responsables de módulo | Mejora opcional tras `v1.0.0` |
+| Ramas por debajo del 80 % en M5 y `frontend` | Esos dos módulos | [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69) (cerrada) | Responsables de módulo | Mejora opcional |
+| JaCoCo en `integracion-e2e` | `integracion-e2e` | [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69) (cerrada) | Jorge | Opcional |
+| `CU-13` no envía el recordatorio de cita de `CU-02`: no hay test que lo cubra porque el código no lo hace | M1 y M4 | `D-057` | Responsables del Módulo 1 y coordinador | Pendiente de decisión |
+
+Cerradas desde el 05/12: alerta de `CU-24` antes del aviso al paciente, con 4 tests ([PR #111](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/111), [#110](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/110)); estudio DICOM no válido → 400 en el portal, con un test unitario y otro E2E HTTP ([PR #107](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/107)); suite ISO 25010, RBAC y auditoría del Módulo 2 ([PR #121](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/121)). La issue [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69) (testing, cobertura y CI) se cerró el 05/12.
 
 Ya cerradas desde el 03/12: alineación de `CU-17` con `ICatalogoConfiguracionService` ([PR #96](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/96)) y suite E2E dentro del CI ([PR #84](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84)). El 05/12 se cerró `CU-01`: controlador, tests y `listarCitasPorPaciente` corregido ([PR #108](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/108), [#106](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/106)).

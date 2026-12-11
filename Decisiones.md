@@ -5,9 +5,9 @@
 
 ---
 
-## Resumen de decisiones registradas (`D-001` a `D-052`)
+## Resumen de decisiones registradas (`D-001` a `D-057`)
 
-> Estado a 05/12/2026: **49 decisiones**. `D-053` (orden de los envíos al firmar un informe) está en revisión en la [PR #111](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/111). La numeración salta de `D-027` a `D-031` (no existen `D-028`–`D-030`). El texto completo, con contexto, alternativas y consecuencias, está en [`DECISIONS.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DECISIONS.md).
+> Estado a 11/12/2026: **54 decisiones**, de `D-001` a `D-057`. Los números `D-028` a `D-030` no se usan: `D-028` y `D-029` entraron el 12/11 con marcadores de conflicto y se retiraron en el commit siguiente, y `D-030` no llegó a asignarse (lo explica la entrada «D-028 a D-030 · Numeración sin uso» de `DECISIONS.md`). El texto completo, con contexto, alternativas y consecuencias, está en [`DECISIONS.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DECISIONS.md).
 
 ### Bloque Fundacional (Iteración 0 — `Acta nº 1`)
 - **D-001 · Herramientas y Agentes IA:** VS Code + GitHub Copilot Chat + Gemini/Antigravity bajo enfoque *man-in-the-loop* y guardarraíles Markdown.
@@ -31,7 +31,7 @@
 - **D-017 a D-021 · Listas de espera (`CU-15`):** Copia inmutable en `EntradaListaEsperaDTO`, comparador determinista `OrdenListaEspera` (RN-01), separación ISP (`GestionListaEsperaService` / `CandidatosListaEsperaService`), reutilización de huecos de CU-14 y persistencia en memoria con `Clock`.
 - **D-022 a D-026 · Citación administrativa (`CU-13`):** Contratos segregados (`CitacionAdministrativaService`, `ConsultaCitasService`) frente a heredados, `CitaRegistro`, orquestación con compensación inversa, ciclo de estados y registro de saltos de orden.
 - **D-027 · Consulta de solicitudes y agendas (`CU-08`):** `ConsultaSolicitudesAgendasServiceImpl` delega en `IPrescripcionService` y `DisponibilidadAgendaService`.
-- **D-031 · Reasignación de huecos <48h (`CU-23`):** Ventana temporal estricta `(ahora, ahora + 48h)` con `Clock` inyectado, exclusión de solicitud cancelada y delegación obligatoria en `CitacionAdministrativaService`. *(Nota: numeración salta de D-027 a D-031 en `DECISIONS.md` histórico).*
+- **D-031 · Reasignación de huecos <48h (`CU-23`):** Ventana temporal estricta `(ahora, ahora + 48h)` con `Clock` inyectado, exclusión de solicitud cancelada y delegación obligatoria en `CitacionAdministrativaService`. *(Los números `D-028` a `D-030` quedaron sin uso; ver el aviso del principio).*
 
 ### Bloque Arquitectura Global, Módulo 3 y Gobierno SCMP (`Iteraciones 15, 16 y transversal` — Jorge Prado)
 - **D-032 · Reestructuración Física Cliente-Servidor (`RNF-11` / `RNF-09`):** Organización en `modulo-common-interfaces/` (raíz), `backend/` (7 módulos servidor) y `frontend/` (`SescamBackendGateway`, `SescamClientView`) con 0 dependencias entre Cliente y las implementaciones de Backend.
@@ -60,3 +60,14 @@
 
 ### Bloque Diagramas por caso de uso (`Iteración N.3`, #100 — Marcos Díaz-Pavón, PR [#109](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/109))
 - **D-052 · Diagramas por caso de uso del Módulo 4 (`CU-02`, `CU-04` y `CU-24`):** describen el código de `develop` en `docs/diagramas/modulo-notificaciones-calidad/` y actualizan los de `CU-04` con la encuesta única por cita (`D-043`). Los PNG son preliminares (PlantUML 1.2024.7) hasta exportarlos desde Visual Paradigm 18.1; la #100 sigue abierta hasta importarlos en `SESCAM.vpp`. Al revisarlos se detectó que la alerta de `CU-24` dependía del aviso al paciente (`RN-06`), tratado en #110.
+
+### Bloque Firma de informes (`Módulo 3`, `CU-09` y `CU-24` — Jorge Prado, PR [#111](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/111), [#110](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/110))
+- **D-053 · Orden y tolerancia a fallos de los envíos al firmar un informe:** tras firmar y auditar, primero sale la alerta de hallazgo crítico (`CU-24`, `RN-06`), después la publicación en la HCE y por último el aviso al paciente (`CU-02`). Un envío fallido no impide los siguientes, cada fallo se audita (`ALERTA_CU24_FALLIDA`, `AVISO_CU02_FALLIDO`) y al final se propaga el primero; el informe sigue firmado.
+
+### Bloque Prescripción y Seguimiento (`Módulo 2`, `CU-05`, `CU-06` y `CU-07` — Inés Ballesteros, [#99](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/99), PR [#121](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/121))
+- **D-054 · RBAC, auditoría y suite ISO 25010 sin cambiar el contrato común:** interfaz interna `IPrescripcionAutorizadaService` con el `usuarioId`, permisos de la matriz de `CU-18` verificados en dominio, auditoría síncrona antes de persistir y suite `PrescripcionSeguimientoCalidadIso25010Test`. El portal sigue usando el contrato común sin RBAC; llevar el control de acceso hasta el cliente queda como decisión de equipo.
+
+### Bloque Modelado en Visual Paradigm y especificación (`Iteración N.3`, [#70](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/70) y [#104](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/104) — Jorge Prado y responsables de módulo)
+- **D-055 · Diagramas por caso de uso en Visual Paradigm:** los `.puml` de cada módulo se importan en `SESCAM.vpp` como XML y los PNG de `docs/diagramas/` se exportan desde VP, no desde PlantUML (PR [#120](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/120) y [#122](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/122)). El modelo queda en 115 diagramas: 25 de casos de uso, 59 de clases, 24 de secuencia y 7 de estados.
+- **D-056 · Especificación textual de los 24 casos de uso:** se redacta a partir del código de `develop` y de los diagramas de secuencia, y se publica en la wiki ([Especificación de los 24 CU](Especificacion-de-casos-de-uso)) y en la descripción, precondiciones y postcondiciones de cada caso de uso de `SESCAM.vpp`. La copia de `SESCAM.vpp` se versiona en `docs/diagramas/`.
+- **D-057 · Desviación — el recordatorio de cita de `CU-02` no se envía desde `CU-13`:** `CitacionServiceImpl.asignarCita` no llama a `enviarRecordatorioCita`. La corrección (inyectar `INotificacionesCalidadService` en el Módulo 1 y conectarlo en `SescamApplicationBootstrap`) la deciden los responsables del Módulo 1 con el coordinador.

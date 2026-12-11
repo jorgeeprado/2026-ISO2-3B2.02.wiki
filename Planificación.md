@@ -29,13 +29,13 @@
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/release.svg" width="28" align="absmiddle" alt=""> 2. Calendario de Liberaciones (Releases SemVer y Milestones GitHub)
 
-| Milestone / Release | Fecha Objetivo | Alcance Funcional | Estado a 05/12/2026 |
+| Milestone / Release | Fecha Objetivo | Alcance Funcional | Estado a 11/12/2026 |
 | :--- | :---: | :--- | :--- |
 | **[v0.1.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/1) · Hito 0 (Inicio)** | 28/10/2026 *(plan.)* | Esqueleto multimódulo Maven, contratos compartidos, DTOs y guardarraíles SDD (`It. 0`). | ✅ **Cerrado (`1/1`)** — No publicada como release en GitHub (`D-045`); consolidada en `v0.4.0`. |
 | **[v0.2.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/2) · Hito 1 (Oleada 1)** | 04/11/2026 *(plan.)* | `CU-17` (Catálogo), `CU-18` (RBAC), `CU-12` (Pacientes) y `CU-14` (Agendas diarias). | ✅ **Hito cerrado (`4/4`)** el 05/12 — No publicada como release (`D-045`); `CU-17` (`#6`) integrada en `develop` vía [PR #96](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/96) el 03/12. |
 | **[v0.3.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/3) · Hito 2 (Oleada 2 - Bloque 1)** | 13/11/2026 *(plan.)* | `CU-06`, `CU-07` (Prescripción), `CU-15` (Listas espera), `CU-13` (Citación), `CU-01` y `CU-08`. | ✅ **Hito cerrado (`8/8`)** el 05/12 — No publicada como release (`D-045`); consolidada en `v0.4.0`. El cierre funcional de `CU-01` sigue en [#106](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/106). |
 | **[v0.4.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/4) · Hito 3 (Oleada 3)** | 27/11/2026 *(30/11)* | `CU-22`, `CU-10` (Realización), `CU-19` (Auditoría), `CU-02` (Notificaciones), `CU-09` (Informes/DICOM) y `CU-03` (Historial). | ✅ **Primera Release real liberada en `main`** — **[Release `v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0)** (PR #80, #81, #82). |
-| **[v1.0.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/5) · Hito Final (Oleada 4 + It. N + Ent. 2)** | 15/12/2026 | `CU-23`, `CU-24`, `CU-05`, `CU-04`, `CU-20`, `CU-11`, `CU-16`, `CU-21` + Iteración N (#68–#72) + Entrega 2 (#76–#79). | 🟡 **`8/25` cerradas**: toda la Oleada 4 integrada. Abiertas: Iteración N (#68–#72), Entrega 2 (#76–#79), diagramas por módulo (#98–#104) y `CU-01` (#106). `develop` en `0.5.0-SNAPSHOT` con `599` tests y E2E integrada (PR #84). Release prevista el 13/12 — Ver [Tablero Kanban y Roadmap](Tablero-Kanban-y-Roadmap). |
+| **[v1.0.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/5) · Hito Final (Oleada 4 + It. N + Ent. 2)** | 15/12/2026 | `CU-23`, `CU-24`, `CU-05`, `CU-04`, `CU-20`, `CU-11`, `CU-16`, `CU-21` + Iteración N (#68–#72) + Entrega 2 (#76–#79). | 🟡 **`23/31` cerradas**: Oleada 4, integración E2E y testing (#68, #69), diagramas por módulo (#98–#103) y `CU-01` (#106). Abiertas: modelado y especificación en Visual Paradigm ([#70](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/70), [#104](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/104)), horas y autoevaluaciones ([#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71)), release ([#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72)) y Entrega 2 ([#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76)–[#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79)). `develop` en `0.5.0-SNAPSHOT` con `647` tests. Release prevista el 13/12 — Ver [Tablero Kanban y Roadmap](Tablero-Kanban-y-Roadmap). |
 
 ---
 
@@ -74,7 +74,7 @@
 - **It. 24 (`CU-21`):** Generar estadísticas globales y cuadros de mando (`modulo-analitica-estadisticas`, Javier)
 
 ### Cierre del Proyecto — Fase de Transición (v1.0.0)
-- **It. N (`#68` a `#72`, `#98`–`#104`, `#106`):** Integración global E2E (`frontend` + `backend`, ✅ PR #84 el 04/12), pruebas T4/T5, cobertura JaCoCo ≥ 80% y CI (✅ PR #92), modelado Visual Paradigm (Fase 1 y 2 ✅, diagramas por módulo hasta el 09/12), manual de usuario (✅ PR #105), imputación de horas, cierre de `CU-01` (✅ PR #108, 05/12) y release final `v1.0.0` en `main` (13/12).
+- **It. N (`#68` a `#72`, `#98`–`#104`, `#106`):** Integración global E2E (`frontend` + `backend`, ✅ PR #84 el 04/12), pruebas T4/T5, cobertura JaCoCo ≥ 80 % y CI (✅ PR #92), modelado Visual Paradigm (Fase 1 y 2 ✅; diagramas por caso de uso de los 7 módulos ✅ el 09/12, PR #120 y #122, `D-055`; 115 diagramas en `SESCAM.vpp`), especificación de los 24 casos de uso en la wiki y en VP (✅ 11/12, `D-056`, [Especificación de los 24 CU](Especificacion-de-casos-de-uso)), manual de usuario (✅ PR #105, revisado el 11/12), cierre de `CU-01` (✅ PR #108, 05/12), imputación de horas y autoevaluaciones (#71, 12/12) y release final `v1.0.0` en `main` (#72, 13/12).
 
 ---
 

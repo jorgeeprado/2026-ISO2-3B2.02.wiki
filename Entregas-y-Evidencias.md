@@ -1,6 +1,6 @@
 # <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/carpeta.svg" width="34" align="absmiddle" alt=""> Entregas, modelado y evidencias visuales
 
-> **Estado a:** 05/12/2026 · **Grupo:** `3B2.02` · **Coordinación / SCMP:** Jorge Prado Novillo (`@jorgeeprado`)
+> **Estado a:** 11/12/2026 · **Grupo:** `3B2.02` · **Coordinación / SCMP:** Jorge Prado Novillo (`@jorgeeprado`)
 > Esta página reúne los PDF de las entregas, la galería de diagramas UML exportados de `SESCAM.vpp` y las capturas del proyecto. Todo vive en [`docs/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs), separado del código Java.
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/carpeta.svg" width="28" align="absmiddle" alt=""> 1. Estructura de `docs/` en el repositorio
@@ -8,10 +8,10 @@
 | Carpeta | Contenido | Estado |
 | :--- | :--- | :--- |
 | <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/documento.svg" width="20" align="absmiddle" alt=""> [`docs/entregas/entrega-1/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/entregas/entrega-1) | Memoria de la **Entrega 1** ([`ISOFT2-26-27-ET.01-2026-ISO2-3B2.02.pdf`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/entregas/entrega-1/ISOFT2-26-27-ET.01-2026-ISO2-3B2.02.pdf)) | ✅ Subida |
-| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/testing.svg" width="20" align="absmiddle" alt=""> [`docs/entregas/entrega-2/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/entregas/entrega-2) | PDF teóricos `P1`–`P3` y ZIP de la **Entrega 2 · Testing** (15/12/2026) | ⏳ En curso ([Parte Testing](Parte-Testing)) |
-| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/uml.svg" width="20" align="absmiddle" alt=""> [`docs/diagramas/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas) | `SESCAM.vpp` + `.puml` + `.png`: casos de uso, diseño, estados y diagramas por caso de uso | ✅ Fase 1 y 2 · 🟡 por módulo hasta el 09/12 |
-| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/imagenes.svg" width="20" align="absmiddle" alt=""> [`docs/imagenes/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/imagenes) | Capturas: CI en verde, JaCoCo, Ruleset y tablero Kanban | ✅ 4 de 6 en `develop` · la del portal en la [PR #105](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/105) · Visual Paradigm al final |
-| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/manual.svg" width="20" align="absmiddle" alt=""> `docs/manual/` | Manual de usuario del Portal Web por perfil, con 6 capturas reales | 🟡 En la [PR #105](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/105) |
+| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/testing.svg" width="20" align="absmiddle" alt=""> [`docs/entregas/entrega-2/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/entregas/entrega-2) | PDF teóricos `P1`–`P3` (los tres ya copiados, PR #124 y #125) y memoria única de la **Entrega 2 · Testing** (15/12/2026) | 🟡 Falta la memoria y el ZIP ([Parte Testing](Parte-Testing), [#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79)) |
+| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/uml.svg" width="20" align="absmiddle" alt=""> [`docs/diagramas/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas) | `SESCAM.vpp` + `.puml` + `.png`: casos de uso, diseño, estados y diagramas por caso de uso | ✅ 115 diagramas: Fase 1 y 2 y los 7 módulos (PNG exportados de VP, `D-055`) · `SESCAM.vpp` con la especificación de los 24 CU (`D-056`) |
+| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/imagenes.svg" width="20" align="absmiddle" alt=""> [`docs/imagenes/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/imagenes) | Capturas: CI en verde, JaCoCo, Ruleset, tablero Kanban y portal web | ✅ 5 de 6 en `develop` · falta la de Visual Paradigm |
+| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/manual.svg" width="20" align="absmiddle" alt=""> [`docs/manual/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/manual) | Manual de usuario del Portal Web por perfil, con 6 capturas reales | ✅ En `develop` desde la [PR #105](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/105), revisado el 11/12 |
 | <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/actas.svg" width="20" align="absmiddle" alt=""> [`docs/actas/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/actas) | Actas nº 1 a nº 8 | ✅ Al día (Acta nº 7 corregida en la PR #105) |
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/uml.svg" width="28" align="absmiddle" alt=""> 2. Inventario del modelado UML
@@ -22,9 +22,13 @@
 | **Diseño** | `01-diseno/` | 11 diagramas sobre los 174 tipos Java de `develop` | ✅ [PR #95](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/95) |
 | **Máquinas de estados** | `02-estados/` | 7 diagramas de los enumerados de estado reales | ✅ [PR #97](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/97) |
 | **Módulo 3** | `modulo-realizacion-informes-dicom/` | 16 diagramas: casos de uso, análisis (BCE), diseño (MVC) y secuencia de `CU-22`, `CU-10`, `CU-09` y `CU-03` | ✅ [PR #97](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/97) |
-| **Módulo 7** | `modulo-analitica-estadisticas/` | 12 `.puml` de `CU-11`, `CU-16` y `CU-21` | 🟡 Faltan los PNG ([#103](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/103)) |
-| **Módulo 4** | `modulo-notificaciones-calidad/` | 3 `.puml` de `CU-04` | 🟡 Faltan `CU-02` y `CU-24` ([#100](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/100)) |
-| **Módulos 1, 2, 5 y 6** | — | Diagramas por caso de uso | ⏳ [#98](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/98), [#99](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/99), [#101](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/101), [#102](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/102) |
+| **Módulo 1** | [`modulo-citas-agendas/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-citas-agendas) | 24 diagramas de `CU-01`, `CU-08`, `CU-13`, `CU-14`, `CU-15` y `CU-23`: casos de uso, análisis (BCE), diseño (MVC) y secuencia | ✅ [PR #118](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/118) · [#98](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/98) |
+| **Módulo 2** | [`modulo-prescripcion-seguimiento/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-prescripcion-seguimiento) | 12 diagramas de `CU-05`, `CU-06` y `CU-07`: casos de uso, análisis (BCE), diseño (MVC) y secuencia | ✅ [PR #121](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/121) · [#99](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/99) |
+| **Módulo 4** | [`modulo-notificaciones-calidad/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-notificaciones-calidad) | 12 diagramas de `CU-02`, `CU-04` y `CU-24`: casos de uso, análisis (BCE), diseño (MVC) y secuencia | ✅ [PR #109](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/109) · [#100](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/100) |
+| **Módulo 5** | [`modulo-usuarios-seguridad/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-usuarios-seguridad) | 16 diagramas de `CU-12`, `CU-18`, `CU-19` y `CU-20`: casos de uso, análisis (BCE), diseño (MVC) y secuencia | ✅ [PR #115](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/115) · [#101](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/101) |
+| **Módulo 6** | [`modulo-catalogo-configuracion/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-catalogo-configuracion) | 4 diagramas de `CU-17`: casos de uso, análisis (BCE), diseño (MVC) y secuencia | ✅ [PR #117](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/117) · [#102](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/102) |
+| **Módulo 7** | [`modulo-analitica-estadisticas/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-analitica-estadisticas) | 12 diagramas de `CU-11`, `CU-16` y `CU-21`: casos de uso, análisis (BCE), diseño (MVC) y secuencia | ✅ [PR #119](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/119) · [#103](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/103) |
+| **Especificación** | [`SESCAM.vpp`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/diagramas/SESCAM.vpp) y [wiki](Especificacion-de-casos-de-uso) | Descripción, precondiciones y postcondiciones de los 24 casos de uso | ✅ [#104](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/104) · `D-056` |
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/imagenes.svg" width="28" align="absmiddle" alt=""> 3. Galería de diagramas UML de `develop`
 
@@ -108,6 +112,8 @@ Pulsa una miniatura para abrir el PNG a tamaño completo. Las imágenes se carga
 
 </details>
 
+Los diagramas por caso de uso de los demás módulos (96 PNG exportados de Visual Paradigm) están en el README de cada carpeta: [Módulo 1](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-citas-agendas), [Módulo 2](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-prescripcion-seguimiento), [Módulo 4](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-notificaciones-calidad), [Módulo 5](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-usuarios-seguridad), [Módulo 6](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-catalogo-configuracion), [Módulo 7](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas/modulo-analitica-estadisticas). El índice completo está en [`docs/diagramas/README.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/diagramas/README.md).
+
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/evidencias.svg" width="28" align="absmiddle" alt=""> 4. Capturas del proyecto
 
 <table>
@@ -121,7 +127,7 @@ Pulsa una miniatura para abrir el PNG a tamaño completo. Las imágenes se carga
 </tr>
 </table>
 
-Las capturas del Portal Web están en [Demo Web y ejecución](Demo-Web-y-Ejecucion#capturas-del-portal). La de Visual Paradigm y la nueva del tablero se harán al final, cuando el modelo y el tablero estén cerrados.
+Las capturas del Portal Web están en [Demo Web y ejecución](Demo-Web-y-Ejecucion#capturas-del-portal). La de Visual Paradigm y la nueva del tablero se harán al cerrar el proyecto, con el modelo ya especificado y versionado.
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/backlog.svg" width="28" align="absmiddle" alt=""> 5. Lista de comprobación de las entregas
 
@@ -129,6 +135,7 @@ Las capturas del Portal Web están en [Demo Web y ejecución](Demo-Web-y-Ejecuci
 - [x] Capturas de CI, JaCoCo, Ruleset y tablero en `docs/imagenes/`.
 - [x] Diagramas de la Fase 1 y la Fase 2 en `docs/diagramas/` (PR #95 y PR #97).
 - [x] Captura del portal y manual de usuario (PR #105, fusionada el 05/12).
-- [ ] Diagramas por módulo (#98–#104) y especificación de los 24 CU (09/12–11/12). Los del Módulo 4 ya están en PlantUML (PR #109).
+- [x] Diagramas por caso de uso de los 7 módulos (#98–#103, PR #120 y #122, 09/12) y especificación de los 24 CU en la wiki y en VP (#104, 11/12).
 - [ ] Capturas finales de Visual Paradigm y del tablero, al cerrar el proyecto.
-- [ ] **Entrega 2 (15/12/2026):** los 3 PDF (`P1`, `P2`, `P3`) y el ZIP en `docs/entregas/entrega-2/`, enlazados también desde [Parte Testing](Parte-Testing).
+- [x] Los 3 PDF de la Entrega 2 (`P1`, `P2`, `P3`) en `docs/entregas/entrega-2/` (PR #124 y #125).
+- [ ] **Entrega 2 (15/12/2026):** memoria única y ZIP en el Campus Virtual, enlazados también desde [Parte Testing](Parte-Testing) (#79).

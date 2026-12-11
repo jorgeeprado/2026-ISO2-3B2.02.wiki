@@ -1,8 +1,8 @@
 # <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/portal.svg" width="34" align="absmiddle" alt=""> Demo Web Cliente-Servidor y guía de ejecución
 
-> **Estado a 05/12/2026:**
+> **Estado a 11/12/2026** (`develop` en `8063308`, 647 tests en verde):
 > - **Release [`v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0) (en `main`):** Cierre estable de la **Oleada 3 / Módulo 3** (`CU-22`, `CU-10`, `CU-19`, `CU-02`, `CU-09`, `CU-03`, `97ea2ca`). *(Las versiones `v0.1.0–v0.3.0` no llegaron a publicarse como tags y quedan registradas como desviación en [Decisiones](Decisiones) `D-045`).*
-> - **Integración E2E y Portal Web ([PR #84](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84) fusionada en `develop` el 04/12 · Issue [#68](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/68), que se cierra con la release en `main`):** Ensambla el frontend completo con los 7 módulos reales del backend y levanta una aplicación web interactiva en `http://127.0.0.1:8080`.
+> - **Integración E2E y Portal Web ([PR #84](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84) fusionada en `develop` el 04/12 · Issue [#68](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/68), cerrada el 05/12; llega a `main` con la release `v1.0.0` del 13/12, [#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72)):** Ensambla el frontend completo con los 7 módulos reales del backend y levanta una aplicación web interactiva en `http://127.0.0.1:8080`.
 > - **Manual de usuario por perfil**, con capturas reales: [`docs/manual/manual-usuario-sescam.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/manual/manual-usuario-sescam.md) (integrado con la [PR #105](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/105)).
 
 ---
@@ -117,9 +117,10 @@ Tomadas el 04/12/2026 sobre `develop` con el portal real (`SescamDemoApplication
 2. **Opciones del menú sin pantalla:** consentimiento, seguimiento periódico, reprogramación y cancelación de citas, reasignación de huecos, altas de pacientes, gestión de usuarios y conectores están implementados y probados en el backend, pero el portal aún no los expone.
 3. **Datos en memoria:** se pierden al detener el portal; la agenda precargada solo existe para el día siguiente al arranque.
 4. **Cuadro de mando sobre datos de ejemplo:** las prescripciones y citas hechas en el portal no lo actualizan.
-5. **Estudio DICOM no válido:** el portal devolvía 500 en vez de 400. Está corregido en la [PR #107](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/107), en revisión.
+5. **Acceso local:** el portal solo escucha en `127.0.0.1`.
+6. **Sin recordatorio de cita:** al asignar una cita no se envía el recordatorio de `CU-02` (`D-057`); en el buzón del paciente solo aparecen los avisos de informe disponible.
 
-> Resuelta el 05/12: la consulta de citas del paciente (`CU-01`). El Módulo 1 recorre las solicitudes del paciente ([PR #108](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/108)) y el portal llama directamente a `listarCitasPorPaciente`.
+> Resueltas el 05/12: un estudio DICOM no válido devuelve 400 en lugar de 500 ([PR #107](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/107)), y la consulta de citas del paciente (`CU-01`). El Módulo 1 recorre las solicitudes del paciente ([PR #108](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/108)) y el portal llama directamente a `listarCitasPorPaciente`.
 
 ---
 
