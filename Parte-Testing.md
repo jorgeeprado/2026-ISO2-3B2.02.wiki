@@ -62,7 +62,7 @@ Ese mismo día se llevaron a `main` el P2 ([PR #8](https://github.com/PabloSanch
 
 Cada paso tiene su acta, con las fechas de trabajo y de entrega sacadas de los commits, las PR y las issues: [Actas nº 9 a nº 17](Actas-de-reuniones).
 
-**Memoria única y ZIP.** La profesora pidió el 08/12 un único documento con los tres problemas, el reparto con los usuarios de GitHub y el uso de IA explicado en detalle. Es [`ISO2-2026-Grupo3B2.02-Testing.pdf`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/entregas/entrega-2/ISO2-2026-Grupo3B2.02-Testing.pdf), de 51 páginas, y tiene:
+**Memoria única y ZIP.** La profesora pidió el 08/12 un único documento con los tres problemas, el reparto con los usuarios de GitHub y el uso de IA explicado en detalle. Es [`ISO2-2026-Grupo3B2.02-Testing.pdf`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/entregas/entrega-2/ISO2-2026-Grupo3B2.02-Testing.pdf), de 52 páginas, y tiene:
 
 - portada con los 7 componentes y su usuario de GitHub;
 - reparto y reuniones;
@@ -72,7 +72,7 @@ Cada paso tiene su acta, con las fechas de trabajo y de entrega sacadas de los c
 - uso de la IA de los nueve pasos;
 - las tres resoluciones como anexos.
 
-Es [`ISO2-2026-Grupo3B2.02-Testing.pdf`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/entregas/entrega-2/ISO2-2026-Grupo3B2.02-Testing.pdf), de 51 páginas, y por indicación docente del 11/12 se sube este **único fichero PDF** en Moodle (*Subir Trabajo Teoría 2*) el 15/12. En la misma carpeta [`docs/entregas/entrega-2/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/entregas/entrega-2) queda archivado también [`ISO2-2026-Grupo3B2.02-Testing.zip`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/entregas/entrega-2/ISO2-2026-Grupo3B2.02-Testing.zip) con los tres PDF sueltos y la copia completa. Tanto la memoria única como `ISO2-2026-Grupo3B2.02-Testing-P2.pdf` y el ZIP han sido regenerados el 11/12 tras recibir las aclaraciones de [#77](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/77) y [#78](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/78).
+Es [`ISO2-2026-Grupo3B2.02-Testing.pdf`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/entregas/entrega-2/ISO2-2026-Grupo3B2.02-Testing.pdf), de 52 páginas, y por indicación docente del 11/12 se sube este **único fichero PDF** en Moodle (*Subir Trabajo Teoría 2*) el 15/12. En la misma carpeta [`docs/entregas/entrega-2/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/entregas/entrega-2) queda archivado también [`ISO2-2026-Grupo3B2.02-Testing.zip`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/entregas/entrega-2/ISO2-2026-Grupo3B2.02-Testing.zip) con los tres PDF sueltos y la copia completa. Tanto la memoria única como `ISO2-2026-Grupo3B2.02-Testing-P2.pdf` y el ZIP han sido regenerados el 11/12 tras recibir las aclaraciones de [#77](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/77) y [#78](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/78) y describen en prosa tanto el código y las respuestas a los supuestos abiertos como el diseño de casos.
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/calendario.svg" width="28" align="absmiddle" alt=""> 4. Calendario e instrucciones por equipo
 
@@ -83,7 +83,7 @@ Las instrucciones completas de cada equipo están en su issue: Pareja 1 en [#76]
 | **Lun 07/12** | Paso 1 | Los 3 repositorios creados, públicos y compartidos, con el programa en `develop`, un README con las decisiones y la wiki creada |
 | **Jue 10/12** | Paso 2 | Los 3 PDF con los 10 apartados de ET.02.01, en `docs/` de cada repositorio y enlazados en su wiki |
 | **Lun 14/12** | Paso 3 | Tests de los apartados 5 a 8 en la rama `hotfix`, `mvn clean verify site` en verde con JaCoCo ≥ 80 % y la página «Informe de pruebas» en cada wiki |
-| **Mar 15/12** | Entrega | El coordinador sube una sola vez a Moodle el **PDF de la memoria única** (*Subir Trabajo Teoría 2*, 51 págs.) y envía el correo final a prácticas |
+| **Mar 15/12** | Entrega | El coordinador sube una sola vez a Moodle el **PDF de la memoria única** (*Subir Trabajo Teoría 2*, 52 págs.) y envía el correo final a prácticas |
 
 Las fechas intermedias son del grupo, no del enunciado. El Paso 1 se movió del 05/12 al 07/12 porque el 05/12 aún no había ningún repositorio creado.
 
@@ -93,7 +93,7 @@ Las fechas intermedias son del grupo, no del enunciado. El Paso 1 se movió del 
 2. **Ramas:** el código va en `develop`. Los tests JUnit de los apartados 5 a 8 de ET.02.01 van en la rama **`hotfix`**, que es obligatoria. Ahí se versiona también `target/` con los informes, como en el [repositorio de ejemplo](https://github.com/jaredgs93/maven-testing-demo) del enunciado.
 3. **Diseño de casos (Paso 2):** los 10 apartados de ET.02.01, del pseudocódigo a MC/DC, indicando para cada valor de prueba la técnica usada: clases de equivalencia, valores límite o conjetura de errores.
 4. **Cobertura e informes (Paso 3):** plugins **Maven Surefire** y **JaCoCo** con cobertura **≥ 80 %**, incluidos los métodos críticos de la lógica de negocio. Los resultados se publican en la **wiki de cada repositorio**.
-5. **Campus Virtual (Moodle):** por indicación docente del 11/12 para *Subir Trabajo Teoría 2*, el coordinador sube una sola vez el **único PDF de la memoria unificada** ([`ISO2-2026-Grupo3B2.02-Testing.pdf`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/entregas/entrega-2/ISO2-2026-Grupo3B2.02-Testing.pdf), 51 págs., que integra resumen común + anexos P1/P2/P3). Cada PDF individual se enlaza desde la wiki de su repositorio y la copia completa en ZIP permanece archivada en [`docs/entregas/entrega-2/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/entregas/entrega-2).
+5. **Campus Virtual (Moodle):** por indicación docente del 11/12 para *Subir Trabajo Teoría 2*, el coordinador sube una sola vez el **único PDF de la memoria unificada** ([`ISO2-2026-Grupo3B2.02-Testing.pdf`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/entregas/entrega-2/ISO2-2026-Grupo3B2.02-Testing.pdf), 52 págs., que integra descripción en texto de código/decisiones/casos + anexos P1/P2/P3). Cada PDF individual se enlaza desde la wiki de su repositorio y la copia completa en ZIP permanece archivada en [`docs/entregas/entrega-2/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/entregas/entrega-2).
 6. **Trazabilidad:** en cada paso y en cada wiki consta qué pareja o equipo lo ha hecho.
 
 > [!CAUTION]
