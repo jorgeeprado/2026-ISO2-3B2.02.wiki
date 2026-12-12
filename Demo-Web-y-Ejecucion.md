@@ -1,9 +1,9 @@
 # <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/portal.svg" width="34" align="absmiddle" alt=""> Demo Web Cliente-Servidor y guía de ejecución
 
-> **Estado a 12/12/2026** (`develop` en `861a092` + PR #128, 647 tests en verde):
+> **Estado a 12/12/2026** (`develop` en `23cf57e` + PR #128; en revisión [PR #129](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/129) + [PR #130](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/130) → **650 tests** en verde):
 > - **Release [`v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0) (en `main`):** Cierre estable de la **Oleada 3 / Módulo 3** (`CU-22`, `CU-10`, `CU-19`, `CU-02`, `CU-09`, `CU-03`, `97ea2ca`). *(Las versiones `v0.1.0–v0.3.0` no llegaron a publicarse como tags y quedan registradas como desviación en [Decisiones](Decisiones) `D-045`).*
-> - **Integración E2E y Portal Web ([PR #84](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84) fusionada en `develop` el 04/12 · Issue [#68](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/68), cerrada el 05/12; llega a `main` con la release `v1.0.0` del 13/12, [#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72)):** Ensambla el frontend completo con los 7 módulos reales del backend y levanta una aplicación web interactiva en `http://127.0.0.1:8080`.
-> - **Manual de usuario por perfil**, con capturas reales: [`docs/manual/manual-usuario-sescam.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/manual/manual-usuario-sescam.md) (integrado con la [PR #105](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/105)).
+> - **Integración E2E y Portal Web HIS/RIS ([PR #84](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84) fusionada en `develop` el 04/12 · Issue [#68](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/68), cerrada el 05/12; evolución clínica en [PR #130](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/130) `D-060` y corrección M3 en [PR #129](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/129) `D-059`):** Ensambla el frontend completo con los 7 módulos reales del backend y levanta una estación clínica web en `http://127.0.0.1:8080`.
+> - **Manual de usuario por perfil**, revisado al `12/12/2026`: [`docs/manual/manual-usuario-sescam.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/manual/manual-usuario-sescam.md) (integrado en `develop` con la [PR #105](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/105) y actualizado con la estación HIS/RIS).
 
 ---
 
@@ -75,18 +75,19 @@ Al iniciar `SescamDemoApplication`, `SescamApplicationBootstrap.seedDemoData()` 
 - **Datos iniciales de analítica:** Solicitud y cita realizada de ejemplo para poblar el cuadro de mando (`CU-21`).
 
 ### Qué probar delante del profesor o equipo en `http://127.0.0.1:8080`
-1. **Menú dinámico por rol (`CU-18` / `RN-05`) y Catálogo (`CU-17`):**
-   - Cambia el selector superior **Perfil** entre `PACIENTE`, `MEDICO`, `ADMINISTRATIVO_ADMISION` y `ADMIN_SISTEMA` y pulsa **Ver Catálogo de Pruebas** (`GET /api/catalogo`).
-2. **Prescribir y enviar a Lista de Espera (`CU-06` + `CU-15` `RN-01`):**
-   - Introduce `PAC-1`, selecciona prioridad `URGENTE` y pulsa **Prescribir TAC Cráneo** (`POST /api/prescripciones`), luego **Ver Lista Espera** (`GET /api/lista-espera?tipoPruebaId=TAC-CRANEO`).
-3. **Consultar turnos y firmar Informe Crítico (`CU-14` + `CU-09` + `CU-24` + `CU-03`):**
-   - Pulsa **Turnos SALA-TAC-1** (`GET /api/agendas`).
-   - Pulsa **Firmar Informe Crítico (CU-09 + CU-24)** (`POST /api/informes/firmar`): valida en PACS, firma digitalmente en Módulo 3, publica en HCE y dispara síncronamente la alerta clínica al prescriptor `MED-1` en Módulo 4 (`RN-06`).
-   - Pulsa **Historial PAC-1 (CU-03)** (`GET /api/historial?pacienteId=PAC-1`): muestra los informes validados ordenados descendentemente (`RN-05` + `RN-07`).
-4. **Auditoría Inmutable y Cuadro de Mando (`CU-19` + `CU-21`):**
-   - Pulsa **Alertas MED-1** (`GET /api/notificaciones?usuarioId=MED-1`) para comprobar la alerta crítica generada.
-   - Pulsa **Log Auditoría (RN-07)** (`GET /api/auditoria`) para ver las trazas reales de `CREACION`, `FIRMA` y `LECTURA`.
-   - Pulsa **Cuadro de Mando (CU-21)** (`GET /api/cuadro-mando`).
+1. **Cabecera clínica, banda fija de paciente y perfil (`CU-18` / `RN-05` / `D-060`):**
+   - Cambia el selector superior **Perfil** entre `MEDICO`, `PACIENTE`, `ADMINISTRATIVO_ADMISION` y `ADMIN_SISTEMA`: las pestañas laterales, botones y respuestas se repintan al instante y se envía `X-Portal-Rol` en las peticiones REST (`403` si se solicita un recurso ajeno al rol).
+   - En `PACIENTE`, el selector de paciente queda bloqueado en `PAC-1`; al seleccionar `CIP-CENSO-7788` (censo externo) como profesional, los formularios y el visor local quedan deshabilitados en modo solo consulta.
+2. **Catálogo y Consentimientos `RN-04` (`CU-17` / `CU-22` / `D-059`):**
+   - Abre **Catálogo y Consentimientos**, firma para `PAC-2` (`TAC-CRANEO`) primero con `eGFR = 88,5` (`APTO y firmado`) y después con `eGFR = 20` o alergia al yodo: el orden cronológico en M3 (`D-059`) hace prevalecer siempre la última firma y muestra **BLOQUEADO**.
+3. **Prescripción obligatoria, Lista de Espera y Citación (`CU-06` + `CU-15` + `CU-13` + `CU-01`):**
+   - En **Prescripción, Espera y Citas** (`MEDICO`), introduce una indicación clínica obligatoria y prescribe (`POST /api/prescripciones`, `URGENTE` por delante según `RN-01`).
+   - Cambia a `ADMINISTRATIVO_ADMISION`, selecciona la solicitud y pulsa **Asignar** en `SALA-TAC-1`: si el paciente no tiene consentimiento válido, aparece el modal clínico de advertencia `RN-04`; en `PACIENTE`, permite confirmar asistencia en sesión (`CU-01`) o valorar citas propias (`CU-04`).
+4. **Visor DICOM PACS, Informe Crítico y Bloqueo `RN-04` (`CU-09` + `CU-24` + `CU-03`):**
+   - En **Visor PACS e Informes** alterna entre `TAC Craneal Axial` y `RX Tórax PA`, ajusta brillo/contraste/zoom (`2,4x`), negativo y rejilla. Si el paciente no tiene estudios previos, el visor muestra explícitamente **`SERIE DE EJEMPLO (DEMO)`**.
+   - Al firmar un informe `TAC-CRANEO` con consentimiento contraindicado, el portal lo bloquea; si está pendiente, exige confirmación modal explícita. Marcar hallazgo crítico abre el modal de confirmación y dispara la alerta `CU-24` hacia `MED-1`.
+5. **Auditoría Inmutable y Cuadro de Mando (`CU-19` + `CU-21`):**
+   - Consulta **Notificaciones y Auditoría** (con `MEDICO` o `ADMIN_SISTEMA`; `PACIENTE` recibe `403` en `/api/auditoria`) y el **Cuadro Clínico** con KPIs de la sesión en curso coherentes en limpio (`0`) y distribución por modalidad.
 
 ---
 
@@ -113,14 +114,13 @@ Tomadas el 04/12/2026 sobre `develop` con el portal real (`SescamDemoApplication
 
 ### Limitaciones conocidas de esta versión
 
-1. **Sin inicio de sesión:** el selector **Perfil** solo cambia el menú; los botones actúan con identidades fijas (`MED-1`, `RAD-1`, `ADMIN-1`). El RBAC sí se aplica en el backend: el cuadro de mando rechaza con 403 a quien no tiene `EXPORTAR_ESTADISTICAS`.
-2. **Opciones del menú sin pantalla:** consentimiento, seguimiento periódico, reprogramación y cancelación de citas, reasignación de huecos, altas de pacientes, gestión de usuarios y conectores están implementados y probados en el backend, pero el portal aún no los expone.
-3. **Datos en memoria:** se pierden al detener el portal; la agenda precargada solo existe para el día siguiente al arranque.
-4. **Cuadro de mando sobre datos de ejemplo:** las prescripciones y citas hechas en el portal no lo actualizan.
-5. **Acceso local:** el portal solo escucha en `127.0.0.1`.
-6. **Sin recordatorio de cita:** al asignar una cita no se envía el recordatorio de `CU-02` (`D-057`); en el buzón del paciente solo aparecen los avisos de informe disponible.
+1. **Control de perfil en la interfaz web (`X-Portal-Rol`, `D-060`):** el selector **Perfil** envía la cabecera `X-Portal-Rol` como **restricción de perfil simulado en interfaz web**, no autenticación SSO completa con tokens; las peticiones sin cabecera mantienen compatibilidad con herramientas CLI y la suite E2E.
+2. **Confirmación de cita en sesión (`CU-01` / `RN-02`):** `POST /api/citas/confirmar` valida la titularidad en Módulo 1 sin persistir el cambio de estado de la cita en repositorio; la interfaz muestra `Confirmación registrada` en la sesión activa y vuelve a `PROGRAMADA` al recargar.
+3. **Operaciones secundarias solo en backend:** el seguimiento periódico (`CU-07`), reprogramación/cancelación, reasignación automática `<48h` (`CU-23`), altas de pacientes (`CU-12`), demoras (`CU-16`) y conectores (`CU-20`) residen en el backend y su suite E2E.
+4. **Datos en memoria y acceso local:** se pierden al detener el portal (`SALA-TAC-1` solo tiene turnos precargados para mañana) y el servidor escucha únicamente en `127.0.0.1`.
+5. **Sin recordatorio de cita:** al asignar una cita no se envía el recordatorio de `CU-02` (`D-057`); en el buzón del paciente solo aparecen los avisos de informe disponible.
 
-> Resueltas el 05/12: un estudio DICOM no válido devuelve 400 en lugar de 500 ([PR #107](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/107)), y la consulta de citas del paciente (`CU-01`). El Módulo 1 recorre las solicitudes del paciente ([PR #108](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/108)) y el portal llama directamente a `listarCitasPorPaciente`.
+> Resueltas: estudio DICOM inválido devuelve `400` ([PR #107](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/107)), `CU-01` (`listarCitasPorPaciente`, [PR #108](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/108)), orden cronológico de firmas de consentimiento en M3 ([PR #129](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/129), `D-059`) y estación clínica HIS/RIS ([PR #130](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/130), `D-060`).
 
 ---
 
@@ -128,17 +128,20 @@ Tomadas el 04/12/2026 sobre `develop` con el portal real (`SescamDemoApplication
 
 | Método y Ruta | Caso(s) de Uso | Descripción |
 | :--- | :---: | :--- |
-| `GET /` | UI Web | Página HTML5 interactiva del Portal SESCAM |
+| `GET /` y `GET /assets/*` | UI Web | Estación clínica HTML5 y activos en lista blanca (`ASSETS_PERMITIDOS`) |
 | `GET /api/health` | Infraestructura | Estado del servicio (`{"status":"UP"}`) |
-| `GET /api/menu?rol=...` | `CU-18` / `RN-05` | Opciones de menú permitidas por `SescamClientView` |
+| `GET /api/menu?rol=...` | `CU-18` / `RN-05` | Capacidades de menú permitidas por `SescamClientView` |
+| `GET /api/pacientes?id=...` | `CU-12` / `CU-20` | Ficha local (`PAC-1`, `PAC-2`) o consulta de censo (`CIP-CENSO-7788`) |
+| `GET/POST /api/consentimientos` | `CU-22` / `RN-04` | Consulta `valido` o firma consentimiento devolviendo estado evaluado |
 | `GET /api/catalogo` | `CU-17` | Pruebas activas del catálogo |
-| `GET/POST /api/prescripciones` | `CU-06` / `CU-15` | Listar o prescribir prueba + inscribir en lista de espera |
+| `GET/POST /api/prescripciones` | `CU-06` / `CU-15` | Listar o prescribir (indicación clínica obligatoria, `403` si rol ajeno) |
 | `GET /api/agendas` | `CU-14` / `CU-08` | Consultar turnos por tipo de recurso, ID y fecha |
 | `GET /api/lista-espera` | `CU-15` | Lista de espera ordenada por prioridad clínica y FIFO (`RN-01`) |
-| `GET /api/citas` & `POST /api/citas/asignar` | `CU-01` / `CU-13` | Consultar citas por solicitud/paciente y asignar turno administrativo |
-| `POST /api/informes/firmar` | `CU-09` / `CU-24` | Crear borrador, validar DICOM y firmar digitalmente |
+| `GET /api/citas`, `/asignar` y `/confirmar` | `CU-01` / `CU-13` | Consultar citas, asignar turno (`403` si rol ajeno) o confirmar titularidad en sesión |
+| `POST /api/informes/firmar` | `CU-09` / `CU-24` | Crear borrador, validar DICOM y firmar digitalmente (`403` si rol ajeno) |
 | `GET /api/historial` | `CU-03` | Historial longitudinal de informes validados |
 | `GET /api/notificaciones` | `CU-02` / `CU-24` | Notificaciones y alertas críticas recibidas por usuario |
-| `GET /api/auditoria` | `CU-19` / `RN-07` | Trazas inmutables de accesos clínicos |
-| `GET /api/cuadro-mando` | `CU-21` | Indicadores globales de analítica operativa |
+| `POST /api/incidencias` | `CU-04` | Encuesta de satisfacción o incidencia ligada a una cita |
+| `GET /api/auditoria` | `CU-19` / `RN-07` | Trazas inmutables de accesos clínicos (`403` con `X-Portal-Rol: PACIENTE`) |
+| `GET /api/cuadro-mando` | `CU-21` | Indicadores globales de analítica operativa (`403` con `X-Portal-Rol: PACIENTE`) |
 

@@ -1,7 +1,7 @@
 # <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/kanban.svg" width="34" align="absmiddle" alt=""> Tablero Kanban, Roadmap y Releases
 
 > **Proyecto en GitHub Projects:** [SESCAM · Tablero Kanban PUD (3B2.02)](https://github.com/users/jorgeeprado/projects/1) · **Estado a:** 12/12/2026 · **Entrega final:** 15/12/2026
-> **Release estable en `main`:** [`v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0) · **`develop`:** `0.5.0-SNAPSHOT`, 647 tests en verde · **Siguiente release:** `v1.0.0`, prevista el 13/12 ([#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72))
+> **Release estable en `main`:** [`v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0) · **`develop`:** `0.5.0-SNAPSHOT`, 647 tests en verde (suben a **650** con [PR #129](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/129) y [PR #130](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/130) abiertas) · **Siguiente release:** `v1.0.0`, prevista el 13/12 ([#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72))
 
 > [!NOTE]
 > El proyecto de GitHub es público: cualquiera puede abrir sus vistas. Esta página resume su estado con los mismos datos (estado, prioridad, fecha de inicio y fecha de entrega de cada tarjeta).
