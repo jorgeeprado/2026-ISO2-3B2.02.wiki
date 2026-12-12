@@ -1,6 +1,6 @@
 # <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/carpeta.svg" width="34" align="absmiddle" alt=""> Entregables clave: Excel de horas, `SESCAM.vpp` y PDFs de las Entregas
 
-> **Estado a:** 12/12/2026 (`develop` en `df5d98c`) · **Grupo:** `3B2.02` · **Entrega final:** martes `15/12/2026`
+> **Estado a:** 12/12/2026 (`develop` en `7ff00af`, `PR #132` fusionada; `release/v1.0.0` en **`1.0.0`** hacia `main`) · **Grupo:** `3B2.02` · **Entrega final:** martes `15/12/2026`
 > Página de acceso único para los artefactos oficiales exigidos antes del cierre `v1.0.0`: la **hoja Excel de imputaciones y calendario (`Inicio` / `Fin Previsto` / `Fin Real`)**, el proyecto descargado completo de **Visual Paradigm (`SESCAM.vpp`)** y la **lista completa de PDFs e informes de Entrega 1 y Entrega 2 (Testing)**.
 
 ---
@@ -14,7 +14,7 @@
 | Pestaña / Bloque | Qué contiene | Estado actual (`12/12/2026`) |
 | :--- | :--- | :--- |
 | **1 · Seguimiento por Iteración y CU** | Desglose de las **30 filas** (`It. 0`, `It. 1`–`It. 24`, `It. N.1`–`It. N.5`) con **Inicio**, **Fin Previsto**, **Fin Real**, **Versión Módulo** (`v0.1.0`–`v1.0.0` plan. vs `0.1.0-SNAPSHOT` real en `D-045`), estimación sin/con IA y horas reales | ✅ Calendario completo sincronizado en Excel/CSV, `PLAN.md` y [Planificación](Planificación) |
-| **2 · Resumen por Integrante (`#71`)** | Horas reales desglosadas, nota individual (`0–10`), PRs, modelos/cuantización de IA y estado por cada uno de los `7` miembros + fila total de consenso | ✅ **`7 / 7` completos en `#71` y Wiki (`240,5 h` reales totales · nota grupal consensuada: `9 / 10`):** Jorge `85 h` (`10`), Javier `36 h` (`9`), Carlos `30,5 h` (`7`), Inés `25 h` (`8`), Marcos `23 h` (`9`), Pedro `21 h` (`7`) y Pablo `20 h` (`7`), consolidados en el `.xlsx`/`.csv` ([PR #132](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/132), `Closes #71`) |
+| **2 · Resumen por Integrante (`#71`)** | Horas reales desglosadas, nota individual (`0–10`), PRs, modelos/cuantización de IA y estado por cada uno de los `7` miembros + fila total de consenso | ✅ **`7 / 7` completos y `#71` CERRADA ([PR #132](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/132), `7ff00af`):** total **`240,5 h` reales** · nota grupal **`9 / 10`** (Jorge `85 h` [`10`], Javier `36 h` [`9`], Carlos `30,5 h` [`7`], Inés `25 h` [`8`], Marcos `23 h` [`9`], Pedro `21 h` [`7`] y Pablo `20 h` [`7`]) |
 
 ---
 

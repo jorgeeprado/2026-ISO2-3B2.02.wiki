@@ -1,13 +1,13 @@
 # <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/tests.svg" width="34" align="absmiddle" alt=""> Informes de pruebas, diseño de casos y cobertura (Surefire y JaCoCo)
 
 > **Prácticas de referencia:** S.02.07 (integración continua con Maven) · S.04.01 (diseño de pruebas JUnit y CI) · S.04.02 (informes Surefire y JaCoCo)
-> **Última build verificada:** `12/12/2026` sobre `develop` (`df5d98c`, tras fusionar [PR #128](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/128), [PR #129](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/129), [PR #130](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/130) y [PR #131](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/131)): **650 tests en verde** (`0` fallos, `0` errores, `0` omitidos) y el `check` de JaCoCo cumplido en los 8 módulos con lógica  
-> **Última medición completa de cobertura:** `12/12/2026` sobre `develop` (`df5d98c`) con `mvn -B -o clean verify` (Java 17): **`91,92 %`** de instrucciones, **`77,66 %`** de ramas y **`92,03 %`** de líneas en los 8 módulos con lógica
+> **Última build verificada:** `12/12/2026` sobre `release/v1.0.0` (`1.0.0`, base `develop` `7ff00af` tras fusionar [PR #128](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/128)–[PR #132](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/132)): **650 tests en verde** (`0` fallos, `0` errores, `0` omitidos) y el `check` de JaCoCo cumplido en los 8 módulos con lógica  
+> **Última medición completa de cobertura:** `12/12/2026` sobre `release/v1.0.0` (`1.0.0`) con `mvn -B -o clean verify` (Java 17): **`91,92 %`** de instrucciones, **`77,66 %`** de ramas y **`92,03 %`** de líneas en los 8 módulos con lógica
 > **Workflow de CI:** [`.github/workflows/maven.yml` (*Build con Maven*)](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/.github/workflows/maven.yml) · **Entrega 2:** [Parte Testing](Parte-Testing)
 
 <table>
 <tr>
-<td align="center" width="25%"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/tests.svg" width="40" alt=""><br><b>650</b><br><sub>tests en verde en <code>develop</code></sub></td>
+<td align="center" width="25%"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/tests.svg" width="40" alt=""><br><b>650</b><br><sub>tests en verde (<code>1.0.0</code>)</sub></td>
 <td align="center" width="25%"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/cobertura.svg" width="40" alt=""><br><b>91,92 %</b><br><sub>instrucciones cubiertas (12/12)</sub></td>
 <td align="center" width="25%"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/codigo.svg" width="40" alt=""><br><b>77,66 %</b><br><sub>ramas cubiertas (12/12)</sub></td>
 <td align="center" width="25%"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/ci.svg" width="40" alt=""><br><b>8 / 8</b><br><sub>módulos sobre el umbral del 80 %</sub></td>
@@ -43,9 +43,9 @@ Dónde quedan los informes:
 > [!IMPORTANT]
 > Mide siempre con `clean`. Sin él, Surefire puede ejecutar tests ya borrados del código que siguen compilados en `target/`: el 04/12 un build sin `clean` dio 607 tests porque seguía ejecutando un test antiguo del catálogo (`CatalogoServiceImplTest`). La cifra real ese día era **599**.
 
-## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/cobertura.svg" width="28" align="absmiddle" alt=""> 2. Resultados por módulo (650 en `develop`, 12/12/2026)
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/cobertura.svg" width="28" align="absmiddle" alt=""> 2. Resultados por módulo (650 en `release/v1.0.0`, 12/12/2026)
 
-Medición completa sobre `develop` (`df5d98c`, ya fusionadas [PR #129](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/129), [PR #130](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/130) y [PR #131](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/131)) ejecutada con `mvn -B -o clean verify` (`0` fallos, `0` errores, `0` omitidos) leyendo los `jacoco.csv` de cada artefacto:
+Medición completa sobre `release/v1.0.0` (`1.0.0`, base `develop` `7ff00af` tras fusionar [PR #129](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/129)–[PR #132](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/132)) ejecutada con `mvn -B -o clean verify` (`0` fallos, `0` errores, `0` omitidos) leyendo los `jacoco.csv` de cada artefacto:
 
 | Módulo Maven | Tests | Instrucciones (JaCoCo) | Ramas | Líneas | Métodos | Umbral ≥ 80 % |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -60,7 +60,7 @@ Medición completa sobre `develop` (`df5d98c`, ya fusionadas [PR #129](https://g
 | `frontend` | **16** | **97,24 %** (2.712 / 2.789) | 75,21 % (88 / 117) | 488 / 500 | 143 / 148 | ✅ *(12/12, [PR #130](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/130), `D-060`)* |
 | `integracion-e2e` | 4 | — | — | — | — | Sin JaCoCo *(suite E2E)* |
 | **Total de los 8 módulos con lógica** | **643** | **91,92 %** (18.281 / 19.889) | **77,66 %** (1.630 / 2.099) | **92,03 %** (3.958 / 4.301) | 978 / 1.053 | ✅ **8 de 8** checks aprobados |
-| **Total del reactor (12 artefactos)** | **650** | — | — | — | — | ✅ `BUILD SUCCESS` (`develop` `df5d98c`) |
+| **Total del reactor (12 artefactos)** | **650** | — | — | — | — | ✅ `BUILD SUCCESS` (`release/v1.0.0` `1.0.0`) |
 
 **Cambios del 12/12 (647 → 650 tests, ya fusionados en `develop`):** corrección del orden cronológico en `ConsentimientoRepositoryInMemory` (+2 tests en M3, [PR #129](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/129), `D-059`) y nuevos endpoints, activos `/assets/*`, validación obligatoria de indicación y guardarraíl `X-Portal-Rol` en `SescamWebPortalServerTest` (+1 test en `frontend`, [PR #130](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/130), `D-060`), aprobadas por `@Neesii`.
 
