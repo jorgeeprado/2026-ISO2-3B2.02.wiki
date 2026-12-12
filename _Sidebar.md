@@ -25,7 +25,7 @@
 
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/kanban.svg" width="16" align="absmiddle" alt=""> [Tablero Kanban](https://github.com/users/jorgeeprado/projects/1/views/1)<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/roadmap.svg" width="16" align="absmiddle" alt=""> [Roadmap](https://github.com/users/jorgeeprado/projects/1/views/5)<br>
-<img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/backlog.svg" width="16" align="absmiddle" alt=""> [Backlog (69 tarjetas)](https://github.com/users/jorgeeprado/projects/1/views/2)<br>
+<img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/backlog.svg" width="16" align="absmiddle" alt=""> [Backlog (72 tarjetas)](https://github.com/users/jorgeeprado/projects/1/views/2)<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/equipo.svg" width="16" align="absmiddle" alt=""> [Team items](https://github.com/users/jorgeeprado/projects/1/views/3) · [My items](https://github.com/users/jorgeeprado/projects/1/views/4)
 
 **Repositorio**
