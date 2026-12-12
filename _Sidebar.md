@@ -4,6 +4,7 @@
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/kanban.svg" width="16" align="absmiddle" alt=""> [Tablero y Roadmap](Tablero-Kanban-y-Roadmap)<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/portal.svg" width="16" align="absmiddle" alt=""> [Demo Web (`:8080`)](Demo-Web-y-Ejecucion)<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/carpeta.svg" width="16" align="absmiddle" alt=""> [Entregas y evidencias](Entregas-y-Evidencias)<br>
+<img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/documento.svg" width="16" align="absmiddle" alt=""> **[Excel, VPP y Entrega 2](Entregables-Clave-Excel-VPP-PDFs)**<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/tests.svg" width="16" align="absmiddle" alt=""> [Informes de pruebas](Informes-de-pruebas)<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/testing.svg" width="16" align="absmiddle" alt=""> [Parte Testing (Entrega 2)](Parte-Testing)
 
@@ -25,7 +26,7 @@
 
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/kanban.svg" width="16" align="absmiddle" alt=""> [Tablero Kanban](https://github.com/users/jorgeeprado/projects/1/views/1)<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/roadmap.svg" width="16" align="absmiddle" alt=""> [Roadmap](https://github.com/users/jorgeeprado/projects/1/views/5)<br>
-<img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/backlog.svg" width="16" align="absmiddle" alt=""> [Backlog (72 tarjetas)](https://github.com/users/jorgeeprado/projects/1/views/2)<br>
+<img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/backlog.svg" width="16" align="absmiddle" alt=""> [Backlog (73 tarjetas)](https://github.com/users/jorgeeprado/projects/1/views/2)<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/equipo.svg" width="16" align="absmiddle" alt=""> [Team items](https://github.com/users/jorgeeprado/projects/1/views/3) · [My items](https://github.com/users/jorgeeprado/projects/1/views/4)
 
 **Repositorio**

@@ -1,7 +1,7 @@
 # <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/testing.svg" width="34" align="absmiddle" alt=""> Parte Testing — Entrega 2 (Teoría 2 y Prácticas)
 
 > **Asignatura:** Ingeniería del Software II (curso 2026/27) — UCLM · **Grupo:** `3B2.02`
-> **Fecha límite:** **martes 15 de diciembre de 2026** · **Estado a:** 11/12/2026 · **Seguimiento:** issues [#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76), [#77](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/77), [#78](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/78) y [#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79)
+> **Fecha límite:** **martes 15 de diciembre de 2026** · **Estado a:** 12/12/2026 · **Seguimiento:** issues [#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76), [#77](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/77), [#78](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/78) y [#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79) · **Ver también:** [Entregables clave: Excel, VPP y PDFs](Entregables-Clave-Excel-VPP-PDFs)
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/equipo.svg" width="28" align="absmiddle" alt=""> 1. Equipos (Paso 0)
 
@@ -72,7 +72,13 @@ Cada paso tiene su acta, con las fechas de trabajo y de entrega sacadas de los c
 - uso de la IA de los nueve pasos;
 - las tres resoluciones como anexos.
 
-Es [`ISO2-2026-Grupo3B2.02-Testing.pdf`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/entregas/entrega-2/ISO2-2026-Grupo3B2.02-Testing.pdf), de 52 páginas, y por indicación docente del 11/12 se sube este **único fichero PDF** en Moodle (*Subir Trabajo Teoría 2*) el 15/12. En la misma carpeta [`docs/entregas/entrega-2/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/entregas/entrega-2) queda archivado también [`ISO2-2026-Grupo3B2.02-Testing.zip`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/entregas/entrega-2/ISO2-2026-Grupo3B2.02-Testing.zip) con los tres PDF sueltos y la copia completa. Tanto la memoria única como `ISO2-2026-Grupo3B2.02-Testing-P2.pdf` y el ZIP han sido regenerados el 11/12 tras recibir las aclaraciones de [#77](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/77) y [#78](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/78) y describen en prosa tanto el código y las respuestas a los supuestos abiertos como el diseño de casos.
+Es [`ISO2-2026-Grupo3B2.02-Testing.pdf`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/entregas/entrega-2/ISO2-2026-Grupo3B2.02-Testing.pdf), de 52 páginas, y por indicación docente del 11/12 se sube este **único fichero PDF** en Moodle (*Subir Trabajo Teoría 2*) el 15/12. En la misma carpeta [`docs/entregas/entrega-2/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/entregas/entrega-2) quedan referenciados todos los archivos de la Entrega 2 (también resumidos en [Entregables clave](Entregables-Clave-Excel-VPP-PDFs)):
+
+- [`ISO2-2026-Grupo3B2.02-Testing.pdf`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/entregas/entrega-2/ISO2-2026-Grupo3B2.02-Testing.pdf) — **Memoria única PDF (`52` págs.)**, subida oficial a Moodle.
+- [`ISO2-2026-Grupo3B2.02-Testing.zip`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/entregas/entrega-2/ISO2-2026-Grupo3B2.02-Testing.zip) — Paquete ZIP completo de respaldo (memoria, los 3 PDF individuales, CSV/PICT/scripts y `LEEME.txt`).
+- [`ISO2-2026-Grupo3B2.02-Testing-P1.pdf`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/entregas/entrega-2/ISO2-2026-Grupo3B2.02-Testing-P1.pdf) — Copia del PDF del Problema 1 (Aparcamiento, Pareja 2).
+- [`ISO2-2026-Grupo3B2.02-Testing-P2.pdf`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/entregas/entrega-2/ISO2-2026-Grupo3B2.02-Testing-P2.pdf) — Copia actualizada del PDF del Problema 2 (Tipología de beca, Equipo 3, actualizado el 11/12 tras `#77` y `#78`).
+- [`ISO2-2026-Grupo3B2.02-Testing-P3.pdf`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/entregas/entrega-2/ISO2-2026-Grupo3B2.02-Testing-P3.pdf) — Copia del PDF del Problema 3 (Riego de invernaderos, Pareja 1, actualizado el 11/12).
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/calendario.svg" width="28" align="absmiddle" alt=""> 4. Calendario e instrucciones por equipo
 

@@ -35,52 +35,73 @@
 | **[v0.2.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/2) · Hito 1 (Oleada 1)** | 04/11/2026 *(plan.)* | `CU-17` (Catálogo), `CU-18` (RBAC), `CU-12` (Pacientes) y `CU-14` (Agendas diarias). | ✅ **Hito cerrado (`4/4`)** el 05/12 — No publicada como release (`D-045`); `CU-17` (`#6`) integrada en `develop` vía [PR #96](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/96) el 03/12. |
 | **[v0.3.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/3) · Hito 2 (Oleada 2 - Bloque 1)** | 13/11/2026 *(plan.)* | `CU-06`, `CU-07` (Prescripción), `CU-15` (Listas espera), `CU-13` (Citación), `CU-01` y `CU-08`. | ✅ **Hito cerrado (`8/8`)** el 05/12 — No publicada como release (`D-045`); consolidada en `v0.4.0`. El cierre funcional de `CU-01` sigue en [#106](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/106). |
 | **[v0.4.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/4) · Hito 3 (Oleada 3)** | 27/11/2026 *(30/11)* | `CU-22`, `CU-10` (Realización), `CU-19` (Auditoría), `CU-02` (Notificaciones), `CU-09` (Informes/DICOM) y `CU-03` (Historial). | ✅ **Primera Release real liberada en `main`** — **[Release `v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0)** (PR #80, #81, #82). |
-| **[v1.0.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/5) · Hito Final (Oleada 4 + It. N + Ent. 2)** | 15/12/2026 | `CU-23`, `CU-24`, `CU-05`, `CU-04`, `CU-20`, `CU-11`, `CU-16`, `CU-21` + Iteración N (#68–#72) + Entrega 2 (#76–#79). | 🟡 **`25/31` cerradas**: Oleada 4, integración E2E y testing (#68, #69), diagramas y especificación en Visual Paradigm (#70, #98–#104, [PR #126](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/126)) y `CU-01` (#106). Fusionadas [PR #128](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/128) (`AGENTS.md`, Excel/CSV de imputaciones, `develop` por defecto `D-058`, memoria Testing `52` págs.), [PR #129](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/129) (`D-059`, M3) y [PR #130](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/130) (`D-060`, estación web HIS/RIS y manual), quedando `develop` (`1b205d8`) con **650 tests en verde**. En [#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71) ya figuran Jorge (`85 h`, `10/10`), Pedro (`21 h`, `7/10`), Javier (`36 h`, `9/10`) e Inés (`25 h`, `8/10`); faltan nota de Pablo (`8 h`), cierre de Carlos y Marcos, release `v1.0.0` ([#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72)) y entrega Moodle ([#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76)–[#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79)). Ver [Tablero Kanban y Roadmap](Tablero-Kanban-y-Roadmap). |
+| **[v1.0.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/5) · Hito Final (Oleada 4 + It. N + Ent. 2)** | 15/12/2026 | `CU-23`, `CU-24`, `CU-05`, `CU-04`, `CU-20`, `CU-11`, `CU-16`, `CU-21` + Iteración N (#68–#72) + Entrega 2 (#76–#79). | 🟡 **`25/31` cerradas**: Oleada 4, integración E2E y testing (#68, #69), diagramas y especificación en Visual Paradigm (#70, #98–#104, [PR #126](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/126)) y `CU-01` (#106). Fusionadas [PR #128](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/128) (`AGENTS.md`, Excel/CSV de imputaciones, `develop` por defecto `D-058`, memoria Testing `52` págs.), [PR #129](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/129) (`D-059`, M3), [PR #130](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/130) (`D-060`, estación web HIS/RIS y manual) y [PR #131](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/131), quedando `develop` (`df5d98c`) con **650 tests en verde**. En [#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71) y [Autoevaluación](Autoevaluación-y-experiencia) ya constan Jorge (`85 h`, `10/10`), Pedro (`21 h`, `7/10`), Javier (`36 h`, `9/10`), Inés (`25 h`, `8/10`), Marcos (`23 h`, `9/10`) y Carlos (`30,5 h`, `7/10`); únicamente queda la nota individual de Pablo (`8 h`) antes de ejecutar el volcado final al Excel, liberar `v1.0.0` ([#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72)) y entregar en Moodle ([#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76)–[#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79)). Ver [Entregables clave](Entregables-Clave-Excel-VPP-PDFs) y [Tablero Kanban](Tablero-Kanban-y-Roadmap). |
 
 ---
 
-## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/roadmap.svg" width="28" align="absmiddle" alt=""> 3. Desglose de Iteraciones por Oleadas
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/roadmap.svg" width="28" align="absmiddle" alt=""> 3. Desglose de Iteraciones y Horarios (`Inicio` · `Fin Previsto` · `Fin Real`)
 
-### Oleada 1 — Configuración, Usuarios y Catálogo (v0.2.0)
-- **It. 1 (`CU-17`):** Configurar catálogo de pruebas y salas (`modulo-catalogo-configuracion`, Pedro / Pablo)
-- **It. 2 (`CU-18`):** Gestionar roles y permisos RBAC (`modulo-usuarios-seguridad`, Carlos)
-- **It. 3 (`CU-12`):** Gestionar alta, modificación y baja lógica de pacientes (`modulo-usuarios-seguridad`, Carlos)
-- **It. 4 (`CU-14`):** Gestionar agendas diarias de médicos y salas (`modulo-citas-agendas`, Pedro / Pablo)
+Todas las fechas proceden de [`PLAN.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/PLAN.md) y la hoja [`docs/imputaciones-horas-3B2.02.xlsx`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/imputaciones-horas-3B2.02.xlsx) (accesible también desde [Entregables clave](Entregables-Clave-Excel-VPP-PDFs)).
 
-### Oleada 2 — Flujo Core de Prescripción y Citación (v0.3.0)
-- **It. 5 (`CU-06`):** Prescribir prueba diagnóstica puntual (`modulo-prescripcion-seguimiento`, Inés)
-- **It. 6 (`CU-07`):** Prescribir seguimiento periódico automatizado (`modulo-prescripcion-seguimiento`, Inés)
-- **It. 7 (`CU-15`):** Gestionar listas de espera, prioridades y huecos (`modulo-citas-agendas`, Pedro / Pablo)
-- **It. 8 (`CU-13`):** Asignar, reprogramar y cancelar citas definitivamente (`modulo-citas-agendas`, Pedro / Pablo)
-- **It. 9 (`CU-01`):** Consultar y autogestionar citas por paciente (`modulo-citas-agendas`, Pedro / Pablo)
-- **It. 10 (`CU-08`):** Consultar estado de solicitudes y agendas disponibles (`modulo-citas-agendas`, Pedro / Pablo)
+### Fase Inicio (Hito 0 · `v0.1.0`)
+| Iteración | Caso de Uso / Alcance | Issue | Módulo | Responsable | Inicio | Fin Previsto | Fin Real | Versión Plan. / Real |
+| :---: | :--- | :---: | :--- | :--- | :---: | :---: | :---: | :---: |
+| **It. 0** | Planificación PUD, arquitectura multimódulo, contratos comunes y separación Cliente-Servidor (`D-032`) | `#67` | Transversal / `common` + `frontend` + padre | Jorge Prado (Coord.) + Equipo | `05/10/2026` | `02/11/2026` | `29/11/2026` | `v0.1.0` / `0.1.0-SNAPSHOT` (`D-045`) |
 
-### Oleada 3 — Realización Clínica, DICOM, Auditoría e Informes (v0.4.0)
-- **It. 11 (`CU-22`):** Firmar consentimiento informado y checklist seguridad (`modulo-realizacion-informes-dicom`, Jorge)
-- **It. 12 (`CU-10`):** Registrar realización de prueba e incidencias (`modulo-realizacion-informes-dicom`, Jorge)
-- **It. 13 (`CU-19`):** Auditar actividades y accesos a datos clínicos (`modulo-usuarios-seguridad`, Carlos)
-- **It. 14 (`CU-02`):** Emitir y consultar notificaciones y recordatorios (`modulo-notificaciones-calidad`, Marcos)
-- **It. 15 (`CU-09`):** Crear y consultar informes clínicos y visor DICOM (`modulo-realizacion-informes-dicom`, Jorge)
-- **It. 16 (`CU-03`):** Consultar historial de pruebas realizadas (`modulo-realizacion-informes-dicom`, Jorge)
+### Oleada 1 — Configuración, Usuarios y Catálogo (`v0.2.0`)
+| Iteración | Caso de Uso | Issue | Módulo | Responsable | Inicio | Fin Previsto | Fin Real | Versión Plan. / Real |
+| :---: | :--- | :---: | :--- | :--- | :---: | :---: | :---: | :---: |
+| **It. 1** | **CU-17:** Configurar catálogo de pruebas y salas | `#6` | `modulo-catalogo-configuracion` | Pedro / Pablo | `28/10/2026` | `16/11/2026` | `03/12/2026` | `v0.2.0` / `0.1.0-SNAPSHOT` |
+| **It. 2** | **CU-12:** Alta, modificación y baja lógica de pacientes | `#9` | `modulo-usuarios-seguridad` | Carlos | `28/10/2026` | `16/11/2026` | `10/11/2026` | `v0.2.0` / `0.1.0-SNAPSHOT` |
+| **It. 3** | **CU-18:** Gestionar roles y permisos RBAC | `#7` | `modulo-usuarios-seguridad` | Carlos | `28/10/2026` | `18/11/2026` | `18/11/2026` | `v0.2.0` / `0.1.0-SNAPSHOT` |
+| **It. 4** | **CU-14:** Agendas diarias de médicos y salas | `#8` | `modulo-citas-agendas` | Pedro / Pablo | `28/10/2026` | `18/11/2026` | `29/11/2026` | `v0.2.0` / `0.1.0-SNAPSHOT` |
 
-### Oleada 4 — Valor Añadido, Analítica e Interoperabilidad Externa (v1.0.0)
-- **It. 17 (`CU-23`):** Reasignación inteligente de huecos liberados <48h (`modulo-citas-agendas`, Pedro / Pablo)
-- **It. 18 (`CU-24`):** Emitir alerta clínica por hallazgo radiológico crítico (`modulo-notificaciones-calidad`, Marcos)
-- **It. 19 (`CU-05`):** Consultar información de seguimiento periódico (`modulo-prescripcion-seguimiento`, Inés)
-- **It. 20 (`CU-04`):** Comunicar incidencias y encuestas de satisfacción (`modulo-notificaciones-calidad`, Marcos)
-- **It. 21 (`CU-20`):** Gestionar integración con sistemas externos SSO/HCE/PACS (`modulo-usuarios-seguridad`, Carlos)
-- **It. 22 (`CU-11`):** Consultar estadísticas de prescripción médica (`modulo-analitica-estadisticas`, Javier)
-- **It. 23 (`CU-16`):** Generar informes operativos de ocupación y demoras (`modulo-analitica-estadisticas`, Javier)
-- **It. 24 (`CU-21`):** Generar estadísticas globales y cuadros de mando (`modulo-analitica-estadisticas`, Javier)
+### Oleada 2 — Flujo Core de Prescripción y Citación (`v0.3.0`)
+| Iteración | Caso de Uso | Issue | Módulo | Responsable | Inicio | Fin Previsto | Fin Real | Versión Plan. / Real |
+| :---: | :--- | :---: | :--- | :--- | :---: | :---: | :---: | :---: |
+| **It. 5** | **CU-06:** Prescribir prueba diagnóstica puntual | `#10` | `modulo-prescripcion-seguimiento` | Inés | `28/10/2026` | `25/11/2026` | `25/11/2026` *(D-054 `09/12`)* | `v0.3.0` / `0.1.0-SNAPSHOT` |
+| **It. 6** | **CU-07:** Prescribir seguimiento periódico | `#20` | `modulo-prescripcion-seguimiento` | Inés | `04/11/2026` | `25/11/2026` | `30/11/2026` *(D-054 `09/12`)* | `v0.3.0` / `0.1.0-SNAPSHOT` |
+| **It. 7** | **CU-15:** Listas de espera, prioridades y huecos | `#40` | `modulo-citas-agendas` | Pedro / Pablo | `10/11/2026` | `25/11/2026` | `29/11/2026` | `v0.3.0` / `0.1.0-SNAPSHOT` |
+| **It. 8** | **CU-13:** Asignar, reprogramar y cancelar citas | `#42` | `modulo-citas-agendas` | Pedro / Pablo | `10/11/2026` | `25/11/2026` | `23/11/2026` | `v0.3.0` / `0.1.0-SNAPSHOT` |
+| **It. 9** | **CU-08:** Consultar solicitudes y agendas disponibles | `#49` | `modulo-citas-agendas` | Pedro / Pablo | `12/11/2026` | `25/11/2026` | `23/11/2026` | `v0.3.0` / `0.1.0-SNAPSHOT` |
+| **It. 10** | **CU-01:** Consultar y autogestionar citas (+ `#106`) | `#50` / `#106` | `modulo-citas-agendas` | Pedro / Pablo | `12/11/2026` | `25/11/2026` | `23/11/2026` *(fix `05/12`)* | `v0.3.0` / `0.1.0-SNAPSHOT` |
 
-### Cierre del Proyecto — Fase de Transición (v1.0.0)
-- **It. N (`#68` a `#72`, `#98`–`#104`, `#106`):** Integración global E2E (`frontend` + `backend`, ✅ PR #84 el 04/12), pruebas T4/T5, cobertura JaCoCo ≥ 80 % y CI (✅ PR #92), modelado Visual Paradigm (Fase 1 y 2 ✅; diagramas por caso de uso de los 7 módulos ✅ el 09/12, PR #120 y #122, `D-055`; `115` diagramas en `SESCAM.vpp`), especificación de los 24 casos de uso en la wiki y en VP (✅ `11/12`, `D-056`, PR #126; `#104` y `#70` cerradas), manual de usuario (PR #105, actualizado al `12/12` en [PR #130](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/130)), cierre de `CU-01` (✅ PR #108, 05/12), [Autoevaluación](Autoevaluación-y-experiencia) (PR #127), ajuste SCMP (`PR #128`, `23cf57e`: `AGENTS.md`, `D-058`, hoja `.xlsx`/`.csv`, memoria `52` págs.) y cierre de orden M3 + estación HIS/RIS ya **fusionados en `develop` (`1b205d8`)** ([PR #129](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/129) y [PR #130](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/130), `D-059`–`D-060`). Queda completar las imputaciones restantes en `#71` (Pablo, Marcos y Carlos) y liberar `v1.0.0` en `main` (`#72`, 13/12).
+### Oleada 3 — Realización Clínica, DICOM, Auditoría e Informes (`v0.4.0` en `main`)
+| Iteración | Caso de Uso | Issue | Módulo | Responsable | Inicio | Fin Previsto | Fin Real | Versión Publicada |
+| :---: | :--- | :---: | :--- | :--- | :---: | :---: | :---: | :---: |
+| **It. 11** | **CU-22:** Consentimiento informado y checklist `RN-04` | `#11` | `modulo-realizacion-informes-dicom` | Jorge | `28/10/2026` | `02/12/2026` | `04/11/2026` | `v0.4.0` |
+| **It. 12** | **CU-10:** Registro de realización de prueba | `#25` | `modulo-realizacion-informes-dicom` | Jorge | `04/11/2026` | `02/12/2026` | `29/11/2026` | `v0.4.0` |
+| **It. 13** | **CU-09:** Informes radiológicos y visor DICOM (+ `#110`) | `#62` / `#110` | `modulo-realizacion-informes-dicom` | Jorge | `29/11/2026` | `02/12/2026` | `30/11/2026` *(fix `05/12`)* | `v0.4.0` |
+| **It. 14** | **CU-03:** Historial longitudinal de pruebas realizadas | `#63` | `modulo-realizacion-informes-dicom` | Jorge | `29/11/2026` | `02/12/2026` | `30/11/2026` | `v0.4.0` |
+| **It. 15** | **CU-02 (`02.1`/`02.2`):** Notificaciones y recordatorios | `#26` / `#27` | `modulo-notificaciones-calidad` | Marcos | `04/11/2026` | `02/12/2026` | `07/11/2026` | `v0.4.0` |
+| **It. 16** | **CU-19:** Auditoría clínico-legal inmutable `RN-07` | `#56` | `modulo-usuarios-seguridad` | Carlos | `19/11/2026` | `02/12/2026` | `19/11/2026` | `v0.4.0` |
+
+### Oleada 4 — Valor Añadido, Analítica e Interoperabilidad Externa (`v1.0.0`)
+| Iteración | Caso de Uso | Issue | Módulo | Responsable | Inicio | Fin Previsto | Fin Real | Versión Plan. / Real |
+| :---: | :--- | :---: | :--- | :--- | :---: | :---: | :---: | :---: |
+| **It. 17** | **CU-23:** Reasignación inteligente de huecos `<48h` | `#48` | `modulo-citas-agendas` | Pedro / Pablo | `12/11/2026` | `04/12/2026` | `23/11/2026` | `v1.0.0` / `0.1.0-SNAPSHOT` |
+| **It. 18** | **CU-05:** Seguimiento periódico (consulta + RBAC `#99`) | `#21` | `modulo-prescripcion-seguimiento` | Inés | `04/11/2026` | `04/12/2026` | `29/11/2026` *(D-054 `09/12`)* | `v1.0.0` / `0.1.0-SNAPSHOT` |
+| **It. 19** | **CU-04:** Incidencias y encuestas de satisfacción | `#64` | `modulo-notificaciones-calidad` | Marcos | `29/11/2026` | `04/12/2026` | `03/12/2026` | `v1.0.0` / `0.1.0-SNAPSHOT` |
+| **It. 20** | **CU-24:** Alerta clínica por hallazgo crítico `RN-06` | `#13` | `modulo-notificaciones-calidad` | Marcos | `28/10/2026` | `04/12/2026` | `29/11/2026` | `v1.0.0` / `0.1.0-SNAPSHOT` |
+| **It. 21** | **CU-20:** Integración externa (SSO/HCE/PACS/Admisión) | `#65` | `modulo-usuarios-seguridad` | Carlos | `29/11/2026` | `04/12/2026` | `03/12/2026` | `v1.0.0` / `0.1.0-SNAPSHOT` |
+| **It. 22** | **CU-11:** Estadísticas clínicas de prescripción | `#15` | `modulo-analitica-estadisticas` | Javier | `28/10/2026` | `04/12/2026` | `23/11/2026` | `v1.0.0` / `0.1.0-SNAPSHOT` |
+| **It. 23** | **CU-16:** Informes de ocupación de agendas y demoras | `#14` | `modulo-analitica-estadisticas` | Javier | `28/10/2026` | `04/12/2026` | `29/11/2026` | `v1.0.0` / `0.1.0-SNAPSHOT` |
+| **It. 24** | **CU-21:** Estadísticas globales y cuadros de mando | `#66` | `modulo-analitica-estadisticas` | Javier | `29/11/2026` | `04/12/2026` | `03/12/2026` | `v1.0.0` / `0.1.0-SNAPSHOT` |
+
+### Fase de Transición — Iteración N (`v1.0.0`)
+| Subiteración | Alcance | Issue | Responsable | Inicio | Fin Previsto | Fin Real | Estado a `12/12/2026` |
+| :---: | :--- | :---: | :--- | :---: | :---: | :---: | :--- |
+| **It. N.1** | Integración E2E Cliente-Servidor y Portal Web HTTP | `#68` | Jorge Prado | `29/11/2026` | `08/12/2026` | `05/12/2026` | ✅ `PR #84` (`D-051`) + estación HIS/RIS `PR #130` (`D-060`) |
+| **It. N.2** | Testing T4/T5, JaCoCo ≥ 80 % (`650` tests) y CI GitHub Actions | `#69` | Jorge (+ Javier CI `PR #92`) | `29/11/2026` | `08/12/2026` | `05/12/2026` | ✅ CI verde en `develop` (`df5d98c`) y `8/8` checks JaCoCo |
+| **It. N.3** | Modelado UML (`SESCAM.vpp` `115` diagramas, `.puml`, `.png`, `24` CU) | `#70`, `#98`–`#104` | Jorge + Todo el equipo | `29/11/2026` | `11/12/2026` | `11/12/2026` | ✅ `PR #120`, `#122`, `#123` y `#126` (`D-055`, `D-056`) |
+| **It. N.4** | Manual de usuario (`12/12`), Autoevaluación Wiki, Excel `#71` y Entrega 2 | `#71`, `#76`–`#79` | Todo el equipo (Coord. Jorge) | `29/11/2026` | `12/12/2026` | *En curso (`12/12`)* | 🔄 `PR #128`–`#131` integradas; falta nota de Pablo (`#71`) y Moodle (`15/12`) |
+| **It. N.5** | Liberación SemVer `1.0.0`, rama `release/v1.0.0` → `main` y entrega final | `#72` | Jorge Prado (Coord.) | `29/11/2026` | `13/12/2026` *(ent. `15/12`)* | *Previsto `13/12`* | 🟡 Pendiente tras completar `#71` y `#72` (`D-058`: sin borrar ramas) |
 
 ---
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/cobertura.svg" width="28" align="absmiddle" alt=""> 4. Control de fechas (`Fin Previsto` vs `Fin Real`), versión del módulo e imputación de horas (`#71`)
 
-- **Hoja exportable oficial (`Excel` + `CSV`):** [`docs/imputaciones-horas-3B2.02.xlsx`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/imputaciones-horas-3B2.02.xlsx) y [`docs/imputaciones-horas-3B2.02.csv`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/imputaciones-horas-3B2.02.csv) — recogen las **30 filas** (`It. 0` a `It. N.5`) con `Inicio`, `Fin Previsto`, `Fin Real`, `Versión Módulo` (planificada por hito frente a `0.1.0-SNAPSHOT` real en `pom.xml` según `D-045`), estimación con/sin IA y horas reales, además del resumen por integrante.
+- **Hoja exportable oficial (`Excel` + `CSV`):** [`docs/imputaciones-horas-3B2.02.xlsx`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/imputaciones-horas-3B2.02.xlsx) y [`docs/imputaciones-horas-3B2.02.csv`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/imputaciones-horas-3B2.02.csv) (también enlazados en [Entregables clave](Entregables-Clave-Excel-VPP-PDFs)) — recogen las **30 filas** (`It. 0` a `It. N.5`) con `Inicio`, `Fin Previsto`, `Fin Real`, `Versión Módulo` (planificada por hito frente a `0.1.0-SNAPSHOT` real en `pom.xml` según `D-045`), estimación con/sin IA y horas reales. **El volcado final consolidado de `#71` al `.xlsx` se ejecutará en cuanto Pablo añada su nota individual.**
 - **Control rápido por oleada (`Fin Previsto` vs `Fin Real`):**
   - **It. 0 (`#67`):** Previsto `02/11/2026` → Real `29/11/2026` (consolidación Cliente-Servidor `PR #58`, `D-032`) · Plan. `v0.1.0` / `0.1.0-SNAPSHOT` · Est. `80 h / 40 h` → `40 h` fase (`14 h` efectivas Jorge).
   - **Oleada 1 (`#6`–`#9`, It. 1–4):** Previsto `16/11–18/11` → Real `10/11–03/12` (`CU-17` alineada el 03/12 en `PR #96`) · Plan. `v0.2.0` / `0.1.0-SNAPSHOT`.
@@ -95,8 +116,8 @@
 | **Pedro de la Fuente Pintado** (`@pedrodlafuente`) | Módulos 1 y 6 | **21 h** (`7 h` CU, `4 h` código M1/P2, `3 h` diagramas, `5 h` testing, `2 h` reuniones) | **7 / 10** *(actualizado en `#71` el 12/12)* |
 | **Pablo Sánchez Orozco** (`@PabloSanchezOr`) | Módulos 1 y 6 | **8 h** (`3 h` código, `1,5 h` diagramas, `2,5 h` testing, `1 h` reuniones) | Pendiente |
 | **Javier Gómez-Lobo Ramírez** (`@javiglr`) | Módulo 7 y CI | **36 h** (`22 h` Mód. 7, `5 h` diagramas, `3 h` CI/JaCoCo, `5 h` Testing E3, `1 h` revisiones/reuniones) | **9 / 10** *(actualizado en `#71` el 12/12)* |
-| **Carlos de la Dueña Marques** (`@carldm011`) | Módulo 5 | **6 h** en `#101` *(faltan horas de CU-12/18/19/20 y Testing en `#71`)* | Pendiente |
-| **Marcos Díaz-Pavón Romero** (`@marcoss66`) | Módulo 4 | **2 h** en `#64` *(faltan horas de CU-02/24, diagramas y Testing en `#71`)* | Pendiente |
+| **Carlos de la Dueña Marques** (`@carldm011`) | Módulo 5 | **30,5 h** (`13,5 h` Mód. 5, `6 h` VP `#101`, `11 h` Testing P1/P2/P3) *(pendiente volcado al Excel con Pablo)* | **7 / 10** *(completo en `#71` y Wiki)* |
+| **Marcos Díaz-Pavón Romero** (`@marcoss66`) | Módulo 4 | **23 h** (`11 h` Mód. 4, `1 h` PR `#91`, `3 h` diagramas, `6 h` Testing E3, `2 h` reuniones/PR) *(pendiente volcado al Excel)* | **9 / 10** *(completo en `#71` y Wiki)* |
 | **Inés Ballesteros Ontalba** (`@Neesii`) | Módulo 2 | **25 h** (`9 h` Mód. 2, `5 h` RBAC/ISO 25010, `6 h` diagramas VP, `3 h` Testing E3, `2 h` reuniones/PRs) | **8 / 10** *(completo en `#71` y Wiki el 12/12)* |
 
 ---

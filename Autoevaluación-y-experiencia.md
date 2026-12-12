@@ -1,7 +1,7 @@
 # <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/autoevaluacion.svg" width="34" align="absmiddle" alt=""> Autoevaluación, Diario del Proyecto y Experiencia (AI4SE)
 
 > **Plazo de cierre:** 12/12/2026 ([#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71)) · **Grupo:** `3B2.02` · **Entrega final:** 15/12/2026  
-> **Nota de coordinación:** Las secciones 1, 2, 4 y 5 recogen la síntesis común del proyecto consolidada al `12/12/2026` para el cierre de la release `v1.0.0` ([#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72)). En la sección 3, Jorge (`@jorgeeprado`), Pedro (`@pedrodlafuente`), Javier (`@javiglr`) e Inés (`@Neesii`) ya han registrado su nota individual, sus horas y sus modelos de IA; Marcos (`@marcoss66`) también los ha registrado; solo faltan la nota de Pablo y los datos de Carlos.
+> **Nota de coordinación:** Las secciones 1, 2, 4 y 5 recogen la síntesis común del proyecto consolidada al `12/12/2026` para el cierre de la release `v1.0.0` ([#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72)). En la sección 3, **`6` de los `7` integrantes** (`@jorgeeprado`, `@pedrodlafuente`, `@Neesii`, `@marcoss66`, `@carldm011` y `@javiglr`) ya han registrado sus horas reales, nota individual (`0–10`), autocrítica y experiencia con agentes de IA; únicamente falta la nota individual de Pablo (`@PabloSanchezOr`, `8 h` ya imputadas) en [#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71) para ejecutar el volcado final al Excel.
 
 ---
 
