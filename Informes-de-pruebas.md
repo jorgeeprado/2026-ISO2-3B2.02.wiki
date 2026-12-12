@@ -98,14 +98,14 @@ Dado que combinar de forma cartesiana (*All-Combinations*) todos los parámetros
 
 ---
 
-## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/backlog.svg" width="28" align="absmiddle" alt=""> 4. Brechas pendientes de testing
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/backlog.svg" width="28" align="absmiddle" alt=""> 4. Brechas conocidas de testing (cerradas o asumidas en `v1.0.0`)
 
 | Brecha | Dónde | Referencia | Responsable | Estado |
 | :--- | :--- | :---: | :--- | :---: |
-| Suites `*CalidadIso25010Test` en M1, M5 y M6, y `SescamClientViewTest` | Esos módulos y `frontend` | [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69) (cerrada) | Responsables de módulo | Mejora opcional tras `v1.0.0` |
-| Ramas por debajo del 80 % en M5 y `frontend` | Esos dos módulos | [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69) (cerrada) | Responsables de módulo | Mejora opcional |
-| JaCoCo en `integracion-e2e` | `integracion-e2e` | [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69) (cerrada) | Jorge | Opcional |
-| `CU-13` no envía el recordatorio de cita de `CU-02`: no hay test que lo cubra porque el código no lo hace | M1 y M4 | `D-057` | Responsables del Módulo 1 y coordinador | Pendiente de decisión |
+| Suites `*CalidadIso25010Test` en M1, M5 y M6, y `SescamClientViewTest` | Esos módulos y `frontend` | [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69) (cerrada) | Responsables de módulo | ✅ Asumida: mejora opcional tras `v1.0.0` |
+| Ramas por debajo del 80 % en M5 y `frontend` | Esos dos módulos | [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69) (cerrada) | Responsables de módulo | ✅ Asumida: el check del 80 % se cumple en instrucciones; mejora opcional |
+| JaCoCo en `integracion-e2e` | `integracion-e2e` | [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69) (cerrada) | Jorge | ✅ Asumida: opcional |
+| `CU-13` no envía el recordatorio de cita de `CU-02`: no hay test que lo cubra porque el código no lo hace | M1 y M4 | `D-057` | Responsables del Módulo 1 y coordinador | ✅ Asumida y documentada en `D-057`: se entrega así |
 
 Cerradas desde el 05/12: alerta de `CU-24` antes del aviso al paciente, con 4 tests ([PR #111](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/111), [#110](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/110)); estudio DICOM no válido → 400 en el portal, con un test unitario y otro E2E HTTP ([PR #107](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/107)); suite ISO 25010, RBAC y auditoría del Módulo 2 ([PR #121](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/121)). La issue [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69) (testing, cobertura y CI) se cerró el 05/12.
 
