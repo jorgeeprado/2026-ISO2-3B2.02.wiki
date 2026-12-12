@@ -88,7 +88,7 @@ gantt
 
 | Tarjeta | Qué es | Responsable(s) | Estado | Prioridad | Inicio → Entrega |
 | :--- | :--- | :--- | :---: | :---: | :---: |
-| [#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71) | It. N.4: horas reales y autoevaluación (imputados: Jorge `85 h` + `10/10`, Pedro `21 h` + `7/10`, Pablo `8 h`; faltan Javier, Carlos, Marcos e Inés) | Todo el equipo | In Progress | Media | 04/12 → 12/12 |
+| [#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71) | It. N.4: horas reales y autoevaluación (imputados: Jorge `85 h` + `10/10`, Pedro `21 h` + `7/10`, Javier `36 h` + `9/10`, Pablo `8 h`; faltan nota de Pablo y cierre de Carlos, Marcos e Inés) | Todo el equipo | In Progress | Media | 04/12 → 12/12 |
 | [#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72) | It. N.5: rama `release/v1.0.0`, versiones Maven, PR a `main`, tag y GitHub Release | `@jorgeeprado` | In Progress | Alta | 04/12 → 13/12 |
 | [#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76) | Entrega 2 · Pareja 1: los tres pasos hechos ([actas nº 9, 12 y 14](Actas-de-reuniones)); P2 en `main` ([PR #8](https://github.com/PabloSanchezOr/ISO2-2026-Grupo3B2.02-Testing-P2/pull/8), 11/12); lista para cerrar el 15/12 | `@jorgeeprado`, `@carldm011` | In Review | Crítica | 01/12 → 14/12 |
 | [#77](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/77) | Entrega 2 · Pareja 2: los tres pasos hechos ([actas nº 10, 15 y 17](Actas-de-reuniones); P3 en `main` [PR #6](https://github.com/Neesii/ISO2-2026-Grupo3B2.02-Testing-P3/pull/6), 11/12). Invitación enviada a Carmen en P2 confirmada por Pablo (pendiente de aceptar) | `@pedrodlafuente`, `@PabloSanchezOr` | In Progress | Crítica | 01/12 → 14/12 |
