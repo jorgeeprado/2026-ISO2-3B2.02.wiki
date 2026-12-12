@@ -21,7 +21,7 @@ flowchart LR
     G --> H["Merge y tarjeta en Done"]
 ```
 
-1. Consulta primero [`AGENTS.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/AGENTS.md) y parte de `develop` actualizada (`git pull origin develop`), **rama por defecto del repositorio (`D-058`)**.
+1. Consulta primero [`AGENTS.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/AGENTS.md) y parte de `develop` actualizada (`git pull origin develop`), **la rama de integración**. Desde `v1.0.0` la rama por defecto es `main` (`D-062`): al abrir la PR, elige `develop` como base.
 2. Crea la rama con el prefijo que toque y un nombre corto (para evitar `MAX_PATH` en Windows): `feature/CUXX-descripcion`, `fix/…`, `docs/…` o `chore/…`.
 3. Referencia la issue en cada commit (`#N`) sin firmas automáticas de IA en el mensaje de commit.
 4. Antes de subir, ejecuta **`mvn -B clean verify`** en local: deben pasar todos los tests (**`650` en verde**, `0` fallos) y los umbrales de JaCoCo (≥ 80 %).

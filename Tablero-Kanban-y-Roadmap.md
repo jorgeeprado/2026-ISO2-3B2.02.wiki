@@ -1,7 +1,7 @@
 # <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/kanban.svg" width="34" align="absmiddle" alt=""> Tablero Kanban, Roadmap y Releases
 
 > **Proyecto en GitHub Projects:** [SESCAM · Tablero Kanban PUD (3B2.02)](https://github.com/users/jorgeeprado/projects/1) · **Estado a:** 12/12/2026 · **Entrega final:** 15/12/2026
-> **Release anterior en `main`:** [`v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0) · **`develop`:** `7ff00af`, **650 tests en verde** ([PR #132](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/132) aprobada por `@marcoss66`, `#71` cerrada el 12/12) · **Release en curso:** rama **`release/v1.0.0`** (`12` `pom.xml` en `1.0.0`, `D-061`) en [PR #133](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/133) → `main` (`Ref #72`)
+> **Release en `main` (rama por defecto, `D-062`):** [`v1.0.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v1.0.0) (12/12, [PR #133](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/133), `32bbb38`) · **Anterior:** [`v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0) · **`develop`:** `7ff00af`, **650 tests en verde** ([PR #132](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/132) aprobada por `@marcoss66`, `#71` cerrada el 12/12) · **Pendiente:** retrofusión `main` → `develop` en [PR #134](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/134), después de [PR #135](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/135) (`#72`)
 
 > [!NOTE]
 > El proyecto de GitHub es público: cualquiera puede abrir sus vistas. Esta página resume su estado con los mismos datos (estado, prioridad, fecha de inicio y fecha de entrega de cada tarjeta).
@@ -18,14 +18,14 @@
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/kanban.svg" width="28" align="absmiddle" alt=""> 2. Flujo del tablero a 12/12/2026
 
-**74 tarjetas:** 46 issues y 28 Pull Requests (todas completas con prioridad, fechas y hito). No queda nada en *Product Backlog* ni en *Ready*; las **27 PR** anteriores están ya fusionadas (incluida [PR #132](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/132) que cerró `#71`) y [PR #133](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/133) (`release/v1.0.0` → `main`) está en *In Review* esperando aprobación de un compañero.
+**76 tarjetas:** 46 issues y 30 Pull Requests (todas completas con prioridad, fechas y hito). No queda nada en *Product Backlog* ni en *Ready*; **28 PR** ya están fusionadas (incluidas [PR #132](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/132), que cerró `#71`, y [PR #133](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/133), la release `v1.0.0`), y [PR #135](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/135) (`main` por defecto, `D-062`) y [PR #134](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/134) (retrofusión a `develop`) están en *In Review* esperando la aprobación de un compañero.
 
 ```mermaid
 flowchart LR
     PB["Product Backlog · 0"] --> RD["Ready · 0"]
     RD --> IP["In Progress · 3<br/>#77 · #78 · #79"]
-    IP --> IR["In Review · 3<br/>#76 · #72 · PR #133"]
-    IR --> DN["Done · 68<br/>41 issues cerradas + 27 PR fusionadas"]
+    IP --> IR["In Review · 4<br/>#76 · #72 · PR #134 · PR #135"]
+    IR --> DN["Done · 69<br/>41 issues cerradas + 28 PR fusionadas"]
     classDef pend fill:#f1f5f9,stroke:#334155,color:#0f172a
     classDef curso fill:#e0e7ff,stroke:#3730A3,color:#1e1b4b
     classDef hecho fill:#dcfce7,stroke:#166534,color:#052e16
@@ -39,8 +39,8 @@ flowchart LR
 | **Product Backlog** | 0 | — | Se planifica cuando hay fecha de inicio |
 | **Ready** | 0 | — | Alguien la empieza y crea su rama desde `develop` |
 | **In Progress** | 3 | Entrega 2 ([#77](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/77), [#78](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/78), [#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79)) pendientes de cierre definitivo el 15/12 | Se abre la PR o se cierra en la entrega final |
-| **In Review** | 3 | [#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76) (Pareja 1 con los 3 pasos terminados, se cierra el 15/12), [#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72) (`release/v1.0.0`) y [PR #133](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/133) (`release/v1.0.0` → `main`, `12` POMs en `1.0.0`, esperando `Approve`) | Se aprueba, se fusiona a `main`, se crea tag `v1.0.0` y se retrofusiona a `develop` (`Closes #72`) |
-| **Done** | 68 | Los 24 casos de uso, las iteraciones N.1–N.4 ([#68](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/68)–[#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71), [#104](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/104) cerradas), la alerta de `CU-24` ([#110](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/110)), los diagramas por módulo ([#98](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/98)–[#103](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/103)) y las **27 PR** cerradas en `develop` (incluida [PR #132](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/132)) | — |
+| **In Review** | 4 | [#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76) (Pareja 1 con los 3 pasos terminados, se cierra el 15/12), [#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72) (release `v1.0.0` publicada; falta la retrofusión), [PR #135](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/135) (`main` por defecto, `D-062`) y [PR #134](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/134) (retrofusión `main` → `develop`), las dos esperando `Approve` | Se aprueba, se fusiona a `main`, se crea tag `v1.0.0` y se retrofusiona a `develop` (`Closes #72`) |
+| **Done** | 69 | Los 24 casos de uso, las iteraciones N.1–N.4 ([#68](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/68)–[#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71), [#104](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/104) cerradas), la alerta de `CU-24` ([#110](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/110)), los diagramas por módulo ([#98](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/98)–[#103](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/103)) y las **27 PR** cerradas en `develop` (incluida [PR #132](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/132)) | — |
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/roadmap.svg" width="28" align="absmiddle" alt=""> 3. Roadmap hasta el 15 de diciembre
 
@@ -64,7 +64,8 @@ gantt
     PR #129 y #130 M3 + Portal HIS/RIS      :done, 2026-12-12, 2026-12-12
     PR #131 docs Inés y 650 tests            :done, 2026-12-12, 2026-12-12
     PR #132 capturas HIS/RIS y horarios      :done, 2026-12-12, 2026-12-12
-    PR #133 release v1.0.0 a main   :active, 2026-12-12, 2026-12-13
+    PR #133 release v1.0.0 a main   :done, 2026-12-12, 2026-12-12
+    PR #135 y #134 main por defecto y retrofusión :active, 2026-12-12, 2026-12-13
     section Iteración N
     E2E y Portal Web (#68)                   :done, 2026-11-30, 2026-12-13
     CU-01 cierre funcional (#106, PR #108)   :done, 2026-12-04, 2026-12-08
@@ -92,7 +93,9 @@ gantt
 
 | Tarjeta | Qué es | Responsable(s) | Estado | Prioridad | Inicio → Entrega |
 | :--- | :--- | :--- | :---: | :---: | :---: |
-| [PR #133](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/133) | Corte final `release/v1.0.0` → `main` (`12` `pom.xml` en `1.0.0`, `D-061`, captura Kanban renovada, `Ref #72`, esperando `Approve`) | `@jorgeeprado` | In Review | Alta | 12/12 → 13/12 |
+| [PR #133](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/133) | Corte final `release/v1.0.0` → `main` (`12` `pom.xml` en `1.0.0`, `D-061`), aprobada por `@marcoss66` y fusionada; release [`v1.0.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v1.0.0) publicada | `@jorgeeprado` | Done | Alta | 12/12 → 12/12 |
+| [PR #135](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/135) | `main` como rama por defecto tras `v1.0.0` (`D-062`, solo documentación) | `@jorgeeprado` | In Review | Alta | 12/12 → 13/12 |
+| [PR #134](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/134) | Retrofusión `main` → `develop` tras `v1.0.0` (se fusiona después de la #135; luego se cierra `#72`) | `@jorgeeprado` | In Review | Alta | 12/12 → 13/12 |
 | [#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72) | It. N.5: rama `release/v1.0.0`, versiones Maven a `1.0.0`, PR a `main`, tag/Release `v1.0.0` y retrofusión a `develop` | `@jorgeeprado` | In Review | Alta | 04/12 → 13/12 |
 | [#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76) | Entrega 2 · Pareja 1: los tres pasos hechos ([actas nº 9, 12 y 14](Actas-de-reuniones)); P2 en `main` ([PR #8](https://github.com/PabloSanchezOr/ISO2-2026-Grupo3B2.02-Testing-P2/pull/8), 11/12); lista para cerrar el 15/12 | `@jorgeeprado`, `@carldm011` | In Review | Crítica | 01/12 → 14/12 |
 | [#77](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/77) | Entrega 2 · Pareja 2: los tres pasos hechos ([actas nº 10, 15 y 17](Actas-de-reuniones); P3 en `main` [PR #6](https://github.com/Neesii/ISO2-2026-Grupo3B2.02-Testing-P3/pull/6), 11/12). Invitación enviada a Carmen en P2 confirmada por Pablo (pendiente de aceptar) | `@pedrodlafuente`, `@PabloSanchezOr` | In Progress | Crítica | 01/12 → 14/12 |
@@ -107,7 +110,7 @@ gantt
 | [`v0.2.0` · Hito 1](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/2) | ✅ Cerrado (05/12) | 4 / 4 | Oleada 1 (`CU-12`, `CU-14`, `CU-17`, `CU-18`). `CU-17` se integró con la [PR #96](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/96) el 03/12. Sin release (`D-045`) |
 | [`v0.3.0` · Hito 2](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/3) | ✅ Cerrado (05/12) | 8 / 8 | Oleada 2 (`CU-01`, `CU-06`, `CU-07`, `CU-08`, `CU-13`, `CU-15`). El cierre funcional de `CU-01` se completó el 05/12 con la [PR #108](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/108) ([#106](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/106)). Sin release (`D-045`) |
 | [`v0.4.0` · Hito 3](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/4) | ✅ Cerrado y publicado | 7 / 7 | Única release en `main`: [**`v0.4.0`**](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0) (PR #82, `97ea2ca`, 30/11) y apertura de `0.5.0-SNAPSHOT` en `develop` (PR #83) |
-| [`v1.0.0` · Hito final](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/5) | 🟡 En revisión | 21 / 26 issues | Cerradas la Oleada 4, `CU-01` ([#106](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/106)), las iteraciones N.1–N.4 ([#68](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/68)–[#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71), [#104](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/104)), la alerta de `CU-24` ([#110](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/110)) y los diagramas por módulo ([#98](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/98)–[#103](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/103)) (`69` elementos cerrados entre issues y PRs). Abiertas: [#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72) (con [PR #133](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/133) en revisión hacia `main`) y [#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76)–[#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79) (Entrega 2 `15/12`) |
+| [`v1.0.0` · Hito final](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/5) | 🟡 `v1.0.0` publicada, hito abierto hasta el 15/12 | 21 / 26 issues | Cerradas la Oleada 4, `CU-01` ([#106](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/106)), las iteraciones N.1–N.4 ([#68](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/68)–[#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71), [#104](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/104)), la alerta de `CU-24` ([#110](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/110)) y los diagramas por módulo ([#98](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/98)–[#103](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/103)) (`70` elementos cerrados entre issues y PRs, con la release [PR #133](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/133)). Abiertas: [#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72) (retrofusión en [PR #134](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/134)) y [#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76)–[#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79) (Entrega 2 `15/12`) |
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/guia.svg" width="28" align="absmiddle" alt=""> 5. Cómo mantener el tablero al día
 
