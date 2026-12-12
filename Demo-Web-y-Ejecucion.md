@@ -1,6 +1,6 @@
 # <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/portal.svg" width="34" align="absmiddle" alt=""> Demo Web Cliente-Servidor y guía de ejecución
 
-> **Estado a 11/12/2026** (`develop` en `8063308`, 647 tests en verde):
+> **Estado a 12/12/2026** (`develop` en `861a092` + PR #128, 647 tests en verde):
 > - **Release [`v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0) (en `main`):** Cierre estable de la **Oleada 3 / Módulo 3** (`CU-22`, `CU-10`, `CU-19`, `CU-02`, `CU-09`, `CU-03`, `97ea2ca`). *(Las versiones `v0.1.0–v0.3.0` no llegaron a publicarse como tags y quedan registradas como desviación en [Decisiones](Decisiones) `D-045`).*
 > - **Integración E2E y Portal Web ([PR #84](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84) fusionada en `develop` el 04/12 · Issue [#68](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/68), cerrada el 05/12; llega a `main` con la release `v1.0.0` del 13/12, [#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72)):** Ensambla el frontend completo con los 7 módulos reales del backend y levanta una aplicación web interactiva en `http://127.0.0.1:8080`.
 > - **Manual de usuario por perfil**, con capturas reales: [`docs/manual/manual-usuario-sescam.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/manual/manual-usuario-sescam.md) (integrado con la [PR #105](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/105)).

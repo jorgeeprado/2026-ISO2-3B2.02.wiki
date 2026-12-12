@@ -1,13 +1,13 @@
 # <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/tests.svg" width="34" align="absmiddle" alt=""> Informes de pruebas, diseño de casos y cobertura (Surefire y JaCoCo)
 
 > **Prácticas de referencia:** S.02.07 (integración continua con Maven) · S.04.01 (diseño de pruebas JUnit y CI) · S.04.02 (informes Surefire y JaCoCo)
-> **Última build de la CI:** 11/12/2026 sobre `develop` (`8063308`, tras fusionar las PR #120, #122, #124 y #125): **647 tests en verde** y el `check` de JaCoCo cumplido en los 8 módulos con lógica  
+> **Última build verificada:** `12/12/2026` sobre `develop` (`861a092` + PR #128 en curso, con los 12 artefactos): **647 tests en verde** y el `check` de JaCoCo cumplido en los 8 módulos con lógica  
 > **Última medición completa de cobertura:** 05/12/2026 sobre `286f238` con `mvn -B clean verify`, Java 17. Después solo han cambiado los Módulos 2 y 3, cuyas cifras nuevas se indican en la tabla
 > **Workflow de CI:** [`.github/workflows/maven.yml` (*Build con Maven*)](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/.github/workflows/maven.yml) · **Entrega 2:** [Parte Testing](Parte-Testing)
 
 <table>
 <tr>
-<td align="center" width="25%"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/tests.svg" width="40" alt=""><br><b>647</b><br><sub>tests en verde, 0 fallos (CI, 11/12)</sub></td>
+<td align="center" width="25%"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/tests.svg" width="40" alt=""><br><b>647</b><br><sub>tests en verde, 0 fallos (CI, 12/12)</sub></td>
 <td align="center" width="25%"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/cobertura.svg" width="40" alt=""><br><b>91,47 %</b><br><sub>instrucciones cubiertas (05/12)</sub></td>
 <td align="center" width="25%"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/codigo.svg" width="40" alt=""><br><b>77,37 %</b><br><sub>ramas cubiertas (05/12)</sub></td>
 <td align="center" width="25%"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/ci.svg" width="40" alt=""><br><b>8 / 8</b><br><sub>módulos sobre el umbral del 80 %</sub></td>
@@ -29,9 +29,16 @@ mvn -B clean verify
 ```
 
 Dónde quedan los informes:
-- **Surefire (JUnit 5):** `<módulo>/target/surefire-reports/*.txt` y `TEST-*.xml`.
-- **JaCoCo 0.8.12:** `<módulo>/target/site/jacoco/index.html` y `jacoco.csv`.
+- **Surefire (JUnit `5.10.2`, `D-003`):** `<módulo>/target/surefire-reports/*.txt` y `TEST-*.xml`.
+- **JaCoCo 0.8.12:** `<módulo>/target/site/jacoco/index.html` y `jacoco.csv` (y opcionalmente `mvn -B clean verify site` para el sitio Maven integrado).
 - **GitHub Actions:** [Actions → Build con Maven](https://github.com/jorgeeprado/2026-ISO2-3B2.02/actions/workflows/maven.yml). Es el check obligatorio **`build`** del Ruleset de `develop` y `main`.
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/imagenes/github-actions-ci-verde.png"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/ci.svg" width="16" align="absmiddle" alt=""> <img src="https://raw.githubusercontent.com/jorgeeprado/2026-ISO2-3B2.02/develop/docs/imagenes/github-actions-ci-verde.png" width="380" alt="Workflow Build con Maven en verde en GitHub Actions"></a><br><sub>Ejecución en verde de <i>Build con Maven</i> en GitHub Actions</sub></td>
+<td align="center" width="50%"><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/imagenes/jacoco-cobertura-resumen.png"><img src="https://raw.githubusercontent.com/jorgeeprado/2026-ISO2-3B2.02/develop/docs/imagenes/jacoco-cobertura-resumen.png" width="380" alt="Informe HTML de cobertura JaCoCo del Módulo 3"></a><br><sub>Informe HTML generado por JaCoCo (Módulo 3)</sub></td>
+</tr>
+</table>
 
 > [!IMPORTANT]
 > Mide siempre con `clean`. Sin él, Surefire puede ejecutar tests ya borrados del código que siguen compilados en `target/`: el 04/12 un build sin `clean` dio 607 tests porque seguía ejecutando un test antiguo del catálogo (`CatalogoServiceImplTest`). La cifra real ese día era **599**.
@@ -101,3 +108,13 @@ Dado que combinar de forma cartesiana (*All-Combinations*) todos los parámetros
 Cerradas desde el 05/12: alerta de `CU-24` antes del aviso al paciente, con 4 tests ([PR #111](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/111), [#110](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/110)); estudio DICOM no válido → 400 en el portal, con un test unitario y otro E2E HTTP ([PR #107](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/107)); suite ISO 25010, RBAC y auditoría del Módulo 2 ([PR #121](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/121)). La issue [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69) (testing, cobertura y CI) se cerró el 05/12.
 
 Ya cerradas desde el 03/12: alineación de `CU-17` con `ICatalogoConfiguracionService` ([PR #96](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/96)) y suite E2E dentro del CI ([PR #84](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/84)). El 05/12 se cerró `CU-01`: controlador, tests y `listarCitasPorPaciente` corregido ([PR #108](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/108), [#106](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/106)).
+
+### Trazabilidad de fallos detectados y cerrados (issues de bugs)
+
+| Proyecto | Issue | Fallo detectado por las pruebas | Resolución verificada |
+| :--- | :---: | :--- | :--- |
+| **SESCAM (Módulo 1 · `CU-01`)** | [#106](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/106) | Faltaba `AutogestionCitasController` y `listarCitasPorPaciente` requería corrección | ✅ Cerrada el `05/12` en [PR #108](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/108) (+6 tests) |
+| **SESCAM (Módulo 3 · `CU-09`/`CU-24`)** | [#110](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/110) | La alerta crítica de `CU-24` no se enviaba si fallaba el aviso previo `CU-02` (`RN-06`) | ✅ Cerrada el `05/12` en [PR #111](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/111) (`D-053`, +4 tests) |
+| **SESCAM (`frontend` / M3)** | — | Estudio DICOM inválido en portal devolvía error no controlado en lugar de `400` | ✅ Resuelto en [PR #107](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/107) (+2 tests M3/E2E) |
+| **Entrega 2 · Testing P1** | [P1 #2](https://github.com/jorgeeprado/ISO2-2026-Grupo3B2.02-Testing-P1/issues/2) | Discrepancia en el caso `X-01` al cruzar franjas/tarifas de aparcamiento | ✅ Cerrada tras verificación en `develop` / `main` |
+| **Entrega 2 · Testing P2** | [P2 #2](https://github.com/PabloSanchezOr/ISO2-2026-Grupo3B2.02-Testing-P2/issues/2) | Entrada `Double.NaN` en notas/rentas no lanzaba validación esperada | ✅ Cerrada mediante [PR #4 del P2](https://github.com/PabloSanchezOr/ISO2-2026-Grupo3B2.02-Testing-P2/pull/4) |

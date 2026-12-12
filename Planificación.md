@@ -11,7 +11,7 @@
 - **Jornada laboral humana:** 40 horas/semana por consultor junior (`25 €/hora`).
 - **Coste fijo Iteración 0 (Inicio):** 1.000,00 €.
 - **Coste fijo Iteración N (Transición / Cierre):** 2.000,00 €.
-- **Coste de Licencias IA:** 0,00 € adicionales (licencias académicas UCLM para GitHub Copilot y Gemini / Antigravity).
+- **Coste de Licencias IA:** 0,00 € adicionales (entornos empleados con licencias académicas y planes personales de los miembros: Claude Sonnet/Opus, Claude Code, Gemini/Gemini CLI, Codex GPT y GitHub Copilot).
 - **Reducción de esfuerzo estimada con IA:** ~60%–70% en generación repetitiva (esqueletos MVC, DTOs, repositorios en memoria y plantillas de test), manteniendo el 30%–40% de esfuerzo humano en diseño de contratos, auditoría *man-in-the-loop*, reglas de negocio, pruebas Mockito y revisión de PRs.
 
 ### Presupuesto Global por Fases PUD
@@ -29,13 +29,13 @@
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/release.svg" width="28" align="absmiddle" alt=""> 2. Calendario de Liberaciones (Releases SemVer y Milestones GitHub)
 
-| Milestone / Release | Fecha Objetivo | Alcance Funcional | Estado a 11/12/2026 |
+| Milestone / Release | Fecha Objetivo | Alcance Funcional | Estado a 12/12/2026 |
 | :--- | :---: | :--- | :--- |
 | **[v0.1.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/1) · Hito 0 (Inicio)** | 28/10/2026 *(plan.)* | Esqueleto multimódulo Maven, contratos compartidos, DTOs y guardarraíles SDD (`It. 0`). | ✅ **Cerrado (`1/1`)** — No publicada como release en GitHub (`D-045`); consolidada en `v0.4.0`. |
 | **[v0.2.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/2) · Hito 1 (Oleada 1)** | 04/11/2026 *(plan.)* | `CU-17` (Catálogo), `CU-18` (RBAC), `CU-12` (Pacientes) y `CU-14` (Agendas diarias). | ✅ **Hito cerrado (`4/4`)** el 05/12 — No publicada como release (`D-045`); `CU-17` (`#6`) integrada en `develop` vía [PR #96](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/96) el 03/12. |
 | **[v0.3.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/3) · Hito 2 (Oleada 2 - Bloque 1)** | 13/11/2026 *(plan.)* | `CU-06`, `CU-07` (Prescripción), `CU-15` (Listas espera), `CU-13` (Citación), `CU-01` y `CU-08`. | ✅ **Hito cerrado (`8/8`)** el 05/12 — No publicada como release (`D-045`); consolidada en `v0.4.0`. El cierre funcional de `CU-01` sigue en [#106](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/106). |
 | **[v0.4.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/4) · Hito 3 (Oleada 3)** | 27/11/2026 *(30/11)* | `CU-22`, `CU-10` (Realización), `CU-19` (Auditoría), `CU-02` (Notificaciones), `CU-09` (Informes/DICOM) y `CU-03` (Historial). | ✅ **Primera Release real liberada en `main`** — **[Release `v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0)** (PR #80, #81, #82). |
-| **[v1.0.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/5) · Hito Final (Oleada 4 + It. N + Ent. 2)** | 15/12/2026 | `CU-23`, `CU-24`, `CU-05`, `CU-04`, `CU-20`, `CU-11`, `CU-16`, `CU-21` + Iteración N (#68–#72) + Entrega 2 (#76–#79). | 🟡 **`25/31` cerradas**: Oleada 4, integración E2E y testing (#68, #69), diagramas y especificación en Visual Paradigm (#70, #98–#104, [PR #126](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/126)) y `CU-01` (#106). Abiertas: horas y autoevaluaciones ([#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71)), release ([#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72)) y Entrega 2 ([#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76)–[#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79)). `develop` en `0.5.0-SNAPSHOT` con `647` tests. Release prevista el 13/12 — Ver [Tablero Kanban y Roadmap](Tablero-Kanban-y-Roadmap). |
+| **[v1.0.0](https://github.com/jorgeeprado/2026-ISO2-3B2.02/milestone/5) · Hito Final (Oleada 4 + It. N + Ent. 2)** | 15/12/2026 | `CU-23`, `CU-24`, `CU-05`, `CU-04`, `CU-20`, `CU-11`, `CU-16`, `CU-21` + Iteración N (#68–#72) + Entrega 2 (#76–#79). | 🟡 **`25/31` cerradas**: Oleada 4, integración E2E y testing (#68, #69), diagramas y especificación en Visual Paradigm (#70, #98–#104, [PR #126](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/126)) y `CU-01` (#106). En `#71` (`12/12`) ya figuran `AGENTS.md`, el Excel/CSV de imputaciones, `develop` por defecto (`D-058`) y las `85 h` + nota (`10/10`) de Jorge (`PR #128`). Faltan imputaciones/notas del resto en [#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71), release `v1.0.0` ([#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72)) y entrega Moodle ([#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76)–[#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79)). Ver [Tablero Kanban y Roadmap](Tablero-Kanban-y-Roadmap). |
 
 ---
 
@@ -74,7 +74,30 @@
 - **It. 24 (`CU-21`):** Generar estadísticas globales y cuadros de mando (`modulo-analitica-estadisticas`, Javier)
 
 ### Cierre del Proyecto — Fase de Transición (v1.0.0)
-- **It. N (`#68` a `#72`, `#98`–`#104`, `#106`):** Integración global E2E (`frontend` + `backend`, ✅ PR #84 el 04/12), pruebas T4/T5, cobertura JaCoCo ≥ 80 % y CI (✅ PR #92), modelado Visual Paradigm (Fase 1 y 2 ✅; diagramas por caso de uso de los 7 módulos ✅ el 09/12, PR #120 y #122, `D-055`; `115` diagramas en `SESCAM.vpp`), especificación de los 24 casos de uso en la wiki y en VP (✅ `11/12`, `D-056`, PR #126; `#104` y `#70` cerradas), manual de usuario (✅ PR #105, revisado el 11/12), cierre de `CU-01` (✅ PR #108, 05/12), borrador completo de [Autoevaluación](Autoevaluación-y-experiencia) y seguimiento de horas (#71, 12/12; PR #127) y release final `v1.0.0` en `main` (#72, 13/12).
+- **It. N (`#68` a `#72`, `#98`–`#104`, `#106`):** Integración global E2E (`frontend` + `backend`, ✅ PR #84 el 04/12), pruebas T4/T5, cobertura JaCoCo ≥ 80 % y CI (✅ PR #92), modelado Visual Paradigm (Fase 1 y 2 ✅; diagramas por caso de uso de los 7 módulos ✅ el 09/12, PR #120 y #122, `D-055`; `115` diagramas en `SESCAM.vpp`), especificación de los 24 casos de uso en la wiki y en VP (✅ `11/12`, `D-056`, PR #126; `#104` y `#70` cerradas), manual de usuario (✅ PR #105, revisado el 11/12), cierre de `CU-01` (✅ PR #108, 05/12), estructura de [Autoevaluación](Autoevaluación-y-experiencia) (PR #127) y ajuste final del `12/12` (`AGENTS.md`, `D-058` con `develop` por defecto y ramas conservadas, hoja exportable `.xlsx`/`.csv`, horas/nota de Jorge y memoria Testing `52` págs. en [PR #128](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/128)). Queda completar `#71` y liberar `v1.0.0` en `main` (`#72`, 13/12).
+
+---
+
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/cobertura.svg" width="28" align="absmiddle" alt=""> 4. Control de fechas (`Fin Previsto` vs `Fin Real`), versión del módulo e imputación de horas (`#71`)
+
+- **Hoja exportable oficial (`Excel` + `CSV`):** [`docs/imputaciones-horas-3B2.02.xlsx`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/imputaciones-horas-3B2.02.xlsx) y [`docs/imputaciones-horas-3B2.02.csv`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/imputaciones-horas-3B2.02.csv) — recogen las **30 filas** (`It. 0` a `It. N.5`) con `Inicio`, `Fin Previsto`, `Fin Real`, `Versión Módulo` (planificada por hito frente a `0.1.0-SNAPSHOT` real en `pom.xml` según `D-045`), estimación con/sin IA y horas reales, además del resumen por integrante.
+- **Control rápido por oleada (`Fin Previsto` vs `Fin Real`):**
+  - **It. 0 (`#67`):** Previsto `02/11/2026` → Real `29/11/2026` (consolidación Cliente-Servidor `PR #58`, `D-032`) · Plan. `v0.1.0` / `0.1.0-SNAPSHOT` · Est. `80 h / 40 h` → `40 h` fase (`14 h` efectivas Jorge).
+  - **Oleada 1 (`#6`–`#9`, It. 1–4):** Previsto `16/11–18/11` → Real `10/11–03/12` (`CU-17` alineada el 03/12 en `PR #96`) · Plan. `v0.2.0` / `0.1.0-SNAPSHOT`.
+  - **Oleada 2 (`#10`, `#20`, `#40`–`#50`, It. 5–10):** Previsto `25/11` → Real `23/11–30/11` (cierre `CU-01` `#106` el `05/12`) · Plan. `v0.3.0` / `0.1.0-SNAPSHOT`.
+  - **Oleada 3 (`#11`, `#25`, `#26/#27`, `#56`, `#62`, `#63`, It. 11–16):** Previsto `02/12` → Real `04/11–30/11` (liberada en `main` como **`v0.4.0`**).
+  - **Oleada 4 (`#13`–`#15`, `#21`, `#48`, `#64`–`#66`, It. 17–24):** Previsto `04/12` → Real `23/11–03/12` (RBAC M2 el `09/12`) · Plan. `v1.0.0` / `0.1.0-SNAPSHOT`.
+  - **Iteración N (`#68`–`#72`, It. N.1–N.5):** Previsto `08/12–13/12` (entrega `15/12`) · `#68`–`#70` cerradas `05/12–11/12` · `#71` y `#72` en curso hacia **`v1.0.0`**.
+
+| Integrante | Módulos / Rol | Horas reales imputadas (`#71` e issues) | Nota individual (Wiki) |
+| :--- | :--- | :---: | :---: |
+| **Jorge Prado Novillo** (`@jorgeeprado`) | Coord. SCMP · Mód. 3 · E2E/CI/VP/E2 | **85 h** (`23 h` Mód. 3 + `32 h` Arq./E2E/CI + `19 h` VP/Wiki/SCMP + `11 h` Testing E2) | **10 / 10** |
+| **Pedro de la Fuente Pintado** (`@pedrodlafuente`) | Módulos 1 y 6 | **7–8 h** (`2–3 h` código, `2 h` diagramas, `2 h` testing, `1 h` reuniones) | Pendiente |
+| **Pablo Sánchez Orozco** (`@PabloSanchezOr`) | Módulos 1 y 6 | **8 h** (`3 h` código, `1,5 h` diagramas, `2,5 h` testing, `1 h` reuniones) | Pendiente |
+| **Javier Gómez-Lobo Ramírez** (`@javiglr`) | Módulo 7 y CI | **25 h** registradas en issues `#15`/`#14`/`#66`/`#103` *(falta confirmar total + CI en `#71`)* | Pendiente |
+| **Carlos de la Dueña Marques** (`@carldm011`) | Módulo 5 | **6 h** en `#101` *(faltan horas de CU-12/18/19/20 y Testing en `#71`)* | Pendiente |
+| **Marcos Díaz-Pavón Romero** (`@marcoss66`) | Módulo 4 | **2 h** en `#64` *(faltan horas de CU-02/24, diagramas y Testing en `#71`)* | Pendiente |
+| **Inés Ballesteros Ontalba** (`@Neesii`) | Módulo 2 | *Pendiente en `#71`* | Pendiente |
 
 ---
 

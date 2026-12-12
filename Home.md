@@ -1,20 +1,20 @@
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/banner-sescam.svg" width="100%" alt="SESCAM: Sistema Integral de Radiodiagnóstico e Imagen Médica. Ingeniería del Software II, grupo 3B2.02, ESI Ciudad Real (UCLM), curso 2026/27"></p>
 
-<p align="center"><b>Wiki oficial del proyecto SESCAM</b> · Proceso Unificado de Desarrollo (PUD) · Entrega final: <b>martes 15/12/2026</b><br><sub>Estado a 11/12/2026 · Coordinación y SCMP: Jorge Prado Novillo (<a href="https://github.com/jorgeeprado">@jorgeeprado</a>) · Profesora de prácticas: Carmen Ormeño (<a href="https://github.com/CarmenOrmeno">@CarmenOrmeno</a>)</sub></p>
+<p align="center"><b>Wiki oficial del proyecto SESCAM</b> · Proceso Unificado de Desarrollo (PUD) · Entrega final: <b>martes 15/12/2026</b><br><sub>Estado a 12/12/2026 · Coordinación y SCMP: Jorge Prado Novillo (<a href="https://github.com/jorgeeprado">@jorgeeprado</a>) · Profesora de prácticas: Carmen Ormeño (<a href="https://github.com/CarmenOrmeno">@CarmenOrmeno</a>)</sub></p>
 
 > [!TIP]
 > ¿Primera visita? Empieza por la [Demo Web](Demo-Web-y-Ejecucion) para ver el sistema funcionando, sigue con el [Tablero y Roadmap](Tablero-Kanban-y-Roadmap) para saber qué queda y termina en [Requisitos y casos de uso](Requisitos-y-casos-de-uso) para la trazabilidad completa.
 
-## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/diagnostico.svg" width="30" align="absmiddle" alt=""> Estado del proyecto a 11/12/2026
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/diagnostico.svg" width="30" align="absmiddle" alt=""> Estado del proyecto a 12/12/2026
 
 | Indicador | Valor | Detalle |
 | :--- | :--- | :--- |
 | <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/requisitos.svg" width="20" align="absmiddle" alt=""> Casos de uso | **24 de 24** implementados y especificados | Integrados en `develop`; flujo principal, alternativos, pre y postcondiciones en [Especificación de los 24 CU](Especificacion-de-casos-de-uso) y en `SESCAM.vpp` (`D-056`) |
-| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/tests.svg" width="20" align="absmiddle" alt=""> Tests Maven en `develop` | **647 en verde, 0 fallos** | CI *Build con Maven* del 11/12 en verde sobre `861a092` (PR #127), con los 12 artefactos · [Informes de pruebas](Informes-de-pruebas) |
+| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/tests.svg" width="20" align="absmiddle" alt=""> Tests Maven en `develop` | **647 en verde, 0 fallos** | CI *Build con Maven* en verde sobre `861a092` + [PR #128](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/128), con los 12 artefactos · [Informes de pruebas](Informes-de-pruebas) |
 | <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/cobertura.svg" width="20" align="absmiddle" alt=""> Cobertura JaCoCo | **91,47 %** instrucciones · **77,37 %** ramas (05/12) | El `check` de JaCoCo (≥ 80 % de instrucciones en los 8 módulos con lógica) sigue en verde en cada build de la CI |
-| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/ci.svg" width="20" align="absmiddle" alt=""> Integración continua | ✅ *Build con Maven* en cada PR | `main` y `develop` protegidas: check `build` + 1 aprobación de otra persona (`D-044`, `D-046`) |
+| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/ci.svg" width="20" align="absmiddle" alt=""> Integración continua | ✅ *Build con Maven* en cada PR | **`develop` por defecto** (`D-058`), `main` y `develop` protegidas: check `build` + 1 aprobación de otra persona (`D-044`, `D-046`) |
 | <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/kanban.svg" width="20" align="absmiddle" alt=""> Tablero Kanban | **69** elementos | 62 *Done* · 2 *In Review* ([#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76) y [PR #128](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/128)) · 5 *In Progress* ([#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71), [#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72), [#77](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/77), [#78](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/78) y [#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79)) |
-| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/backlog.svg" width="20" align="absmiddle" alt=""> GitHub | **46** issues · **81** PR | 40 issues cerradas y 6 abiertas · 77 PR fusionadas (incluida [PR #127](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/127)), 3 cerradas sin fusionar y 1 en revisión ([PR #128](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/128): memoria Testing ampliada a `52` págs.) |
+| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/backlog.svg" width="20" align="absmiddle" alt=""> GitHub | **46** issues · **81** PR | 40 issues cerradas y 6 abiertas · 77 PR fusionadas (incluida [PR #127](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/127)) y 1 en revisión ([PR #128](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/128): retoques SCMP finales + memoria `52` págs.) |
 | <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/release.svg" width="20" align="absmiddle" alt=""> Releases | [`v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0) en `main` | Hitos `v0.1.0`–`v0.4.0` cerrados · `v1.0.0`: 25 de 31 issues cerradas, release prevista el 13/12 ([#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72)) |
 | <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/uml.svg" width="20" align="absmiddle" alt=""> Modelado UML | **115** diagramas en `SESCAM.vpp` | 25 de casos de uso, 59 de clases (24 BCE, 24 MVC y 11 de diseño), 24 de secuencia y 7 de estados · PNG por módulo en [`docs/diagramas/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas) ([PR #120](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/120) y [PR #122](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/122), `D-055`) |
 
@@ -34,7 +34,7 @@
 <tr>
 <td valign="top"><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/wiki/Planificación"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/calendario.svg" width="44" alt=""></a><br><b><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/wiki/Planificación">Planificación</a></b><br><sub>Presupuesto de 15.000 €, esfuerzo con y sin IA, calendario SemVer y 26 iteraciones.</sub></td>
 <td valign="top"><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/wiki/Gestión-de-Configuración"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/git.svg" width="44" alt=""></a><br><b><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/wiki/Gestión-de-Configuración">Gestión de configuración (SCMP)</a></b><br><sub>Plan IEEE 828-2012, Git Flow, SemVer, protección de ramas y auditorías.</sub></td>
-<td valign="top"><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/wiki/Decisiones"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/decisiones.svg" width="44" alt=""></a><br><b><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/wiki/Decisiones">Decisiones (ADR)</a></b><br><sub>Resumen de <code>D-001</code> a <code>D-057</code> y enlace al registro completo.</sub></td>
+<td valign="top"><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/wiki/Decisiones"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/decisiones.svg" width="44" alt=""></a><br><b><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/wiki/Decisiones">Decisiones (ADR)</a></b><br><sub>Resumen de <code>D-001</code> a <code>D-058</code> y enlace al registro completo.</sub></td>
 </tr>
 <tr>
 <td valign="top"><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/wiki/Equipo-y-roles"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/equipo.svg" width="44" alt=""></a><br><b><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/wiki/Equipo-y-roles">Equipo y roles</a></b><br><sub>Los 7 integrantes, sus módulos y la matriz de revisión por pares.</sub></td>
@@ -53,7 +53,7 @@
 | Fecha | Qué hay que cerrar | Responsable |
 | :---: | :--- | :--- |
 | **11/12** | ✅ **Cerrado:** `SESCAM.vpp`, especificación de 24 CU y memoria integrados en `develop` ([PR #126](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/126) y [PR #127](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/127); [#104](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/104) y [#70](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/70) cerradas). Ampliación de la memoria de Teoría 2 a `52` págs. en [PR #128](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/128) | Jorge |
-| **12/12** | Horas reales en `#71` (faltan 5 integrantes), notas individuales y bloques pendientes en *Autoevaluación* ([#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71)) | Todo el equipo |
+| **12/12** | Retoques finales SCMP (`AGENTS.md`, Excel imputaciones `.xlsx`/`.csv`, `develop` por defecto y ramas preservadas `D-058`, memoria `52` págs.) en [PR #128](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/128); Jorge imputado (`85 h`, `10/10`) en `#71` (faltan 4 integrantes de horas y notas individuales del resto) | Todo el equipo |
 | **13/12** | Release `v1.0.0`: rama `release/v1.0.0`, versiones Maven a `1.0.0`, merge a `main` y etiqueta ([#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72)) | Jorge |
 | **14/12** | Entrega 2: los tres pasos terminados ([actas nº 9 a nº 17](Actas-de-reuniones)); los tres repos en `main` (P1 #4, P2 [#8](https://github.com/PabloSanchezOr/ISO2-2026-Grupo3B2.02-Testing-P2/pull/8) y P3 [#6](https://github.com/Neesii/ISO2-2026-Grupo3B2.02-Testing-P3/pull/6)). Memoria única PDF (`52` págs.) y ZIP actualizados con `#77`/`#78` en [`docs/entregas/entrega-2/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/entregas/entrega-2) ([#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76)–[#78](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/78)) | Pareja 1, Pareja 2 y Equipo 3 |
 | **15/12** | Subida única del PDF de la memoria (`52` págs.) en Moodle (*Subir Trabajo Teoría 2*), envío del correo final a Carmen y cierre de [#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76)–[#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79) | Jorge |
@@ -62,11 +62,13 @@
 
 | Documento | Para qué sirve |
 | :--- | :--- |
+| [`AGENTS.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/AGENTS.md) | Contexto obligatorio para agentes de IA, reglas SDD (`D-037`), ISO 25010 y verificación `mvn -B clean verify` |
 | [`README.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/README.md) | Visión general, estructura Cliente-Servidor, comandos Maven y capturas |
 | [`CONTEXT.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/CONTEXT.md) | Contexto hospitalario, actores, `RN-01`–`RN-08` y `RNF-01`–`RNF-11` |
-| [`DECISIONS.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DECISIONS.md) | Registro completo de decisiones de arquitectura (`D-001`–`D-057`) |
+| [`DECISIONS.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DECISIONS.md) | Registro completo de decisiones de arquitectura (`D-001`–`D-058`) |
 | [`DIAGNOSTICO_SESCAM.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DIAGNOSTICO_SESCAM.md) | Auditoría SCMP, trazabilidad de los 24 CU y deuda abierta |
-| [`PLAN.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/PLAN.md) | Planificación PUD, oleadas funcionales y estimación económica |
+| [`PLAN.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/PLAN.md) | Planificación PUD, oleadas funcionales, `Fin Previsto` vs `Fin Real` y estimación económica |
+| [`docs/imputaciones-horas-3B2.02.xlsx`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/imputaciones-horas-3B2.02.xlsx) | Hoja exportable de imputación de horas, fechas, versiones e IA (con respaldo [`.csv`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/imputaciones-horas-3B2.02.csv)) |
 | [`docs/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs) | Diagramas UML, actas, entregas PDF e imágenes |
 
 <p>
@@ -83,7 +85,7 @@
 - **Stack:** Java 17 LTS, Apache Maven 3.8+ (12 artefactos en el reactor), JUnit 5.10.2, Mockito 5.11.0 y JaCoCo 0.8.12 con umbral ≥ 80 %.
 - **Cliente-Servidor (`RNF-11`):** `frontend/` (`SescamBackendGateway`, `SescamWebPortalServer`) habla con los 7 módulos de `backend/` solo a través de `modulo-common-interfaces`; `integracion-e2e/` es la raíz de composición que los ensambla (`D-032`, `D-051`).
 - **Desacoplamiento (`RNF-09`):** ningún módulo de negocio importa clases de otro; toda comunicación usa interfaces, DTO y enumerados comunes.
-- **Control de versiones:** Git Flow con PR hacia `develop`, releases hacia `main` mediante ramas `release/vX.Y.Z` y versionado SemVer.
+- **Control de versiones:** Git Flow con **`develop` como rama por defecto (`D-058`)**, PR hacia `develop`, releases hacia `main` mediante ramas `release/vX.Y.Z`, versionado SemVer y **conservación íntegra de las ramas históricas (no se borran)**.
 
 ```mermaid
 flowchart LR

@@ -12,8 +12,8 @@ Este plan establece la guía para gestionar la configuración del **Sistema Inte
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/carpeta.svg" width="28" align="absmiddle" alt=""> 2. Elementos de Configuración Controlados (CI)
 Se someten a control de configuración y trazabilidad en GitHub:
-1. **Documentación y Gestión:** Actas de reuniones, matrices de requisitos/casos de uso, hojas de imputación de horas, modelos Visual Paradigm (`.vpp` / UML exportado) y Manual de Usuario.
-2. **Guardarraíles SDD para agentes de IA:** `README.md`, `CONTEXT.md`, `DECISIONS.md`, `PLAN.md` y plantillas `.github/ISSUE_TEMPLATE/`.
+1. **Documentación y Gestión:** Actas de reuniones, matrices de requisitos/casos de uso, hoja de imputación de horas ([`docs/imputaciones-horas-3B2.02.xlsx`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/imputaciones-horas-3B2.02.xlsx) / `.csv`), modelos Visual Paradigm (`.vpp` / UML exportado) y Manual de Usuario.
+2. **Guardarraíles SDD para agentes de IA:** [`AGENTS.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/AGENTS.md), `README.md`, `CONTEXT.md`, `DECISIONS.md`, `PLAN.md` y plantillas `.github/ISSUE_TEMPLATE/` y `.github/pull_request_template.md`.
 3. **Código Fuente y Construcción:** `pom.xml` padre, `modulo-common-interfaces/`, `backend/` (7 submódulos de negocio), `frontend/` (Cliente), pruebas unitarias/integración (JUnit 5 + Mockito) y configuraciones JaCoCo / GitHub Actions.
 
 ---
@@ -31,11 +31,12 @@ Se someten a control de configuración y trazabilidad en GitHub:
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/git.svg" width="28" align="absmiddle" alt=""> 4. Estrategia de Control de Versiones (Git Flow) y SemVer
 
 ### 4.1. Política de Ramas
-- **`main`:** Aloja únicamente versiones estables y liberaciones consolidadas (`v0.1.0`..`v1.0.0`). **Prohibidos los commits directos.**
-- **`develop`:** Rama principal de integración continua donde convergen los Casos de Uso aprobados vía PR.
-- **`feature/CUXX-descripcion`:** Ramas creadas desde `develop` para cada Caso de Uso o tarea (`1 RF = 1 CU = 1 Iteración`).
+- **`main`:** Aloja únicamente versiones estables y liberaciones consolidadas (`v0.4.0` actual, rumbo a `v1.0.0`). **Prohibidos los commits directos.**
+- **`develop` (rama por defecto desde el 12/12/2026, `D-058`):** Rama principal de integración continua donde convergen los Casos de Uso aprobados vía PR (`Closes #N` cierra issues automáticamente al fusionar aquí).
+- **`feature/CUXX-descripcion`:** Ramas creadas desde `develop` para cada Caso de Uso o tarea (`1 RF = 1 CU = 1 Iteración`) con nombres cortos para evitar `MAX_PATH`.
 - **`release/vX.Y.Z`:** Rama de estabilización y versionado Maven previa a la fusión en `main`.
 - **`hotfix/`:** Correcciones urgentes sobre producción (`main`), con retrofusión a `develop`.
+- **Conservación de ramas (`D-058`):** **Las ramas no se borran** tras fusionarlas ni al liberar `v1.0.0`, conservando toda la trazabilidad en remoto.
 
 ### 4.2. Plan de Versionado Semántico (`SemVer`) y Releases
 Alineado con [`PLAN.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/PLAN.md) y con la desviación registrada en `D-045`:
@@ -43,7 +44,7 @@ Alineado con [`PLAN.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/de
 - **`v0.2.0` (planificada 04/11/2026 — no publicada en GitHub, desviación `D-045`):** Hito 1 planificado — Oleada 1 (`CU-17`, `CU-18`, `CU-12`, `CU-14`). Consolidada en `v0.4.0` (salvo `CU-17`).
 - **`v0.3.0` (planificada 13/11/2026 — no publicada en GitHub, desviación `D-045`):** Hito 2 planificado — Oleada 2 / Entrega Bloque 1 (`CU-06`, `CU-07`, `CU-15`, `CU-13`, `CU-01`, `CU-08`). Consolidada en `v0.4.0` (salvo `CU-01`, cerrado en `develop` el 05/12 con la PR #108 y que se libera en `v1.0.0`).
 - **`v0.4.0` (30/11/2026 — Primera Release real liberada en `main`):** Hito 3 — Oleada 3 (`CU-22`, `CU-10`, `CU-19`, `CU-02`, `CU-09`, `CU-03`) más hitos anteriores acumulados. Consolidada mediante rama `release/v0.4.0` → PR [#82](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/82) hacia `main`, publicación del tag y **[Release `v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0)** y apertura del ciclo `0.5.0-SNAPSHOT` en `develop` (PR [#83](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/83)).
-- **Ciclo `0.5.0-SNAPSHOT` en `develop` (sin release propia):** Oleada 4 completa (`CU-04`, `CU-20`, `CU-21`…), cierre del Módulo 3 (`D-038`), CI y JaCoCo en todos los módulos (`PR #92`), `CU-17` alineado (`PR #96`, `D-047`–`D-050`), integración E2E y Portal Web (`PR #84`, `D-051`) UML Fase 1 y 2 (`PR #95`, `PR #97`), manual de usuario (`PR #105`), cierre de `CU-01` (`PR #108`), diagramas del Módulo 4 (`PR #109`, `D-052`), orden de los envíos al firmar un informe (`PR #111`, `D-053`), cierre del Módulo 2 con RBAC y auditoría (`PR #121`, `D-054`), diagramas por caso de uso de los 7 módulos en Visual Paradigm (`PR #120`, `PR #122`, `PR #123`, `D-055`) y consolidación final de `SESCAM.vpp` (115 diagramas), actas nº 9–17, memoria única de Testing y especificación de los 24 casos de uso (`PR #126`, `D-056`, `D-057`). Según el plan de [#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72), este ciclo se libera como `v1.0.0`.
+- **Ciclo `0.5.0-SNAPSHOT` en `develop` (sin release propia):** Oleada 4 completa (`CU-04`, `CU-20`, `CU-21`…), cierre del Módulo 3 (`D-038`), CI y JaCoCo en todos los módulos (`PR #92`), `CU-17` alineado (`PR #96`, `D-047`–`D-050`), integración E2E y Portal Web (`PR #84`, `D-051`), UML Fase 1 y 2 (`PR #95`, `PR #97`), manual de usuario (`PR #105`), cierre de `CU-01` (`PR #108`), diagramas del Módulo 4 (`PR #109`, `D-052`), orden de los envíos al firmar un informe (`PR #111`, `D-053`), cierre del Módulo 2 con RBAC y auditoría (`PR #121`, `D-054`), diagramas por caso de uso de los 7 módulos en Visual Paradigm (`PR #120`, `PR #122`, `PR #123`, `D-055`), consolidación de `SESCAM.vpp` (115 diagramas), actas nº 9–17 y especificación de los 24 CU (`PR #126`, `D-056`, `D-057`), memoria única Testing de 52 págs., `AGENTS.md`, Excel de imputaciones y cambio a `develop` por defecto con preservación de ramas (`D-058`, [PR #128](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/128)). Según el plan de [#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72), este ciclo se libera como `v1.0.0` sin borrar las ramas históricas.
 - **`v1.0.0` (rama `release/v1.0.0` el 13/12, entrega el 15/12/2026):** Oleada 4 + Iteración N (E2E, cobertura ≥ 80 %, diagramas `.puml`/`.vpp`, actas, manual de usuario, horas reales) con versión Maven `1.0.0`, PR a `main`, tag y GitHub Release ([#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72)).
 
 ---

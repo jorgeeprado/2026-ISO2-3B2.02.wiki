@@ -1,6 +1,6 @@
 # <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/requisitos.svg" width="34" align="absmiddle" alt=""> Especificación de los 24 casos de uso
 
-> **Estado a 11/12/2026.** Especificación textual de los 24 CU de SESCAM: actores, precondiciones, flujo principal, flujos alternativos, postcondiciones, reglas de negocio y trazabilidad. Está escrita a partir del código de `develop` y de los diagramas de secuencia de [`docs/diagramas/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas); la misma especificación está en la descripción de cada caso de uso de `SESCAM.vpp`.
+> **Estado a 12/12/2026.** Especificación textual de los 24 CU de SESCAM: actores, precondiciones, flujo principal, flujos alternativos, postcondiciones, reglas de negocio y trazabilidad. Está escrita a partir del código de `develop` y de los diagramas de secuencia de [`docs/diagramas/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas); la misma especificación está en la descripción de cada caso de uso de `SESCAM.vpp`.
 >
 > **Relacionado:** [Requisitos y casos de uso](Requisitos-y-casos-de-uso) (actores, reglas `RN-01`–`RN-08`, RNF y matriz de trazabilidad) · Issue [#104](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/104)
 

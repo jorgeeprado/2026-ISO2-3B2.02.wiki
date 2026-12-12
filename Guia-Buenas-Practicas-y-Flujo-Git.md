@@ -1,6 +1,6 @@
 # <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/guia.svg" width="34" align="absmiddle" alt=""> Guía de buenas prácticas y flujo Git (SDD)
 
-Directrices del equipo **3B2.02** para mantener la arquitectura, la trazabilidad en GitHub y el ritmo hasta la entrega del **15 de diciembre de 2026**. Actualizada el 05/12/2026 con el CI, el Ruleset y la plantilla de PR en vigor desde el 03/12 (`D-044`, `D-046`).
+Directrices del equipo **3B2.02** para mantener la arquitectura, la trazabilidad en GitHub y el ritmo hasta la entrega del **15 de diciembre de 2026**. Actualizada el **12/12/2026** con [`AGENTS.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/AGENTS.md), el CI, el Ruleset, la plantilla de PR y `D-058` (`develop` por defecto y ramas conservadas).
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/arquitectura.svg" width="28" align="absmiddle" alt=""> 1. Regla de oro: `modulo-common-interfaces` (`RNF-09`)
 
@@ -21,14 +21,14 @@ flowchart LR
     G --> H["Merge y tarjeta en Done"]
 ```
 
-1. Parte de `develop` actualizada: `git pull origin develop`.
-2. Crea la rama con el prefijo que toque: `feature/CUXX-descripcion`, `fix/…`, `docs/…` o `chore/…`.
-3. Referencia la issue en cada commit (`#N`).
-4. Antes de subir, ejecuta **`mvn -B verify`** en local: deben pasar todos los tests (605 a 05/12) y los umbrales de JaCoCo.
+1. Consulta primero [`AGENTS.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/AGENTS.md) y parte de `develop` actualizada (`git pull origin develop`), **rama por defecto del repositorio (`D-058`)**.
+2. Crea la rama con el prefijo que toque y un nombre corto (para evitar `MAX_PATH` en Windows): `feature/CUXX-descripcion`, `fix/…`, `docs/…` o `chore/…`.
+3. Referencia la issue en cada commit (`#N`) sin firmas automáticas de IA en el mensaje de commit.
+4. Antes de subir, ejecuta **`mvn -B clean verify`** en local: deben pasar todos los tests (**`647` en verde**, `0` fallos) y los umbrales de JaCoCo (≥ 80 %).
 5. Abre la **PR hacia `develop`** rellenando [`.github/pull_request_template.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/.github/pull_request_template.md): resumen, `Closes #N` o `Ref #N`, **qué hizo la IA** y **qué revisaron los humanos**.
 6. Espera al check **`build`** (GitHub Actions) en verde.
 7. Pide la revisión a un compañero según la [matriz de revisión](Equipo-y-roles). Sin **1 aprobación de otra persona** la PR no se puede fusionar, tampoco las del coordinador. Un *push* nuevo anula las aprobaciones anteriores.
-8. Al fusionar, comprueba que la tarjeta del [tablero](Tablero-Kanban-y-Roadmap) queda en *Done* (con `Ref #N`, muévela a mano cuando acabe el trabajo).
+8. Al fusionar, **no borres la rama (`D-058`)** y comprueba que la tarjeta del [tablero](Tablero-Kanban-y-Roadmap) queda en *Done* (con `Ref #N`, muévela a mano cuando acabe el trabajo).
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/codigo.svg" width="28" align="absmiddle" alt=""> 3. Persistencia desacoplada
 

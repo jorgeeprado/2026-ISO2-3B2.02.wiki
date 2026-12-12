@@ -5,9 +5,9 @@
 
 ---
 
-## Resumen de decisiones registradas (`D-001` a `D-057`)
+## Resumen de decisiones registradas (`D-001` a `D-058`)
 
-> Estado a 11/12/2026: **54 decisiones**, de `D-001` a `D-057`. Los números `D-028` a `D-030` no se usan: `D-028` y `D-029` entraron el 12/11 con marcadores de conflicto y se retiraron en el commit siguiente, y `D-030` no llegó a asignarse (lo explica la entrada «D-028 a D-030 · Numeración sin uso» de `DECISIONS.md`). El texto completo, con contexto, alternativas y consecuencias, está en [`DECISIONS.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DECISIONS.md).
+> Estado a 12/12/2026: **55 decisiones**, de `D-001` a `D-058`. Los números `D-028` a `D-030` no se usan: `D-028` y `D-029` entraron el 12/11 con marcadores de conflicto y se retiraron en el commit siguiente, y `D-030` no llegó a asignarse (lo explica la entrada «D-028 a D-030 · Numeración sin uso» de `DECISIONS.md`). El texto completo, con contexto, alternativas y consecuencias, está en [`DECISIONS.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DECISIONS.md).
 
 ### Bloque Fundacional (Iteración 0 — `Acta nº 1`)
 - **D-001 · Herramientas y Agentes IA:** VS Code + GitHub Copilot Chat + Gemini/Antigravity bajo enfoque *man-in-the-loop* y guardarraíles Markdown.
@@ -71,3 +71,6 @@
 - **D-055 · Diagramas por caso de uso en Visual Paradigm:** los `.puml` de cada módulo se importan en `SESCAM.vpp` como XML y los PNG de `docs/diagramas/` se exportan desde VP, no desde PlantUML (PR [#120](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/120) y [#122](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/122)). El modelo queda en 115 diagramas: 25 de casos de uso, 59 de clases, 24 de secuencia y 7 de estados.
 - **D-056 · Especificación textual de los 24 casos de uso:** se redacta a partir del código de `develop` y de los diagramas de secuencia, y se publica en la wiki ([Especificación de los 24 CU](Especificacion-de-casos-de-uso)) y en la descripción, precondiciones y postcondiciones de cada caso de uso de `SESCAM.vpp`. La copia de `SESCAM.vpp` se versiona en `docs/diagramas/`.
 - **D-057 · Desviación — el recordatorio de cita de `CU-02` no se envía desde `CU-13`:** `CitacionServiceImpl.asignarCita` no llama a `enviarRecordatorioCita`. La corrección (inyectar `INotificacionesCalidadService` en el Módulo 1 y conectarlo en `SescamApplicationBootstrap`) la deciden los responsables del Módulo 1 con el coordinador.
+
+### Bloque Cierre SCMP (`12/12/2026`, [#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71) y [#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72) — Jorge Prado, PR [#128](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/128))
+- **D-058 · Conservación de ramas históricas, `develop` como rama por defecto, `AGENTS.md` y hoja de imputaciones:** se anula la limpieza previa de ramas en `DIAGNOSTICO_SESCAM.md` siguiendo la directriz del curso de **no borrar ninguna rama**; se establece **`develop` como rama por defecto** en GitHub manteniendo la protección simétrica del Ruleset sobre `main` y `develop`; se publica [`AGENTS.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/AGENTS.md) en la raíz del repositorio y se incorpora la hoja exportable [`docs/imputaciones-horas-3B2.02.xlsx`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/imputaciones-horas-3B2.02.xlsx) ([`.csv`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/imputaciones-horas-3B2.02.csv)).

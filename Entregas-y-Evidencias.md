@@ -1,6 +1,6 @@
 # <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/carpeta.svg" width="34" align="absmiddle" alt=""> Entregas, modelado y evidencias visuales
 
-> **Estado a:** 11/12/2026 · **Grupo:** `3B2.02` · **Coordinación / SCMP:** Jorge Prado Novillo (`@jorgeeprado`)
+> **Estado a:** 12/12/2026 · **Grupo:** `3B2.02` · **Coordinación / SCMP:** Jorge Prado Novillo (`@jorgeeprado`)
 > Esta página reúne los PDF de las entregas, la galería de diagramas UML exportados de `SESCAM.vpp` y las capturas del proyecto. Todo vive en [`docs/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs), separado del código Java.
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/carpeta.svg" width="28" align="absmiddle" alt=""> 1. Estructura de `docs/` en el repositorio
@@ -12,7 +12,8 @@
 | <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/uml.svg" width="20" align="absmiddle" alt=""> [`docs/diagramas/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/diagramas) | `SESCAM.vpp` + `.puml` + `.png`: casos de uso, diseño, estados y diagramas por caso de uso | ✅ 115 diagramas: Fase 1 y 2 y los 7 módulos (PNG exportados de VP, `D-055`) · `SESCAM.vpp` con la especificación de los 24 CU (`D-056`) |
 | <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/imagenes.svg" width="20" align="absmiddle" alt=""> [`docs/imagenes/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/imagenes) | Capturas: CI en verde, JaCoCo, Ruleset, tablero Kanban, Visual Paradigm y portal web | ✅ 6 de 6 en `develop` (`visual-paradigm-teamwork.png` integrada con la [PR #126](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/126)) |
 | <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/manual.svg" width="20" align="absmiddle" alt=""> [`docs/manual/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/manual) | Manual de usuario del Portal Web por perfil, con 6 capturas reales | ✅ En `develop` desde la [PR #105](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/105), revisado el 11/12 |
-| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/actas.svg" width="20" align="absmiddle" alt=""> [`docs/actas/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/actas) | Actas nº 1 a nº 8 | ✅ Al día (Acta nº 7 corregida en la PR #105) |
+| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/actas.svg" width="20" align="absmiddle" alt=""> [`docs/actas/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/actas) | Actas nº 1 a nº 17 | ✅ Al día ([PR #126](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/126)) |
+| <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/cobertura.svg" width="20" align="absmiddle" alt=""> [`docs/imputaciones-horas-3B2.02.xlsx`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/imputaciones-horas-3B2.02.xlsx) | Hoja exportable de imputación de horas, `Fin Previsto`/`Fin Real`, versiones y notas (`#71`) | ✅ En [PR #128](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/128) (`.xlsx` + `.csv`) |
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/uml.svg" width="28" align="absmiddle" alt=""> 2. Inventario del modelado UML
 
