@@ -1,7 +1,7 @@
 # <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/kanban.svg" width="34" align="absmiddle" alt=""> Tablero Kanban, Roadmap y Releases
 
 > **Proyecto en GitHub Projects:** [SESCAM · Tablero Kanban PUD (3B2.02)](https://github.com/users/jorgeeprado/projects/1) · **Estado a:** 12/12/2026 · **Entrega final:** 15/12/2026
-> **Release estable en `main`:** [`v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0) · **`develop`:** `0.5.0-SNAPSHOT`, 647 tests en verde (suben a **650** con [PR #129](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/129) y [PR #130](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/130) abiertas) · **Siguiente release:** `v1.0.0`, prevista el 13/12 ([#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72))
+> **Release estable en `main`:** [`v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0) · **`develop`:** `0.5.0-SNAPSHOT`, **650 tests en verde** (tras fusionar [PR #129](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/129) y [PR #130](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/130) el 12/12) · **Siguiente release:** `v1.0.0`, prevista el 13/12 ([#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72))
 
 > [!NOTE]
 > El proyecto de GitHub es público: cualquiera puede abrir sus vistas. Esta página resume su estado con los mismos datos (estado, prioridad, fecha de inicio y fecha de entrega de cada tarjeta).
@@ -88,11 +88,11 @@ gantt
 
 | Tarjeta | Qué es | Responsable(s) | Estado | Prioridad | Inicio → Entrega |
 | :--- | :--- | :--- | :---: | :---: | :---: |
-| [#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71) | It. N.4: horas reales y autoevaluación (imputados: Jorge `85 h` + `10/10`, Pedro `21 h` + `7/10`, Javier `36 h` + `9/10`, Pablo `8 h`; faltan nota de Pablo y cierre de Carlos, Marcos e Inés) | Todo el equipo | In Progress | Media | 04/12 → 12/12 |
+| [#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71) | It. N.4: horas reales y autoevaluación (imputados: Jorge `85 h` + `10/10`, Pedro `21 h` + `7/10`, Javier `36 h` + `9/10`, Inés `25 h` + `8/10`, Pablo `8 h`; faltan nota de Pablo y cierre de Carlos y Marcos) | Todo el equipo | In Progress | Media | 04/12 → 12/12 |
 | [#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72) | It. N.5: rama `release/v1.0.0`, versiones Maven, PR a `main`, tag y GitHub Release | `@jorgeeprado` | In Progress | Alta | 04/12 → 13/12 |
 | [#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76) | Entrega 2 · Pareja 1: los tres pasos hechos ([actas nº 9, 12 y 14](Actas-de-reuniones)); P2 en `main` ([PR #8](https://github.com/PabloSanchezOr/ISO2-2026-Grupo3B2.02-Testing-P2/pull/8), 11/12); lista para cerrar el 15/12 | `@jorgeeprado`, `@carldm011` | In Review | Crítica | 01/12 → 14/12 |
 | [#77](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/77) | Entrega 2 · Pareja 2: los tres pasos hechos ([actas nº 10, 15 y 17](Actas-de-reuniones); P3 en `main` [PR #6](https://github.com/Neesii/ISO2-2026-Grupo3B2.02-Testing-P3/pull/6), 11/12). Invitación enviada a Carmen en P2 confirmada por Pablo (pendiente de aceptar) | `@pedrodlafuente`, `@PabloSanchezOr` | In Progress | Crítica | 01/12 → 14/12 |
-| [#78](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/78) | Entrega 2 · Equipo 3: los tres pasos hechos ([actas nº 11, 13 y 16](Actas-de-reuniones); P1 en `main` PR #4, issue #2 cerrada, 11/12). Modelo IA confirmado (`Claude Opus y Sonnet`, `#78`) | `@javiglr`, `@marcoss66`, `@Neesii` | In Progress | Crítica | 01/12 → 14/12 |
+| [#78](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/78) | Entrega 2 · Equipo 3: los tres pasos y todas las casillas completados ([actas nº 11, 13 y 16](Actas-de-reuniones); P1 en `main` PR #4, issue #2 cerrada; modelo IA `Claude Opus y Sonnet` confirmado), lista para cerrar el 15/12 | `@javiglr`, `@marcoss66`, `@Neesii` | In Progress | Crítica | 01/12 → 14/12 |
 | [#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79) | Entrega 2 · Cierre: memoria única PDF (`52` págs.) y ZIP actualizados en `docs/entregas/entrega-2/` ([PR #127](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/127) y [PR #128](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/128)); pendiente subida a Moodle y correo final el 15/12 | `@jorgeeprado` | In Progress | Crítica | 13/12 → **15/12** |
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/release.svg" width="28" align="absmiddle" alt=""> 4. Hitos y releases

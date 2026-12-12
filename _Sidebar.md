@@ -34,4 +34,4 @@
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/diagnostico.svg" width="16" align="absmiddle" alt=""> [`DIAGNOSTICO_SESCAM.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DIAGNOSTICO_SESCAM.md)<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/backlog.svg" width="16" align="absmiddle" alt=""> [Issues](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues) · [PR](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pulls) · [Actions](https://github.com/jorgeeprado/2026-ISO2-3B2.02/actions)
 
-<sub>Estado a 12/12/2026 · 647 → 650 tests (PR #129/#130) · 24/24 CU</sub>
+<sub>Estado a 12/12/2026 · 650 tests en develop · 24/24 CU</sub>
