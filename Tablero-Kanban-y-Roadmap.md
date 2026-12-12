@@ -18,14 +18,14 @@
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/kanban.svg" width="28" align="absmiddle" alt=""> 2. Flujo del tablero a 12/12/2026
 
-**69 tarjetas:** 46 issues y 23 Pull Requests. No queda nada en *Product Backlog* ni en *Ready*; de las 23 PR del tablero, 22 están fusionadas (incluidas [PR #126](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/126) y [PR #127](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/127)) y la [PR #128](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/128) está en revisión.
+**69 tarjetas:** 46 issues y 23 Pull Requests. No queda nada en *Product Backlog* ni en *Ready*; las **23 PR** del tablero están ya fusionadas (incluida [PR #128](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/128)).
 
 ```mermaid
 flowchart LR
     PB["Product Backlog · 0"] --> RD["Ready · 0"]
     RD --> IP["In Progress · 5<br/>#71 · #72 · #77-#79"]
-    IP --> IR["In Review · 2<br/>#76 · PR #128"]
-    IR --> DN["Done · 62<br/>40 issues cerradas + 22 PR fusionadas"]
+    IP --> IR["In Review · 1<br/>#76"]
+    IR --> DN["Done · 63<br/>40 issues cerradas + 23 PR fusionadas"]
     classDef pend fill:#f1f5f9,stroke:#334155,color:#0f172a
     classDef curso fill:#e0e7ff,stroke:#3730A3,color:#1e1b4b
     classDef hecho fill:#dcfce7,stroke:#166534,color:#052e16
@@ -39,8 +39,8 @@ flowchart LR
 | **Product Backlog** | 0 | — | Se planifica cuando hay fecha de inicio |
 | **Ready** | 0 | — | Alguien la empieza y crea su rama desde `develop` |
 | **In Progress** | 5 | Horas y autoevaluaciones ([#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71)), release `v1.0.0` ([#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72)) y Entrega 2 ([#77](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/77), [#78](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/78), [#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79)) | Se abre la PR con `Closes #N` o se entrega el trabajo |
-| **In Review** | 2 | [#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76): la Pareja 1 tiene hechos los tres pasos y el P2 ya está en `main` (PR #8, 11/12); todas las casillas están marcadas y se cierra el 15/12. [PR #128](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/128): retoques SCMP finales (`AGENTS.md`, Excel imputaciones, `develop` por defecto y ramas preservadas `D-058`, horas/nota de Jorge) y memoria Testing ampliada a `52` págs. | Se aprueba, se fusiona y se cierra la issue |
-| **Done** | 62 | Los 24 casos de uso, las iteraciones N.1 y N.2 ([#68](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/68), [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69)), Visual Paradigm y especificación de los 24 CU ([#70](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/70), [#104](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/104) cerradas), la alerta de `CU-24` ([#110](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/110)), los diagramas por módulo ([#98](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/98)–[#103](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/103)) y 22 PR del tablero (incluidas [PR #126](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/126) y [PR #127](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/127)) | — |
+| **In Review** | 1 | [#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76): la Pareja 1 tiene hechos los tres pasos y el P2 ya está en `main` (PR #8, 11/12); todas las casillas están marcadas y se cierra el 15/12 | Se aprueba, se fusiona y se cierra la issue |
+| **Done** | 63 | Los 24 casos de uso, las iteraciones N.1 y N.2 ([#68](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/68), [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69)), Visual Paradigm y especificación de los 24 CU ([#70](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/70), [#104](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/104) cerradas), la alerta de `CU-24` ([#110](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/110)), los diagramas por módulo ([#98](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/98)–[#103](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/103)) y las **23 PR** del tablero (incluidas [PR #126](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/126), [PR #127](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/127) y [PR #128](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/128)) | — |
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/roadmap.svg" width="28" align="absmiddle" alt=""> 3. Roadmap hasta el 15 de diciembre
 
@@ -60,7 +60,7 @@ gantt
     section Documentación fusionada y en revisión
     PR #120 y #122 diagramas de VP          :done, 2026-12-09, 2026-12-11
     PR #124-#127 cierre 11/12 y entrega-2   :done, 2026-12-10, 2026-12-11
-    PR #128 memoria Testing ampliada (52 p.) :active, 2026-12-11, 2026-12-12
+    PR #128 cierre SCMP y memoria (52 p.)    :done, 2026-12-11, 2026-12-12
     section Iteración N
     E2E y Portal Web (#68)                   :done, 2026-11-30, 2026-12-13
     CU-01 cierre funcional (#106, PR #108)   :done, 2026-12-04, 2026-12-08
@@ -84,15 +84,14 @@ gantt
     Entrega final                            :milestone, crit, 2026-12-15, 0d
 ```
 
-### Las 7 tarjetas abiertas
+### Las 6 tarjetas abiertas
 
 | Tarjeta | Qué es | Responsable(s) | Estado | Prioridad | Inicio → Entrega |
 | :--- | :--- | :--- | :---: | :---: | :---: |
-| [PR #128](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/128) | Retoques finales SCMP (`AGENTS.md`, Excel imputaciones, `D-058` y horas/IA/nota de Jorge) y memoria única (`52` págs.) ampliada según correo de Teoría 2 | `@jorgeeprado` | In Review | Alta | 11/12 → 12/12 |
-| [#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71) | It. N.4: horas reales y autoevaluación (imputados: Jorge `85 h` y `10/10`, Pedro `7–8 h`, Pablo `8 h`; faltan 4 integrantes de horas y notas individuales del resto) | Todo el equipo | In Progress | Media | 04/12 → 12/12 |
+| [#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71) | It. N.4: horas reales y autoevaluación (imputados: Jorge `85 h` + `10/10`, Pedro `21 h` + `7/10`, Pablo `8 h`; faltan Javier, Carlos, Marcos e Inés) | Todo el equipo | In Progress | Media | 04/12 → 12/12 |
 | [#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72) | It. N.5: rama `release/v1.0.0`, versiones Maven, PR a `main`, tag y GitHub Release | `@jorgeeprado` | In Progress | Alta | 04/12 → 13/12 |
 | [#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76) | Entrega 2 · Pareja 1: los tres pasos hechos ([actas nº 9, 12 y 14](Actas-de-reuniones)); P2 en `main` ([PR #8](https://github.com/PabloSanchezOr/ISO2-2026-Grupo3B2.02-Testing-P2/pull/8), 11/12); lista para cerrar el 15/12 | `@jorgeeprado`, `@carldm011` | In Review | Crítica | 01/12 → 14/12 |
-| [#77](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/77) | Entrega 2 · Pareja 2: los tres pasos hechos ([actas nº 10, 15 y 17](Actas-de-reuniones); P3 en `main` [PR #6](https://github.com/Neesii/ISO2-2026-Grupo3B2.02-Testing-P3/pull/6), 11/12). Matiz de Pablo ya añadido en la wiki del P3; pendiente solo aceptación de Carmen en P2 | `@pedrodlafuente`, `@PabloSanchezOr` | In Progress | Crítica | 01/12 → 14/12 |
+| [#77](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/77) | Entrega 2 · Pareja 2: los tres pasos hechos ([actas nº 10, 15 y 17](Actas-de-reuniones); P3 en `main` [PR #6](https://github.com/Neesii/ISO2-2026-Grupo3B2.02-Testing-P3/pull/6), 11/12). Invitación enviada a Carmen en P2 confirmada por Pablo (pendiente de aceptar) | `@pedrodlafuente`, `@PabloSanchezOr` | In Progress | Crítica | 01/12 → 14/12 |
 | [#78](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/78) | Entrega 2 · Equipo 3: los tres pasos hechos ([actas nº 11, 13 y 16](Actas-de-reuniones); P1 en `main` PR #4, issue #2 cerrada, 11/12). Modelo IA confirmado (`Claude Opus y Sonnet`, `#78`) | `@javiglr`, `@marcoss66`, `@Neesii` | In Progress | Crítica | 01/12 → 14/12 |
 | [#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79) | Entrega 2 · Cierre: memoria única PDF (`52` págs.) y ZIP actualizados en `docs/entregas/entrega-2/` ([PR #127](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/127) y [PR #128](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/128)); pendiente subida a Moodle y correo final el 15/12 | `@jorgeeprado` | In Progress | Crítica | 13/12 → **15/12** |
 
