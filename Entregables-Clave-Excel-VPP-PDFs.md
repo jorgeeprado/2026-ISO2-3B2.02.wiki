@@ -1,6 +1,6 @@
 # <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/carpeta.svg" width="34" align="absmiddle" alt=""> Entregables clave: Excel de horas, `SESCAM.vpp` y PDFs de las Entregas
 
-> **Estado a:** 12/12/2026 (`develop` en `7ff00af`, `PR #132` fusionada; `release/v1.0.0` en **`1.0.0`** hacia `main`) · **Grupo:** `3B2.02` · **Entrega final:** martes `15/12/2026`
+> **Estado a:** 12/12/2026 (`main` en la release [**`v1.0.0`**](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v1.0.0), [PR #133](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/133); `#71`, `#72` y `#76`–`#79` cerradas) · **Grupo:** `3B2.02` · **Entrega final:** martes `15/12/2026`
 > Página de acceso único para los artefactos oficiales exigidos antes del cierre `v1.0.0`: la **hoja Excel de imputaciones y calendario (`Inicio` / `Fin Previsto` / `Fin Real`)**, el proyecto descargado completo de **Visual Paradigm (`SESCAM.vpp`)** y la **lista completa de PDFs e informes de Entrega 1 y Entrega 2 (Testing)**.
 
 ---

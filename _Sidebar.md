@@ -31,8 +31,8 @@
 
 **Repositorio**
 
-<img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/release.svg" width="16" align="absmiddle" alt=""> [Release `v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0)<br>
+<img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/release.svg" width="16" align="absmiddle" alt=""> [Release `v1.0.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v1.0.0) · [`v0.4.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v0.4.0)<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/diagnostico.svg" width="16" align="absmiddle" alt=""> [`DIAGNOSTICO_SESCAM.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DIAGNOSTICO_SESCAM.md)<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/backlog.svg" width="16" align="absmiddle" alt=""> [Issues](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues) · [PR](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pulls) · [Actions](https://github.com/jorgeeprado/2026-ISO2-3B2.02/actions)
 
-<sub>Estado a 12/12/2026 · 650 tests · release/v1.0.0 (`1.0.0`)</sub>
+<sub>Estado a 12/12/2026 · 650 tests · `main` en `v1.0.0` · todo cerrado</sub>

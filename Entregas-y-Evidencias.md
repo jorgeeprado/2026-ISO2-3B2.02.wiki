@@ -125,7 +125,7 @@ Los diagramas por caso de uso de los demás módulos (96 PNG exportados de Visua
 </tr>
 <tr>
 <td align="center"><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/imagenes/ruleset-ramas-protegidas.png"><img src="https://raw.githubusercontent.com/jorgeeprado/2026-ISO2-3B2.02/develop/docs/imagenes/ruleset-ramas-protegidas.png" width="380" alt="Ruleset que protege main y develop"></a><br><sub>Ruleset de <code>main</code> y <code>develop</code></sub></td>
-<td align="center"><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/release/v1.0.0/docs/imagenes/tablero-kanban-github.png"><img src="https://raw.githubusercontent.com/jorgeeprado/2026-ISO2-3B2.02/release/v1.0.0/docs/imagenes/tablero-kanban-github.png" width="380" alt="Tablero Kanban de GitHub Projects renovado el 12/12/2026"></a><br><sub>Tablero Kanban renovado el 12/12 (`Done 68` · `#72` en revisión)</sub></td>
+<td align="center"><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/main/docs/imagenes/tablero-kanban-github.png"><img src="https://raw.githubusercontent.com/jorgeeprado/2026-ISO2-3B2.02/main/docs/imagenes/tablero-kanban-github.png" width="380" alt="Tablero Kanban de GitHub Projects renovado el 12/12/2026"></a><br><sub>Tablero Kanban renovado el 12/12 (`Done 68` · `#72` en revisión)</sub></td>
 </tr>
 <tr>
 <td align="center"><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/imagenes/visual-paradigm-teamwork.png"><img src="https://raw.githubusercontent.com/jorgeeprado/2026-ISO2-3B2.02/develop/docs/imagenes/visual-paradigm-teamwork.png" width="380" alt="Proyecto SESCAM.vpp en Visual Paradigm 18.1"></a><br><sub>Visual Paradigm 18.1 · <code>SESCAM.vpp</code> (115 diagramas)</sub></td>

@@ -1,7 +1,7 @@
 # <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/testing.svg" width="34" align="absmiddle" alt=""> Parte Testing — Entrega 2 (Teoría 2 y Prácticas)
 
 > **Asignatura:** Ingeniería del Software II (curso 2026/27) — UCLM · **Grupo:** `3B2.02`
-> **Fecha límite:** **martes 15 de diciembre de 2026** · **Estado a:** 12/12/2026 · **Seguimiento:** issues [#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76), [#77](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/77), [#78](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/78) y [#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79) · **Ver también:** [Entregables clave: Excel, VPP y PDFs](Entregables-Clave-Excel-VPP-PDFs)
+> **Fecha límite:** **martes 15 de diciembre de 2026** · **Estado a:** 12/12/2026 · **Seguimiento:** issues [#76](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/76), [#77](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/77), [#78](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/78) y [#79](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/79), **todas cerradas el 12/12** (solo queda subir el PDF a Moodle) · **Ver también:** [Entregables clave: Excel, VPP y PDFs](Entregables-Clave-Excel-VPP-PDFs)
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/equipo.svg" width="28" align="absmiddle" alt=""> 1. Equipos (Paso 0)
 
