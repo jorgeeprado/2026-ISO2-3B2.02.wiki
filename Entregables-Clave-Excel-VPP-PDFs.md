@@ -14,7 +14,7 @@
 | Pestaña / Bloque | Qué contiene | Estado actual (`12/12/2026`) |
 | :--- | :--- | :--- |
 | **1 · Seguimiento por Iteración y CU** | Desglose de las **30 filas** (`It. 0`, `It. 1`–`It. 24`, `It. N.1`–`It. N.5`) con **Inicio**, **Fin Previsto**, **Fin Real**, **Versión Módulo** (`v0.1.0`–`v1.0.0` plan. vs `0.1.0-SNAPSHOT` real en `D-045`), estimación sin/con IA y horas reales | ✅ Calendario completo sincronizado en Excel/CSV, `PLAN.md` y [Planificación](Planificación) |
-| **2 · Resumen por Integrante (`#71`)** | Horas reales desglosadas, nota individual (`0–10`), PRs, modelos/cuantización de IA y estado por cada uno de los `7` miembros | 🟡 **6 / 7 completos en `#71` y Wiki** (`228,5 h` totales ya declaradas: Jorge `85 h`, Javier `36 h`, Carlos `30,5 h`, Inés `25 h`, Marcos `23 h`, Pedro `21 h`, Pablo `8 h`). **Pendiente:** que Pablo (`@PabloSanchezOr`) indique su nota individual en `#71` para ejecutar el volcado final consolidado sobre el `.xlsx` y `PLAN.md` antes de `v1.0.0` |
+| **2 · Resumen por Integrante (`#71`)** | Horas reales desglosadas, nota individual (`0–10`), PRs, modelos/cuantización de IA y estado por cada uno de los `7` miembros + fila total de consenso | ✅ **`7 / 7` completos en `#71` y Wiki (`240,5 h` reales totales · nota grupal consensuada: `9 / 10`):** Jorge `85 h` (`10`), Javier `36 h` (`9`), Carlos `30,5 h` (`7`), Inés `25 h` (`8`), Marcos `23 h` (`9`), Pedro `21 h` (`7`) y Pablo `20 h` (`7`), consolidados en el `.xlsx`/`.csv` ([PR #132](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/132), `Closes #71`) |
 
 ---
 
