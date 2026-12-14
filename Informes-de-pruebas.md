@@ -64,6 +64,8 @@ Medición completa sobre `release/v1.0.0` (`1.0.0`, base `develop` `7ff00af` tra
 
 **Cambios del 12/12 (647 → 650 tests, ya fusionados en `develop`):** corrección del orden cronológico en `ConsentimientoRepositoryInMemory` (+2 tests en M3, [PR #129](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/129), `D-059`) y nuevos endpoints, activos `/assets/*`, validación obligatoria de indicación y guardarraíl `X-Portal-Rol` en `SescamWebPortalServerTest` (+1 test en `frontend`, [PR #130](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/130), `D-060`), aprobadas por `@Neesii`.
 
+**Cambios del 14/12 (`develop`):** 655 tests tras los permisos de la API de notificaciones (PR #136) y **814** con el diseño de caja negra de `CU-10`, `CU-23`, `CU-24` y `CU-18` ([PR #138](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/138), apartado 3.3). En los dos casos hay 0 fallos y los 8 checks de JaCoCo se cumplen.
+
 **Cambios desde el 05/12 (605 → 647 tests):** cierre de `CU-05`, `CU-06` y `CU-07` en el Módulo 2 con RBAC, auditoría y la suite `PrescripcionSeguimientoCalidadIso25010Test` (de 26 a 62 tests, [PR #121](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/121), `D-054`); alerta de `CU-24` antes del aviso al paciente (+4 en M3, [PR #111](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/111), `D-053`); estudio DICOM no válido → 400 (+1 en M3 y +1 E2E HTTP, [PR #107](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/107)).
 
 **Cambios del 05/12 (599 → 605 tests):** cierre de `CU-01` en el Módulo 1 ([PR #108](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/108)): +6 tests de `AutogestionCitasServiceImpl` y el nuevo `AutogestionCitasController`. En `frontend`, el portal ya no compensa `listarCitasPorPaciente` (25 instrucciones menos). La [PR #109](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/109) solo añade diagramas.
@@ -96,6 +98,82 @@ Dado que combinar de forma cartesiana (*All-Combinations*) todos los parámetros
 | **CP-11** | `CU-11`/`16`/`21` · Analítica y cuadro global (`D-040`) | **AVL fechas + RBAC + Carga** | `fechaInicio > fechaFin`, nulos; permiso `EXPORTAR_ESTADISTICAS` (`true`/`false`); volumen `100.000` `SolicitudPruebaDTO` | `fechaInicio > fechaFin` rechazado (`IllegalArgumentException`); sin permiso → `SecurityException` sin tocar repo; `100.000` solicitudes procesadas en `<= 1.500 ms` | `AnaliticaEstadisticasServiceImplTest`, `AnaliticaEstadisticasCalidadIso25010Test` |
 | **CP-12** | Capa Cliente (`frontend`) · Aislamiento y Gateway | **Pruebas de contrato y frontera (`RNF-09`/`11`)** | Inyección de los 7 servicios vía constructor; validación de argumentos/nulos en `SescamBackendGateway`; delegación por caso de uso | Cero imports a `backend/*`; respuestas coherentes por contrato común `modulo-common-interfaces` | `SescamBackendGatewayTest` |
 
+### 3.3. Diseño de caja negra de los casos de uso principales (revisión del 14/12, [PR #138](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/138))
+
+La tabla 3.2 resume 12 casos para 24 CU. Para los 4 CU con más lógica de decisión se ha hecho el diseño completo: **clases de equivalencia (CE)**, **valores límite (VL)** y **conjetura de errores (CdE)**. Los valores válidos se combinan con **pairwise**; los no válidos van con **each use**, uno por caso sobre una base válida, porque la validación se corta en el primer error y uno taparía al otro. Cada CU tiene su CSV de casos y un test `@ParameterizedTest(name = "{0}")` + `@CsvFileSource` que ejecuta una fila por caso. GitHub muestra los CSV como tablas.
+
+| CU | Método probado | CSV de casos | Test parametrizado | Casos (pairwise + each use + CdE) | Combinatoria completa | Resultado |
+| :--- | :--- | :--- | :--- | :---: | :---: | :---: |
+| `CU-10` Registrar realización (`RN-04`) · M3 | `RealizacionPruebasServiceImpl.registrarRealizacion` | [`cu10-casos.csv`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/backend/modulo-realizacion-informes-dicom/src/test/resources/cu10-casos.csv) | `Cu10RealizacionParametrizadoTest` | 51 (40 + 11) | 6.912 (solo válidos) | ✅ 51/51 |
+| `CU-23` Reasignar hueco liberado (`D-031`) · M1 | `ReasignacionHuecosServiceImpl.reasignarHuecoLiberado` | [`cu23-casos.csv`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/backend/modulo-citas-agendas/src/test/resources/cu23-casos.csv) | `Cu23ReasignacionParametrizadoTest` | 36 (27 + 9) | 486 (solo válidos) | ✅ 36/36 |
+| `CU-24` Alerta por hallazgo crítico (`RN-06`) · M4 | `NotificacionesCalidadService.emitirAlertaHallazgoCritico` | [`cu24-casos.csv`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/backend/modulo-notificaciones-calidad/src/test/resources/cu24-casos.csv) | `Cu24AlertaParametrizadoTest` | 35 (25 + 10) | 1.200 | ✅ 35/35 |
+| `CU-18` Roles y permisos (`RN-05`) · M5 | `UsuariosSeguridadService.verificarPermiso` | [`cu18-casos.csv`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/backend/modulo-usuarios-seguridad/src/test/resources/cu18-casos.csv) | `Cu18RbacParametrizadoTest` | 37 (20 + 10 + 7) | 3.680 | ✅ 37/37 |
+
+Con estos 159 casos el reactor pasa de 655 a **814 tests**, con 0 fallos y los 8 checks de JaCoCo cumplidos. En cada CU se comprobó con un script que los casos pairwise cubren todos los pares de valores.
+
+#### `CU-10` · Registrar la realización de una prueba (Módulo 3)
+
+`ConsentimientoService` y los repositorios en memoria son los reales, así que `RN-04` se evalúa de verdad. Solo el PACS es un *mock*, y reconoce un único estudio. Resultados posibles: `REGISTRADA`, `REGISTRADA_RN04` (consentimiento apto), `BLOQUEADA_RN04` (`ConsentimientoRequeridoException`), `ERROR_DICOM` (`EstudioDicomNoValidoException`) y `ERROR_DATOS` (`IllegalArgumentException`).
+
+| Variable | Clases válidas | Clases no válidas | Valores límite y conjetura de errores |
+| :--- | :--- | :--- | :--- |
+| `citaId`, `medicoRadiologoId` | No vacíos (`CITA-1`, `MED-1`) | `null`; solo espacios | — |
+| `studyInstanceUID` | Registrado en el PACS | Vacío; no registrado (`ERROR_DICOM`) | Longitud 0 |
+| `dosisMgy` | ≥ 0 | < 0 | `0.0`, `0.01`, `-0.01` |
+| `tipoPruebaId` | No RM (`TAC-ABDOMEN`); RM por el nombre (`RM-CEREBRAL`, `PRU-RM-RODILLA`) | — | `pru_rm_lumbar` (minúsculas); `null` con RM; `""` sin RM |
+| `contraste`, `esRM` | `true` / `false` | — | — |
+| `pacienteId` | Informado (`PAC-1`) | Vacío cuando aplica `RN-04` | `null` sin `RN-04` |
+| Consentimiento | `FIRMADO`; `REFIRMADO` (manda la última firma, `D-059`) | `AUSENTE`, `NO_FIRMADO`, `CHECKLIST_INCOMPLETO`, `SIN_HASH` | `OTRA_PRUEBA`, `OTRO_PACIENTE` |
+| Alergia al yodo, marcapasos | `false` | `true` | — |
+| eGFR (mL/min/1,73 m²) | `0` (no informado), ≥ 30 | (0, 30) | `0.0`, `0.01`, `29.99`, `30.0`, `30.01` y `88.5` |
+
+**Estrategia:** las 8 variables que llegan a la decisión de `RN-04` dan 6.912 combinaciones y 308 pares. Con *each use* bastarían 6 casos, pero la regla depende de interacciones (contraste o RM × consentimiento, firma × eGFR en el límite). Se usa **pairwise**: 11 casos semilla fijan cada límite por separado y un algoritmo voraz tipo AETG completa hasta **40 casos** (el mínimo teórico es 36). Los valores no válidos o especiales van en **11 casos** más, uno por valor. Reparto: 34 `BLOQUEADA_RN04`, 8 `REGISTRADA_RN04`, 4 `REGISTRADA`, 4 `ERROR_DATOS` y 1 `ERROR_DICOM`.
+
+#### `CU-23` · Reasignación de huecos liberados (Módulo 1)
+
+Se usan los servicios reales de agendas (`CU-14`), lista de espera (`CU-15`) y citación (`CU-13`) sobre repositorios en memoria, con un reloj fijo. El turno empieza el 01/01/2027 a las 10:00, así que la ventana de 48 h cruza el cambio de año (conjetura de errores). Resultados: hueco sin reasignar (`VACIO`), cita para una solicitud concreta (`CITA:<id>`), `IllegalArgumentException` o `IllegalStateException`.
+
+| Variable | Clases válidas | Clases no válidas | Valores límite y conjetura de errores |
+| :--- | :--- | :--- | :--- |
+| `idTurno` | Turno existente | `null`, `""`, solo espacios, turno inexistente (`IllegalArgumentException`) | — |
+| `idSolicitudCancelada` | Informada | `null`, `""`, solo espacios (`IllegalArgumentException`) | — |
+| Estado del turno | `LIBRE` | `OCUPADO`, `BLOQUEADO` (`IllegalStateException`) | — |
+| Antelación (inicio del turno − ahora) | (0, 48 h): se reasigna | ≤ 0 o ≥ 48 h: no se reasigna | `-23 h`, `-1 s`, `0`, `1 s`, `24 h`, `47:59:59`, `48:00:00`, `48:00:01`, `72 h` |
+| Posición de la solicitud cancelada en la lista | Primera, última, ausente | — | Nunca debe volver a recibir el hueco |
+| Prueba de la franja | `TAC`, sin prueba | — | — |
+| Otros candidatos en espera | 0, 1, 3 | — | 0 = lista vacía; con 3 gana la prioridad y, a igual prioridad, la prescripción más antigua |
+| Entrada urgente adicional | Ninguna, de otra prueba, retirada | — | Una urgente de otra prueba no puede entrar en una franja de `TAC`; una retirada no cuenta |
+
+**Estrategia:** **pairwise** sobre las 5 variables válidas (3 × 9 × 2 × 3 × 3 = 486 combinaciones): **27 casos**, que es el mínimo (9 × 3) y cubren los 144 pares. Los 9 valores no válidos van con **each use**. Total: **36 casos**.
+
+#### `CU-24` · Alerta clínica por hallazgo crítico (Módulo 4)
+
+Se usan Mockito para el repositorio y los canales `correo` y `sms`, y un reloj fijo. El permiso `EMITIR_ALERTA_CRITICA` se comprueba antes, en la API REST ([PR #136](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/136)), y ya lo prueba `NotificacionRestControllerTest`. Resultados: `ENVIADA`, `PARCIAL` o `FALLIDA` (estas dos con `NotificacionDispatchException`), detalle íntegro o recortado, `IllegalArgumentException("<campo> es obligatorio")` sin guardar nada, o `IllegalStateException` si no hay canales.
+
+| Variable | Clases válidas | Clases no válidas | Valores límite y conjetura de errores |
+| :--- | :--- | :--- | :--- |
+| `medicoPrescriptorId`, `informeId` | Texto con algún carácter no blanco | `null`; `""`; solo blancos | Longitud 1 (`m`, `i`); longitud 0 |
+| `detalleAlerta` | 1–2000 caracteres (íntegro); > 2000 (recortado a 1999 + `…`) | `null`; `""`; solo blancos | 1, 2000 y 2001 caracteres; blancos en los extremos que no cuentan para el límite |
+| Canales | Los dos entregan; uno solo y entrega; uno falla; error inesperado en un canal (`D-043`); fallan todos | 0 canales | Mínimo 1 canal |
+
+**Estrategia:** **pairwise** sobre los valores válidos (2 × 2 × 5 × 5 = 100 combinaciones): **25 casos**, que es el mínimo porque detalle × canales ya tiene 25 pares, y cubren los 69 pares. Hace falta pairwise para comprobar, por ejemplo, que un detalle recortado se guarda bien aunque el envío falle. Los 10 valores no válidos van con **each use**. Total: **35 casos** de 1.200.
+
+#### `CU-18` · Roles y permisos, RBAC con herencia médica (Módulo 5)
+
+Un repositorio en memoria con un solo usuario, con el rol y el estado de cada fila. Resultados: `PERMITIDO`, `DENEGADO` o `EXCEPCION` (servicio sin repositorio).
+
+| Variable | Clases válidas | Clases no válidas | Valores límite y conjetura de errores |
+| :--- | :--- | :--- | :--- |
+| Servicio | Con `IUsuarioRepository` | Sin repositorio | — |
+| `usuarioId` | ID; *username* | `null`; no registrado | `""`, solo blancos, ID con blancos en los extremos, *username* en mayúsculas |
+| Estado de la cuenta | Activa | Dada de baja | La baja prevalece incluso en `ADMIN_SISTEMA` |
+| Rol | `PACIENTE`, `MEDICO`, `ADMINISTRATIVO_ADMISION`, `ADMIN_SISTEMA` | Sin rol | — |
+| Acción | De paciente (`MEDICO` la hereda, `RN-05`), médica, de admisión, de administración, fuera del catálogo | `null` | `""`, solo blancos, `X` (longitud 1), minúsculas, blancos en los extremos, `CONSULTAR_CIT`, `CONSULTAR_CITAS`, `CONSULTAR CITA` |
+
+**Estrategia:** **pairwise** sobre rol (4) × tipo de acción (5) × forma de identificar al usuario (3) × formato de la acción (3) = 180 combinaciones: **20 casos**, que cubren los 83 pares y la matriz RBAC completa (4 × 5). Con *each use* bastarían 5 casos y no se probaría, por ejemplo, que la herencia `MEDICO` → `PACIENTE` no es recíproca. Además van **10 casos each use** y **7 de conjetura de errores**. Total: **37 casos** de 3.680.
+
+**Posibles defectos encontrados con la conjetura de errores:** no se han metido en los CSV ni se han corregido. Están en el apartado 4.
+
 ---
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/backlog.svg" width="28" align="absmiddle" alt=""> 4. Brechas conocidas de testing (cerradas o asumidas en `v1.0.0`)
@@ -106,6 +184,9 @@ Dado que combinar de forma cartesiana (*All-Combinations*) todos los parámetros
 | Ramas por debajo del 80 % en M5 y `frontend` | Esos dos módulos | [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69) (cerrada) | Responsables de módulo | ✅ Asumida: el check del 80 % se cumple en instrucciones; mejora opcional |
 | JaCoCo en `integracion-e2e` | `integracion-e2e` | [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69) (cerrada) | Jorge | ✅ Asumida: opcional |
 | `CU-13` no envía el recordatorio de cita de `CU-02`: no hay test que lo cubra porque el código no lo hace | M1 y M4 | `D-057` | Responsables del Módulo 1 y coordinador | ✅ Asumida y documentada en `D-057`: se entrega así |
+| `CU-10`: se acepta una dosis `NaN`; un eGFR negativo o `NaN` cuenta como «no informado» y da apto; un *hash* de firma vacío (`""`) también da apto | M3 | 3.3 · [PR #138](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/138) | Responsable del Módulo 3 | 📝 Registrado el 14/12: mejora tras `v1.0.0` |
+| `CU-24`: los identificadores con blancos en los extremos no se recortan y la alerta no aparece en el buzón del médico; el recorte a 1999 caracteres puede partir un emoji | M4 | 3.3 · [PR #138](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/138) | Responsable del Módulo 4 | 📝 Registrado el 14/12: mejora tras `v1.0.0` |
+| `CU-18`: `ADMIN_SISTEMA` tiene permiso para cualquier acción, incluida `ASIGNAR_CITA` (choca con `RN-02`), aunque `obtenerPermisosDeUsuario` devuelve una lista cerrada | M5 | 3.3 · [PR #138](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/138) | Responsable del Módulo 5 | 📝 Registrado el 14/12: el comportamiento es intencionado (lo usa `InformeClinicoServiceImpl`); el equipo decide si se restringe |
 
 Cerradas desde el 05/12: alerta de `CU-24` antes del aviso al paciente, con 4 tests ([PR #111](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/111), [#110](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/110)); estudio DICOM no válido → 400 en el portal, con un test unitario y otro E2E HTTP ([PR #107](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/107)); suite ISO 25010, RBAC y auditoría del Módulo 2 ([PR #121](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/121)). La issue [#69](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/69) (testing, cobertura y CI) se cerró el 05/12.
 

@@ -1,6 +1,6 @@
 # <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/actas.svg" width="34" align="absmiddle" alt=""> Actas de las reuniones de coordinación
 
-Registro histórico de todas las reuniones del equipo **3B2.02** (coordinación, actas nº 1 a nº 8) y de los equipos de la Entrega 2 (actas nº 9 a nº 17), decisiones técnicas adoptadas, incidencias detectadas y compromisos asignados en GitHub.
+Registro histórico de todas las reuniones del equipo **3B2.02** (coordinación, actas nº 1 a nº 8) y de los equipos de la Entrega 2 (actas nº 9 a nº 17) y la revisión de la profesora antes de la entrega final (acta nº 18), decisiones técnicas adoptadas, incidencias detectadas y compromisos asignados en GitHub.
 
 | Acta | Fecha | Título | Estado |
 | :---: | :---: | :--- | :--- |
@@ -21,6 +21,7 @@ Registro histórico de todas las reuniones del equipo **3B2.02** (coordinación,
 | **[Acta nº 15](Acta-nº15)** | 10/12/2026 | Entrega 2 · Pareja 2 · Paso 2 (PDF de casos de prueba) del Problema 1 · Coste de un aparcamiento; entregado el 10/12 | ✅ Validada (registrada el 11/12) |
 | **[Acta nº 16](Acta-nº16)** | 11/12/2026 | Entrega 2 · Equipo 3 · Paso 3 (JUnit y JaCoCo) del Problema 1 · Coste de un aparcamiento; entregado el 11/12 | ✅ Validada (registrada el 11/12) |
 | **[Acta nº 17](Acta-nº17)** | 11/12/2026 | Entrega 2 · Pareja 2 · Paso 3 (JUnit y JaCoCo) del Problema 3 · Riego de invernaderos; entregado el 11/12 | ✅ Validada (registrada el 11/12) |
+| **[Acta nº 18](Acta-nº18)** | 14/12/2026 | Coordinación · revisión de la profesora antes de la entrega final: versiones por módulo (`D-063`), iteraciones en paralelo (`D-064`), calidad ISO 25010 y diseño de caja negra de 4 CU | ✅ Validada (registrada el 14/12) |
 
 
 Cada acta está también versionada en el repositorio, en [`docs/actas/`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/tree/develop/docs/actas). El 05/12/2026 se corrigió el Acta nº 7: el repositorio tenía como acta los acuerdos del 01/12 y la wiki la reunión del 30/11. Vale la del 30/11 y lo del 01/12 queda como anexo ([PR #105](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/105)).
