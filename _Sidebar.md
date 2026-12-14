@@ -14,9 +14,9 @@
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/requisitos.svg" width="16" align="absmiddle" alt=""> [Especificación de los 24 CU](Especificacion-de-casos-de-uso)<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/calendario.svg" width="16" align="absmiddle" alt=""> [Planificación](Planificación)<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/git.svg" width="16" align="absmiddle" alt=""> [Gestión de configuración](Gestión-de-Configuración)<br>
-<img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/decisiones.svg" width="16" align="absmiddle" alt=""> [Decisiones (D-001–D-061)](Decisiones)<br>
+<img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/decisiones.svg" width="16" align="absmiddle" alt=""> [Decisiones (D-001–D-064)](Decisiones)<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/equipo.svg" width="16" align="absmiddle" alt=""> [Equipo y roles](Equipo-y-roles)<br>
-<img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/actas.svg" width="16" align="absmiddle" alt=""> [Actas (nº 1–17)](Actas-de-reuniones)<br>
+<img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/actas.svg" width="16" align="absmiddle" alt=""> [Actas (nº 1–18)](Actas-de-reuniones)<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/guia.svg" width="16" align="absmiddle" alt=""> [Buenas prácticas](Guia-Buenas-Practicas-y-Flujo-Git)<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/autoevaluacion.svg" width="16" align="absmiddle" alt=""> [Autoevaluación](Autoevaluación-y-experiencia)<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/codigo.svg" width="16" align="absmiddle" alt=""> [AGENTS.md (IA / SDD)](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/AGENTS.md)<br>
@@ -26,7 +26,7 @@
 
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/kanban.svg" width="16" align="absmiddle" alt=""> [Tablero Kanban](https://github.com/users/jorgeeprado/projects/1/views/1)<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/roadmap.svg" width="16" align="absmiddle" alt=""> [Roadmap](https://github.com/users/jorgeeprado/projects/1/views/5)<br>
-<img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/backlog.svg" width="16" align="absmiddle" alt=""> [Backlog (74 tarjetas)](https://github.com/users/jorgeeprado/projects/1/views/2)<br>
+<img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/backlog.svg" width="16" align="absmiddle" alt=""> [Backlog (76 tarjetas)](https://github.com/users/jorgeeprado/projects/1/views/2)<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/equipo.svg" width="16" align="absmiddle" alt=""> [Team items](https://github.com/users/jorgeeprado/projects/1/views/3) · [My items](https://github.com/users/jorgeeprado/projects/1/views/4)
 
 **Repositorio**
@@ -35,4 +35,4 @@
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/diagnostico.svg" width="16" align="absmiddle" alt=""> [`DIAGNOSTICO_SESCAM.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DIAGNOSTICO_SESCAM.md)<br>
 <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/backlog.svg" width="16" align="absmiddle" alt=""> [Issues](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues) · [PR](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pulls) · [Actions](https://github.com/jorgeeprado/2026-ISO2-3B2.02/actions)
 
-<sub>Estado a 12/12/2026 · 650 tests · `main` en `v1.0.0` · todo cerrado</sub>
+<sub>Estado a 14/12/2026 · 650 (v1.0.0) / 655 (develop) / 814 (PR #138)</sub>
