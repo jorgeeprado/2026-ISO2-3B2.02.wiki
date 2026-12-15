@@ -33,31 +33,9 @@
 
 Resumen de Requisitos No Funcionales clave: **RNF-01/02** (desempeño transaccional ≤1.5s y visor DICOM ≤3s), **RNF-03** (HL7/FHIR/DICOM), **RNF-04/05/06** (SSO ≤300ms, TLS 1.3/AES-256, RBAC y no repudio), **RNF-07** (disponibilidad ≥99.9%), **RNF-08** (WCAG 2.1 AA), **RNF-09** (0 dependencias entre módulos backend; 100% contratos en `modulo-common-interfaces`), **RNF-10** (cobertura ≥80%, Mockito, Git Flow) y **RNF-11** (arquitectura Cliente-Servidor).
 
-### Características prioritarias ISO/IEC 25010 (justificación sanitaria y verificación automática)
+### Características prioritarias ISO/IEC 25010
 
-Siguiendo el enfoque de calidad del proyecto (`CONTEXT.md` §5, `DECISIONS.md` `D-038`/`D-054`), se seleccionan **3 características ISO/IEC 25010** adaptadas al entorno hospitalario del SESCAM:
-
-| Característica · Subcaracterística | Justificación en un sistema sanitario | Requisito no funcional medible | Cómo se comprueba automáticamente | Cuándo entra (iteraciones, tareas y fecha real) |
-| :--- | :--- | :--- | :--- | :--- |
-| **Seguridad · Confidencialidad y No repudio** | Garantiza que historias clínicas, consentimientos e imágenes DICOM solo sean accesibles según rol autorizado y que todo acceso deje rastro inmutable médico-legal. | `RNF-05`, `RNF-06`, `RN-05`, `RN-07`: **100 %** de operaciones sensibles con control RBAC (`SecurityException` / HTTP `401`/`403`) y auditoría síncrona *append-only*. | Suites de autorización, herencia médica (`RN-05`) e inmutabilidad en `*CalidadIso25010Test` y tests de servicio ejecutados en CI (`mvn -B verify`). | **It. 11** `CU-22` (28/10–04/11): firma con *hash* del consentimiento (`RN-04`) · **It. 3** `CU-18` (18/11): matriz RBAC con herencia médica (`RN-05`) · **It. 16** `CU-19` (18–19/11): auditoría *append-only* · [PR #121](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/121) (09/12): RBAC y auditoría en el Módulo 2 · [PR #136](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/136) (12/12): permisos en la API de notificaciones · [PR #138](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/138) (14/12): caja negra de `CU-18`. |
-| **Fiabilidad · Tolerancia a fallos** | Evita que caídas puntuales de sistemas hospitalarios externos (HCE, PACS o canales de mensajería) bloqueen la asistencia clínica ni corrompan el estado guardado. | `RNF-07`, `D-034`, `D-053`, `D-054`: degradación controlada, cola de reintentos en `IHceClient` y preservación de informe firmado aunque falle un envío secundario. | Tests con dobles `@Mock` que simulan excepciones y *timeouts* en conectores externos comprobando consistencia y auditoría de fallos. | **It. 15** `CU-02` (07/11) y **It. 20** `CU-24` (27–29/11): envío por canal con estado `PARCIAL` / `FALLIDA` (`D-043`) · **It. 12** `CU-10` (04–29/11): validación del estudio en el PACS · **It. 13** `CU-09` (30/11): cola de reintentos de `IHceClient` · [PR #111](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/111) (05/12): el informe firmado se conserva aunque falle un aviso (`D-053`) · [PR #138](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/138) (14/12): caja negra de `CU-10` y `CU-24`. |
-| **Adecuación funcional / Mantenibilidad · Corrección y Modularidad** | Permite evolucionar en paralelo 7 módulos asistenciales sin dependencias cruzadas, validando cada caso límite y valor frontera sin regresiones. | `RNF-09`, `RNF-10`, `RNF-11`: **0 dependencias** cruzadas entre módulos `backend/` y cobertura JaCoCo **≥ 80 %** de instrucciones en todos los módulos con lógica. | GitHub Actions (*Build con Maven*, `mvn -B verify`: `650` en `v1.0.0`, `655` tras `PR #136`, `814` con `PR #138` en revisión) + `check` automático de JaCoCo (`8 / 8` en verde). | **It. 0** (05/10–29/11): contratos comunes y módulos independientes; [PR #58](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/58) (21/11): separación cliente-servidor (`D-032`) · cada CU con sus tests JUnit al integrarse (It. 1–24) · **It. N.2** (03–05/12): JaCoCo ≥ 80 % y CI · [PR #137](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/137) (14/12): versión propia por módulo (`D-063`) · [PR #138](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/138) (14/12): clases de equivalencia, valores límite y pairwise en `CU-10`, `CU-18`, `CU-23` y `CU-24`. |
-
-#### Refactorización asistida por IA: antes y después ([PR #129](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/129), `D-059`, 12/12)
-
-- **Problema:** `ConsentimientoRepositoryInMemory` (Módulo 3, `CU-22` / `RN-04`) guardaba las firmas en un `ConcurrentHashMap`. Ese mapa no conserva el orden de inserción, así que `buscarPorPacienteYPrueba` (que se queda con la última firma) podía devolver una firma anterior. Se detectó en las pruebas del Portal Web: una firma nueva y válida (eGFR 88,5) podía quedar tapada por otra anterior.
-- **IA usada:** Antigravity / Gemini localizó la causa y propuso el cambio de estructura. Jorge Prado revisó el diff, lo reprodujo en el servidor local y pasó `mvn -B -o clean verify` (649 tests en verde, 8/8 checks de JaCoCo).
-- **Qué se refactoriza:** solo la estructura interna del repositorio. La interfaz `IConsentimientoRepository` y sus llamadas no cambian.
-
-| Antes | Después |
-| :--- | :--- |
-| `Map<String, ConsentimientoDTO> storage = new ConcurrentHashMap<>();` | `Map<String, ConsentimientoDTO> storage = new LinkedHashMap<>();` |
-| `storage.put(copia.getId(), copia);` | `synchronized (storage) { storage.remove(copia.getId()); storage.put(copia.getId(), copia); }` (al actualizar una firma pasa al final) |
-| `storage.values().stream().filter(...).reduce((a, b) -> b)` → orden de *hash*, la «última» es arbitraria | El mismo *stream* dentro de `synchronized (storage)` → orden de inserción, la última es la firma más reciente |
-| Lecturas y `clear()` sin bloque común | Todas las operaciones en `synchronized (storage)`, así sigue siendo seguro entre hilos |
-
-- **Pruebas que lo cubren:** `ConsentimientoRepositoryInMemoryTest#testUltimaFirmaPrevaleceSobreAnteriores` y `ConsentimientoServiceTest#testUltimaFirmaPrevaleceEnValidacionSecuencial` (+2 tests en el Módulo 3). En la [PR #138](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/138), el caso `REFIRMADO` de `CU-10` vuelve a comprobarlo.
-- **Característica ISO 25010:** adecuación funcional (corrección) y mantenibilidad. El cambio queda aislado en una clase, sin tocar los contratos.
+Las 3 características de calidad elegidas, cómo se miden, cómo se comprueban y en qué iteraciones entran están en **[Gestión de calidad](Gestión-de-Calidad)**, junto con la refactorización asistida por IA documentada con su antes y después.
 
 ---
 

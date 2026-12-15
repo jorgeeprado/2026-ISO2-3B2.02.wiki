@@ -43,7 +43,7 @@ Dónde quedan los informes:
 > [!IMPORTANT]
 > Mide siempre con `clean`. Sin él, Surefire puede ejecutar tests ya borrados del código que siguen compilados en `target/`: el 04/12 un build sin `clean` dio 607 tests porque seguía ejecutando un test antiguo del catálogo (`CatalogoServiceImplTest`). La cifra real ese día era **599**.
 
-## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/cobertura.svg" width="28" align="absmiddle" alt=""> 2. Resultados por módulo (650 en `v1.0.0` · 655 en `develop` · 814 con `PR #138`)
+## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/cobertura.svg" width="28" align="absmiddle" alt=""> 2. Resultados por módulo (650 en `v1.0.0` · 814 en `develop` tras la `PR #138`)
 
 Medición base sobre `v1.0.0` (`1.0.0`, `main`, [PR #133](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/133)) ejecutada con `mvn -B -o clean verify` (`0` fallos, `0` errores, `0` omitidos) leyendo los `jacoco.csv` de cada artefacto; las ampliaciones posteriores del `14/12` en `develop` (`PR #136`: `+5` RBAC en M4 -> `655`) y `PR #138` (`+159` parametrizados -> `814`) se detallan debajo de la tabla:
 

@@ -51,7 +51,7 @@ Alineado con [`PLAN.md`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/de
 ---
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/diagnostico.svg" width="28" align="absmiddle" alt=""> 5. Auditorías de Configuración y Mantenimiento
-Antes de cada liberación y de la entrega final en `main` se audita:
+Antes de cada liberación y de la entrega final en `main` se audita (los criterios de calidad y las métricas están en [Gestión de calidad](Gestión-de-Calidad)):
 1. Coherencia entre módulos Maven (`pom.xml`), `modulo-common-interfaces` y ausencia de dependencias cruzadas entre módulos de `backend/` (`RNF-09`).
 2. Cumplimiento de pruebas unitarias/integración y umbral **JaCoCo ≥ 80%** (`RNF-10`), activo desde `PR #92` en **todos los módulos con lógica de negocio** (`backend/modulo-1..7` y `frontend`) con **`650` tests en verde** mediante CI (`12/12/2026`, `release/v1.0.0` en `1.0.0` sobre `develop` `7ff00af`) (*Build con Maven*), generando únicamente informe informativo en `modulo-common-interfaces` (`D-044`). Véase [Informes de pruebas](Informes-de-pruebas).
 3. Trazabilidad completa: **Acta de reunión → Issue (con etiquetas, milestone y estimación IA/no-IA) → Rama `feature/` → Commits (`#ID`) → CI en verde + Pull Request con plantilla IA y `Approve` → [Tablero Kanban y Roadmap](Tablero-Kanban-y-Roadmap) → Wiki actualizada**.

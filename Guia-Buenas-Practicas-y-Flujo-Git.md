@@ -43,6 +43,8 @@ flowchart LR
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/release.svg" width="28" align="absmiddle" alt=""> 5. Calidad y entregables finales
 
+El plan completo de calidad (ISO/IEC 25010, revisión por pares, CI y métricas) está en **[Gestión de calidad](Gestión-de-Calidad)**.
+
 - **Cobertura mínima (`RNF-10`):** ≥ 80 % de instrucciones con `jacoco-maven-plugin` 0.8.12 en los 8 módulos con lógica (hoy todos lo cumplen, véase [Informes de pruebas](Informes-de-pruebas)).
 - **Compilación oficial (`D-003`):** Java **17 LTS** y Maven **3.8+**.
 - ✅ **Cierre en `main` (hecho el 12/12):** rama `release/v1.0.0`, versiones Maven a `1.0.0`, PR aprobada hacia `main` ([PR #133](https://github.com/jorgeeprado/2026-ISO2-3B2.02/pull/133)), tag y [GitHub Release `v1.0.0`](https://github.com/jorgeeprado/2026-ISO2-3B2.02/releases/tag/v1.0.0) ([#72](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/72)). Antes deben estar el manual de usuario, la imputación de horas reales y la autoevaluación de los 7 integrantes ([#71](https://github.com/jorgeeprado/2026-ISO2-3B2.02/issues/71)).

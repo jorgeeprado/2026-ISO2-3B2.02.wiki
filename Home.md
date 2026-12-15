@@ -46,6 +46,11 @@
 <td valign="top"><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/manual/manual-usuario-sescam.md"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/manual.svg" width="44" alt=""></a><br><b><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/docs/manual/manual-usuario-sescam.md">Manual de usuario</a></b><br><sub>Uso del portal HIS/RIS por perfil, con 6 capturas renovadas el 12/12.</sub></td>
 <td valign="top"><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DIAGNOSTICO_SESCAM.md"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/diagnostico.svg" width="44" alt=""></a><br><b><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/blob/develop/DIAGNOSTICO_SESCAM.md">Diagnóstico del proyecto</a></b><br><sub>Auditoría SCMP, trazabilidad de los 24 CU y hoja de ruta hasta el 15/12.</sub></td>
 </tr>
+<tr>
+<td valign="top"><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/wiki/Gestión-de-Calidad"><img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/calidad.svg" width="44" alt=""></a><br><b><a href="https://github.com/jorgeeprado/2026-ISO2-3B2.02/wiki/Gestión-de-Calidad">Gestión de calidad (ISO/IEC 25010)</a></b><br><sub>Modelo de calidad, aseguramiento del proceso, métricas y mejora continua.</sub></td>
+<td></td>
+<td></td>
+</tr>
 </table>
 
 ## <img src="https://raw.githubusercontent.com/wiki/jorgeeprado/2026-ISO2-3B2.02/images/iconos/calendario.svg" width="30" align="absmiddle" alt=""> Próximas fechas
